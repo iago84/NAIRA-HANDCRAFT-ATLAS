@@ -1,0 +1,96 @@
+{
+  "id": "wirework-practice-chain-from-loops",
+  "record_type": "project",
+  "title": {
+    "es": "Cadena de práctica con lazos",
+    "en": "Practice chain from wire loops"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "beadaholique-simple-loop-guide",
+      "title": "How to Create a Simple Wire Loop",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/blogs/techniques-guides/how-to-create-a-simple-wire-loop",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "beadaholique-wrapped-loop-guide",
+      "title": "How to Make a Wrapped Wire Loop",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/blogs/techniques-guides/how-to-make-a-wrapped-wire-loop",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Proyecto de práctica para repetir lazos simples y envueltos y unir pequeños segmentos en una cadena de muestra.",
+    "en": "Practice project for repeating simple and wrapped loops and linking small segments into a sample chain."
+  },
+  "skill_level": "beginner",
+  "content": {
+    "estimated_duration_minutes": 60,
+    "finished_dimensions_mm": null,
+    "bill_of_materials": [
+      {
+        "item": "wirework-craft-wire",
+        "quantity": "to be determined during prototype"
+      }
+    ],
+    "tools": [
+      "wirework-round-nose-pliers",
+      "wirework-chain-nose-pliers",
+      "wirework-flush-cutters"
+    ],
+    "steps": [
+      {
+        "es": "Preparar segmentos iguales y registrar la longitud inicial.",
+        "en": "Prepare equal wire segments and record the starting length."
+      },
+      {
+        "es": "Practicar lazos simples y comparar diámetro y alineación.",
+        "en": "Practise simple loops and compare diameter and alignment."
+      },
+      {
+        "es": "Practicar lazos envueltos y revisar la regularidad de las vueltas.",
+        "en": "Practise wrapped loops and inspect wrap consistency."
+      },
+      {
+        "es": "Unir los segmentos formando una cadena corta de muestra.",
+        "en": "Link the segments into a short sample chain."
+      },
+      {
+        "es": "Inspeccionar puntas, uniones y uniformidad; registrar fallos y ajustes.",
+        "en": "Inspect wire ends, connections and consistency; record failures and adjustments."
+      }
+    ],
+    "validation_plan": {
+      "es": "Construir al menos un prototipo y documentar medidas, materiales, herramientas y fotografías antes de publicar como probado.",
+      "en": "Build at least one prototype and document dimensions, materials, tools and photographs before publishing as tested."
+    },
+    "rights_review": "pending",
+    "safety_review": "pending"
+  }
+}

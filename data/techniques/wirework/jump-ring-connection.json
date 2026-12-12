@@ -1,0 +1,92 @@
+{
+  "id": "wirework-jump-ring-connection",
+  "record_type": "technique",
+  "title": {
+    "es": "Apertura y cierre de anillas",
+    "en": "Opening and closing jump rings"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "beadaholique-wire-wrapping-class",
+      "title": "Basics of Wire Wrapping — Live Class",
+      "creator": "Beadaholique",
+      "url": "https://www.youtube.com/watch?v=nbIUDpB7B60",
+      "resource_type": "video",
+      "language": "en",
+      "published_at": "2019-07-05",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Método de torsión lateral para abrir y cerrar anillas sin deformar innecesariamente su geometría.",
+    "en": "A sideways-twist method for opening and closing jump rings while avoiding unnecessary distortion."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Abrir una anilla desplazando sus extremos en sentidos opuestos.",
+      "en": "Open a jump ring by moving its ends in opposite directions."
+    },
+    {
+      "es": "Alinear el cierre sin separar los extremos hacia fuera.",
+      "en": "Align the closure without pulling the ends outward."
+    }
+  ],
+  "content": {
+    "prerequisites": {
+      "es": "Uso básico de dos alicates de punta plana o combinaciones adecuadas.",
+      "en": "Basic use of two chain-nose pliers or suitable alternatives."
+    },
+    "tools": [
+      "wirework-chain-nose-pliers"
+    ],
+    "materials": [
+      "wirework-jump-rings"
+    ],
+    "steps": [
+      {
+        "es": "Sujeta cada lado de la abertura con una herramienta adecuada.",
+        "en": "Grip each side of the opening with a suitable tool."
+      },
+      {
+        "es": "Gira un extremo hacia ti y el otro en sentido contrario, manteniendo la forma circular.",
+        "en": "Twist one end toward you and the other away, preserving the ring's circular shape."
+      },
+      {
+        "es": "Introduce el componente que deseas conectar sin forzar la anilla.",
+        "en": "Insert the component you want to connect without forcing the ring."
+      },
+      {
+        "es": "Invierte el movimiento para devolver los extremos a su alineación original.",
+        "en": "Reverse the movement to bring the ends back into alignment."
+      },
+      {
+        "es": "Comprueba que no queda una separación visible ni una torsión permanente.",
+        "en": "Check that no visible gap or permanent twist remains."
+      }
+    ],
+    "validation_note": {
+      "es": "Síntesis de la clase externa; no constituye prueba de resistencia ni validación de una joya terminada.",
+      "en": "Synthesis of the external class; it is not a strength test or validation of a finished jewellery item."
+    },
+    "safety": {
+      "es": "Evita usar anillas deformadas o con rebabas; los bordes metálicos pueden arañar.",
+      "en": "Avoid deformed or burred rings; metal edges can scratch."
+    }
+  }
+}

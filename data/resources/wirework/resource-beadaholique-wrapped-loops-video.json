@@ -1,0 +1,50 @@
+{
+  "id": "resource-beadaholique-wrapped-loops-video",
+  "record_type": "resource",
+  "title": {
+    "es": "How to Make Wrapped Wire Loops",
+    "en": "How to Make Wrapped Wire Loops"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "beadaholique-wrapped-loops-video",
+      "title": "How to Make Wrapped Wire Loops",
+      "creator": "Beadaholique",
+      "url": "https://www.youtube.com/watch?v=s9mSfXyeTOY",
+      "resource_type": "video",
+      "language": "en",
+      "published_at": "2010-09-24",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Vídeo introductorio que compara lazo simple y lazo envuelto.",
+    "en": "Introductory video comparing simple and wrapped loops."
+  },
+  "resource_metadata": {
+    "creator": "Beadaholique",
+    "canonical_url": "https://www.youtube.com/watch?v=s9mSfXyeTOY",
+    "language": "en",
+    "format": "video",
+    "skill_level": "beginner",
+    "embedding_status": "not_checked",
+    "editorial_decision": "link_only",
+    "note": "Third-party resource. No reuse or redistribution permission inferred."
+  }
+}

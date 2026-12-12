@@ -1,0 +1,112 @@
+{
+  "id": "wirework-wrapped-loop",
+  "record_type": "technique",
+  "title": {
+    "es": "Lazo envuelto",
+    "en": "Wrapped wire loop"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "beadaholique-wrapped-loop-guide",
+      "title": "How to Make a Wrapped Wire Loop",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/blogs/techniques-guides/how-to-make-a-wrapped-wire-loop",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "beadaholique-wrapped-loops-video",
+      "title": "How to Make Wrapped Wire Loops",
+      "creator": "Beadaholique",
+      "url": "https://www.youtube.com/watch?v=s9mSfXyeTOY",
+      "resource_type": "video",
+      "language": "en",
+      "published_at": "2010-09-24",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Lazo cerrado mediante vueltas de alambre alrededor del cuello. Se utiliza para crear conexiones que no se abren como un lazo simple.",
+    "en": "A closed loop secured by wrapping the wire around its neck. It creates a connection that does not open like a simple loop."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Distinguir un lazo simple de uno envuelto.",
+      "en": "Distinguish a simple loop from a wrapped loop."
+    },
+    {
+      "es": "Realizar vueltas regulares y recortar el extremo sin dejar rebabas.",
+      "en": "Make even wraps and trim the tail without leaving burrs."
+    }
+  ],
+  "content": {
+    "prerequisites": {
+      "es": "Se recomienda dominar el lazo simple.",
+      "en": "Mastering the simple loop first is recommended."
+    },
+    "tools": [
+      "wirework-round-nose-pliers",
+      "wirework-chain-nose-pliers",
+      "wirework-flush-cutters"
+    ],
+    "materials": [
+      "wirework-craft-wire",
+      "wirework-head-pins"
+    ],
+    "steps": [
+      {
+        "es": "Introduce la cuenta en el alfiler o alambre y deja longitud suficiente para formar el lazo y las vueltas.",
+        "en": "Thread the bead onto the head pin or wire, leaving enough length for the loop and wraps."
+      },
+      {
+        "es": "Dobla el alambre en ángulo cerca de la cuenta, dejando un pequeño tramo recto para el cuello.",
+        "en": "Bend the wire near the bead, leaving a short straight section for the neck."
+      },
+      {
+        "es": "Forma el lazo alrededor de la punta redonda de los alicates, manteniendo el tamaño controlado.",
+        "en": "Form the loop around the round-nose plier jaw, keeping its size controlled."
+      },
+      {
+        "es": "Sujeta el lazo y enrolla el extremo libre alrededor del cuello con vueltas juntas y ordenadas.",
+        "en": "Hold the loop and wrap the free tail around the neck in close, even turns."
+      },
+      {
+        "es": "Recorta el sobrante y presiona cuidadosamente el extremo para que no sobresalga.",
+        "en": "Trim the excess and carefully press the tail down so it does not protrude."
+      },
+      {
+        "es": "Inspecciona la unión y comprueba que la cuenta no queda atrapada ni que el extremo pueda arañar.",
+        "en": "Inspect the connection and ensure the bead is not pinched and the tail cannot scratch."
+      }
+    ],
+    "validation_note": {
+      "es": "Resumen didáctico original basado en las fuentes; no probado físicamente por NAIRA.",
+      "en": "Original educational summary based on the cited sources; not physically tested by NAIRA."
+    },
+    "safety": {
+      "es": "Las puntas de alambre pueden ser afiladas. Usa herramientas en buen estado y protección ocular si el recorte puede salir despedido.",
+      "en": "Wire ends can be sharp. Use tools in good condition and eye protection if cut-offs may fly."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-12",
+  "discipline_id": "wirework",
+  "records": [
+    "data/techniques/wirework/simple-wire-loop.json",
+    "data/techniques/wirework/wrapped-wire-loop.json",
+    "data/techniques/wirework/jump-ring-connection.json",
+    "data/tools/wirework/wirework-round-nose-pliers.json",
+    "data/tools/wirework/wirework-chain-nose-pliers.json",
+    "data/tools/wirework/wirework-flush-cutters.json",
+    "data/tools/wirework/wirework-nylon-jaw-pliers.json",
+    "data/materials/wirework/craft-wire.json",
+    "data/materials/wirework/head-pins.json",
+    "data/resources/wirework/resource-beadaholique-simple-loop.json",
+    "data/resources/wirework/resource-beadaholique-wrapped-loop.json",
+    "data/resources/wirework/resource-beadaholique-wrapped-loops-video.json",
+    "data/resources/wirework/resource-beadaholique-wirewrapping-class.json",
+    "data/projects/wirework/practice-chain-from-loops.json"
+  ]
+}

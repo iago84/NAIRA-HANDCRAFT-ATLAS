@@ -1,0 +1,50 @@
+{
+  "id": "resource-beadaholique-wirewrapping-class",
+  "record_type": "resource",
+  "title": {
+    "es": "Basics of Wire Wrapping — Live Class",
+    "en": "Basics of Wire Wrapping — Live Class"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "beadaholique-wire-wrapping-class",
+      "title": "Basics of Wire Wrapping — Live Class",
+      "creator": "Beadaholique",
+      "url": "https://www.youtube.com/watch?v=nbIUDpB7B60",
+      "resource_type": "video",
+      "language": "en",
+      "published_at": "2019-07-05",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Clase extensa de fundamentos; inspeccionar segmentos y seguridad antes de recomendar cada técnica.",
+    "en": "Longer fundamentals class; inspect individual segments and safety before recommending each technique."
+  },
+  "resource_metadata": {
+    "creator": "Beadaholique",
+    "canonical_url": "https://www.youtube.com/watch?v=nbIUDpB7B60",
+    "language": "en",
+    "format": "video",
+    "skill_level": "beginner",
+    "embedding_status": "not_checked",
+    "editorial_decision": "link_only",
+    "note": "Third-party resource. No reuse or redistribution permission inferred."
+  }
+}

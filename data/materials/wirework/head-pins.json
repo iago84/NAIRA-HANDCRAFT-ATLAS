@@ -1,0 +1,64 @@
+{
+  "id": "wirework-head-pins",
+  "record_type": "material",
+  "title": {
+    "es": "Alfileres de cabeza",
+    "en": "Head pins"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "beadaholique-simple-loop-guide",
+      "title": "How to Create a Simple Wire Loop",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/blogs/techniques-guides/how-to-create-a-simple-wire-loop",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "beadaholique-wire-wrapping-class",
+      "title": "Basics of Wire Wrapping — Live Class",
+      "creator": "Beadaholique",
+      "url": "https://www.youtube.com/watch?v=nbIUDpB7B60",
+      "resource_type": "video",
+      "language": "en",
+      "published_at": "2019-07-05",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Componentes prefabricados con una cabeza que retiene cuentas y un vástago que se trabaja para crear lazos.",
+    "en": "Prefabricated components with a head that retains beads and a stem that can be shaped into loops."
+  },
+  "material_category": "findings",
+  "content": {
+    "selection": {
+      "es": "Comprueba longitud, diámetro, metal base, recubrimiento y compatibilidad con la cuenta y el acabado final.",
+      "en": "Check length, diameter, base metal, plating and compatibility with the bead and final finish."
+    },
+    "safety": {
+      "es": "Revisa extremos y rebabas; evita piezas con recubrimiento deteriorado si el contacto con la piel es relevante.",
+      "en": "Inspect ends and burrs; avoid damaged plating where skin contact matters."
+    }
+  }
+}

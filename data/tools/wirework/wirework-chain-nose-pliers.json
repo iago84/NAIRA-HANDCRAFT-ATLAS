@@ -1,0 +1,55 @@
+{
+  "id": "wirework-chain-nose-pliers",
+  "record_type": "tool",
+  "title": {
+    "es": "Alicates de punta plana fina",
+    "en": "Chain-nose pliers"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "beadaholique-wire-wrapping-class",
+      "title": "Basics of Wire Wrapping — Live Class",
+      "creator": "Beadaholique",
+      "url": "https://www.youtube.com/watch?v=nbIUDpB7B60",
+      "resource_type": "video",
+      "language": "en",
+      "published_at": "2019-07-05",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Herramienta de agarre y ajuste para sujetar alambre y componentes pequeños.",
+    "en": "A gripping and positioning tool for holding wire and small components."
+  },
+  "tool_category": "gripping",
+  "content": {
+    "selection": {
+      "es": "Selecciona tamaño, geometría y capacidad según el diámetro, dureza y acabado del alambre; consulta siempre la ficha del fabricante.",
+      "en": "Select size, geometry and capacity for the wire diameter, hardness and finish; always consult the manufacturer's documentation."
+    },
+    "maintenance": {
+      "es": "Mantén las articulaciones limpias, comprueba la alineación y almacena la herramienta seca.",
+      "en": "Keep joints clean, check alignment and store the tool dry."
+    },
+    "safety": {
+      "es": "Respeta los límites del fabricante y no cortes materiales más duros o gruesos que los admitidos.",
+      "en": "Follow manufacturer limits and do not cut materials harder or thicker than rated."
+    }
+  }
+}
