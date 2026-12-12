@@ -7,7 +7,7 @@ class ProductReadinessTests(unittest.TestCase):
         root=Path(__file__).resolve().parents[1]
         manifest=json.loads((root/"products/manifests/wirework-beginner-guide.json").read_text(encoding="utf-8"))
         issues=check_readiness(root,manifest)
-        self.assertTrue(any("missing required record" in x.lower() for x in issues))
+        self.assertTrue(any("not approved for publication" in x.lower() or "lacks required tested/expert-reviewed evidence" in x.lower() for x in issues))
         self.assertTrue(any("not commercially approved" in x.lower() for x in issues))
         self.assertTrue(any("rights review" in x.lower() for x in issues))
     def test_pdf_generation_refuses_to_write_before_release_gates_pass(self):
