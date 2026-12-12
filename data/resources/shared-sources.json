@@ -664,6 +664,135 @@
       },
       "relevance": "Exact article 8041 is described as oven-hardening modelling clay with firm consistency and dimensional stability; manufacturer lists 110 °C for 30 minutes and applications including jewellery, home decoration and doll modelling.",
       "limitations": "Parameters apply only to the named product and current packaging/instructions. Use a dedicated non-food oven/workflow and follow the current manufacturer safety instructions; do not transfer cure settings to other polymer clays."
+    },
+    {
+      "id": "worbla-finest-art-official-spec",
+      "discipline_scope": [
+        "masks",
+        "decor"
+      ],
+      "title": "Worbla Finest Art — manufacturer properties and activation instructions",
+      "creator": "Worbla Thermoplastics",
+      "url": "https://www.worbla.com/?page_id=6543",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer identifies Finest Art as a brown sheet thermoplastic, self-adhesive when activated, with stated activation at 90 °C and reworkability after cooling.",
+      "limitations": "Manufacturer marketing and handling guidance, not an independent toxicological assessment or EU-market SDS. Heating tools create burn/fire risks; confirm current product instructions and suitable ventilation/heat controls before instructional claims."
+    },
+    {
+      "id": "nippon-kodo-incense-raw-materials",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Raw materials of incense — botanical and material overview",
+      "creator": "Nippon Kodo",
+      "url": "https://www.nipponkodo.com/global/culture/materials.html",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer identifies Machilus thunbergii (tabu-no-ki) bark ground into powder as a base ingredient for incense and describes other aromatic raw materials.",
+      "limitations": "General raw-material description; not an individual SKU, composition certificate, SDS, emissions test or formulation specification. Do not infer purity, grade, particle size or safe dosage."
+    },
+    {
+      "id": "baieido-makko-powder-822",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Makko powder — ceremonial equipment item #822",
+      "creator": "Baieido USA",
+      "url": "https://www.baieido-usa.com/ceremonial-equipment",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Baieido USA lists Makko Powder as item #822 in its ceremonial equipment catalogue.",
+      "limitations": "Listing confirms product identity only. No botanical composition, SDS, particle size, grade, origin or combustion/emissions data was verified on this page; request current supplier documentation before technical or safety claims."
+    },
+    {
+      "id": "guetermann-mara-tex30-article-707694",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Mara industrial sewing thread — article 707694 / No. 100 / Tex 30",
+      "creator": "A&E Gütermann",
+      "url": "https://industry.guetermann.com/en/products/mara/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer identifies Mara as 100% polyester using Micro Core Technology. Its selection table lists article 707694 as No. 100, Tex 30, 1,000 m; article 707708 is the 5,000 m presentation.",
+      "limitations": "Thread specification does not determine suitability for every fabric, needle, machine or seam. Confirm live article availability, colour and current technical guide; use test seams for project-specific settings."
+    },
+    {
+      "id": "guetermann-mara-rpet",
+      "discipline_scope": [
+        "textile",
+        "recycling"
+      ],
+      "title": "Mara rPET — 100% recycled polyester sewing thread",
+      "creator": "A&E Gütermann",
+      "url": "https://industry.guetermann.com/en/products/mara-rpet/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer describes Mara rPET as sewing thread made from 100% recycled polyester using Micro Core Technology and provides a thread guide and certificate reference.",
+      "limitations": "No specific article number, recycled feedstock chain, percentage by mass beyond the manufacturer statement, or certificate scope/revision was independently extracted. Do not generalise to all recycled threads."
+    },
+    {
+      "id": "sinox-hdpe-pcr-080204",
+      "discipline_scope": [
+        "recycling",
+        "decor"
+      ],
+      "title": "HDPE Regranulate Black PCR — product code 080204",
+      "creator": "Sinox Polymers",
+      "url": "https://www.sinox-polymers.com/en/products/hdpe-regranulate-black-product-code-080204/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Supplier identifies code 080204 as black post-consumer recycled HDPE from Europe, 100% PCR, intended for extrusion, with RecyClass (EN 15343) certification and downloadable TDS/SDS.",
+      "limitations": "Regranulate is an industrial feedstock, not a ready-made craft sheet. Verify current TDS/SDS revisions, certification scope, batch traceability and processing controls; do not imply food-contact, skin-contact, toy or indoor-air suitability."
+    },
+    {
+      "id": "plaid-mod-podge-matte-sds-2022",
+      "discipline_scope": [
+        "decor"
+      ],
+      "title": "Mod Podge Matte — manufacturer product page and SDS (revision 2022-06-02)",
+      "creator": "Plaid Enterprises",
+      "url": "https://plaidonline.com/mod-podge-matte",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer product page describes a water-based matte glue/sealer/finish and its stated surface uses. Manufacturer-hosted SDS is dated 2022-06-02 and identifies the Matte product family and multiple SKUs.",
+      "limitations": "SDS is US-format and dated 2022; confirm whether it applies to the exact SKU and whether an EU/Spanish CLP SDS exists. Manufacturer states original Matte is not waterproof and full cure is approximately 28 days; conditions vary with thickness and humidity."
     }
   ]
 }
