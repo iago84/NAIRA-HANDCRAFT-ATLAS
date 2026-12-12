@@ -13,6 +13,8 @@ def validate_record(record, schema):
 def validate_directory(directory, schema):
     errors, seen = [], {}
     for path in sorted(Path(directory).rglob("*.json")):
+        if path.name == "manifest.json":
+            continue
         try:
             record = json.loads(path.read_text(encoding="utf-8"))
         except (json.JSONDecodeError, UnicodeDecodeError) as exc:
@@ -21,16 +23,22 @@ def validate_directory(directory, schema):
         errors.extend(f"{path}: {err}" for err in validate_record(record, schema))
         if isinstance(record, dict) and isinstance(record.get("id"), str):
             rid = record["id"]
-            if rid in seen: errors.append(f"{path}: duplicate id '{rid}' also used by {seen[rid]}")
-            else: seen[rid] = path
+            if rid in seen:
+                errors.append(f"{path}: duplicate id '{rid}' also used by {seen[rid]}")
+            else:
+                seen[rid] = path
     return errors
 
 def main():
     root = Path(__file__).resolve().parents[1]
     schema = json.loads((root / "schemas/content-record.schema.json").read_text(encoding="utf-8"))
-    errors = validate_directory(root / "data", schema)
+    data_dir = root / "data"
+    errors = validate_directory(data_dir, schema)
     if errors:
-        print("\n".join(errors)); raise SystemExit(1)
-    print(f"Validated {len(list((root / 'data').rglob('*.json')))} Atlas content records.")
+        print("\n".join(errors))
+        raise SystemExit(1)
+    count = sum(1 for path in data_dir.rglob("*.json") if path.name != "manifest.json")
+    print(f"Validated {count} Atlas content records.")
 
-if __name__ == "__main__": main()
+if __name__ == "__main__":
+    main()

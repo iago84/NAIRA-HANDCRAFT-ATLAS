@@ -16,4 +16,8 @@ class ContentValidatorTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as tmp:
    p=Path(tmp); (p/"a.json").write_text(json.dumps(valid_record())); (p/"b.json").write_text(json.dumps(valid_record()))
    self.assertTrue(any("duplicate id" in e.lower() for e in validate_directory(p,SCHEMA)))
+ def test_manifest_index_is_not_validated_as_record(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   p=Path(tmp); (p/"manifest.json").write_text(json.dumps({"version":1,"records":[]})); (p/"record.json").write_text(json.dumps(valid_record()))
+   self.assertEqual(validate_directory(p,SCHEMA),[])
 if __name__=="__main__": unittest.main()
