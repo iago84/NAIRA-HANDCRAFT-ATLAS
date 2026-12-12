@@ -28,18 +28,44 @@
         "reuse": "link_only",
         "embedding": "not_checked"
       }
+    },
+    {
+      "id": "resinpro-art-pro-deluxe-documents",
+      "title": "ART PRO DELUXE epoxy resin — product-specific Part A/Part B SDS and TDS index",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/documentiacion-sds-tds/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "craft-resin-eu-documents",
+      "title": "Craft Resin EU — product guides, technical information and SDS request process",
+      "creator": "Craft Resin EU",
+      "url": "https://www.craft-resin.eu/pages/safety-data-sheet",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
     }
   ],
   "related_records": [],
   "commercial_eligibility": "pending",
   "summary": {
-    "es": "Candidato de material pendiente de verificación de variante, especificación y uso.",
-    "en": "material candidate pending verification of variant, specification and use."
+    "es": "Sistemas epoxi comerciales identificados para investigación: ResinPro ART PRO DELUXE (componentes A/B y TDS listados) y familias Craft Resin EU. La proporción de mezcla, tiempos y controles quedan pendientes de la TDS/SDS exacta de cada kit y mercado.",
+    "en": "Commercial epoxy systems identified for research: ResinPro ART PRO DELUXE (Part A/Part B SDS and TDS listed) and Craft Resin EU product families. Mix ratio, times and controls remain pending the exact kit- and market-specific TDS/SDS."
   },
   "content": {
     "scope": {
-      "es": "Registro candidato para investigación técnica. Confirmar variante, composición, fabricante y uso previsto antes de recomendarlo.",
-      "en": "Candidate record for technical research. Confirm variant, composition, manufacturer and intended use before recommendation."
+      "es": "ResinPro lista para ART PRO DELUXE FDS separadas de Parte A y Parte B y una TDS. Craft Resin EU diferencia Arts & Crafts, Deep Pour, Table Top, UV y Silicone; la empresa indica que facilita SDS actuales bajo solicitud indicando producto y país. No combinar parámetros entre sistemas.",
+      "en": "ResinPro lists separate Part A and Part B SDS documents and a TDS for ART PRO DELUXE. Craft Resin EU distinguishes Arts & Crafts, Deep Pour, Table Top, UV and Silicone; it states that current SDS are provided on request with product and country specified. Do not combine parameters across systems."
     },
     "selection": {
       "es": "Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes.",
@@ -50,13 +76,13 @@
       "en": "Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation."
     },
     "safety": {
-      "es": "Evaluar riesgos de la tarea y del producto exacto. Consultar SDS/TDS y manual del fabricante; aplicar controles específicos.",
-      "en": "Assess hazards for the exact task and product. Consult SDS/TDS and manufacturer instructions; apply product-specific controls."
+      "es": "La resina y el endurecedor sin curar pueden causar irritación y sensibilización. No interpretar bajo olor como ausencia de peligro. Obtener SDS del mercado español/UE para cada componente y aplicar los controles exactos indicados por el fabricante; no definir EPI ni proporciones genéricos.",
+      "en": "Uncured resin and hardener may cause irritation and sensitisation. Low odour does not mean hazard-free. Obtain the Spain/EU-market SDS for each component and follow the manufacturer's exact controls; do not prescribe generic PPE or ratios."
     },
-    "research_status": "candidate_record_created_source_review_pending",
+    "research_status": "primary_product_identified_document_extraction_pending",
     "verification_requirements": {
-      "es": "Registrar SKU y proveedor; extraer propiedades de la fuente primaria; verificar compatibilidades y límites; comprobar normativa/seguridad aplicable; revisión técnica bilingüe.",
-      "en": "Record SKU and supplier; extract properties from primary source; verify compatibility and limits; check applicable safety/regulatory requirements; bilingual technical review."
+      "es": "Adjuntar el documento exacto descargado, fecha/revisión, SKU y mercado; extraer propiedades con referencia a sección/página; verificar compatibilidades y límites; revisión técnica bilingüe.",
+      "en": "Attach the exact downloaded document, revision/date, SKU and market; extract properties with section/page references; verify compatibility and limits; bilingual technical review."
     },
     "not_claimed": {
       "es": "No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización.",
