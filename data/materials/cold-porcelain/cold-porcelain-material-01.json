@@ -41,18 +41,31 @@
         "reuse": "link_only",
         "embedding": "not_checked"
       }
+    },
+    {
+      "id": "staedtler-fimoair-sds-2026",
+      "title": "FIMOair Safety Data Sheet, Version 1.0 (13 January 2026)",
+      "creator": "STAEDTLER SE",
+      "url": "https://d29jgius0lkvy0.cloudfront.net/sds/14168/14168-SDS.pdf",
+      "resource_type": "sds",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
     }
   ],
   "related_records": [],
   "commercial_eligibility": "pending",
   "summary": {
-    "es": "Candidato de material pendiente de verificación de variante, especificación y uso.",
-    "en": "material candidate pending verification of variant, specification and use."
+    "es": "Comparador comercial de arcilla de modelado de secado al aire: STAEDTLER FIMOair 8101. No es una receta de porcelana fría; se mantiene separado para evitar equivalencias falsas.",
+    "en": "Commercial air-drying modelling-clay comparator: STAEDTLER FIMOair 8101. It is not a cold-porcelain recipe and is kept distinct to avoid false equivalence."
   },
   "content": {
     "scope": {
-      "es": "Registro candidato para investigación técnica. Confirmar variante, composición, fabricante y uso previsto antes de recomendarlo.",
-      "en": "Candidate record for technical research. Confirm variant, composition, manufacturer and intended use before recommendation."
+      "es": "Producto comercial concreto identificado: STAEDTLER FIMOair 8101, artículo 8101. La ficha española lo describe como arcilla de modelado lista para usar, secado al aire, con modelos endurecidos que pueden limarse, lijarse, taladrarse, pintarse y barnizarse. Es un material de comparación dentro de esta disciplina, no porcelana fría formulada con cola y almidón.",
+      "en": "Concrete commercial product identified: STAEDTLER FIMOair 8101, article 8101. The Spanish product page describes a ready-to-use air-drying modelling clay whose hardened models can be filed, sanded, drilled, painted and varnished. It is a comparator within this discipline, not a glue-and-starch cold-porcelain formulation."
     },
     "selection": {
       "es": "Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes.",
@@ -63,13 +76,13 @@
       "en": "Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation."
     },
     "safety": {
-      "es": "Evaluar riesgos de la tarea y del producto exacto. Consultar SDS/TDS y manual del fabricante; aplicar controles específicos.",
-      "en": "Assess hazards for the exact task and product. Consult SDS/TDS and manufacturer instructions; apply product-specific controls."
+      "es": "El SDS localizado identifica FIMOair 8100/8101/8103 y desaconseja el contacto con alimentos. La clasificación y las precauciones deben confirmarse en la versión regional vigente y en la etiqueta del envase. No recomendar contacto alimentario.",
+      "en": "The located SDS identifies FIMOair 8100/8101/8103 and advises against food contact. Confirm classification and precautions in the current regional version and on the package label. Do not recommend food contact."
     },
-    "research_status": "candidate_record_created_source_review_pending",
+    "research_status": "primary_product_identified_document_extraction_pending",
     "verification_requirements": {
-      "es": "Registrar SKU y proveedor; extraer propiedades de la fuente primaria; verificar compatibilidades y límites; comprobar normativa/seguridad aplicable; revisión técnica bilingüe.",
-      "en": "Record SKU and supplier; extract properties from primary source; verify compatibility and limits; check applicable safety/regulatory requirements; bilingual technical review."
+      "es": "Adjuntar el documento exacto descargado, fecha/revisión, SKU y mercado; extraer propiedades con referencia a sección/página; verificar compatibilidades y límites; revisión técnica bilingüe.",
+      "en": "Attach the exact downloaded document, revision/date, SKU and market; extract properties with section/page references; verify compatibility and limits; bilingual technical review."
     },
     "not_claimed": {
       "es": "No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización.",
