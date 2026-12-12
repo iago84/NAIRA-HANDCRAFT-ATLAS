@@ -481,6 +481,114 @@
       },
       "relevance": "Secondary guide index for EVA thickness/density, heat forming and sealing.",
       "limitations": "Not a manufacturer or regulator; verify against exact foam and tool manuals."
+    },
+    {
+      "id": "staedtler-fimoair-sds-2026",
+      "discipline_scope": [
+        "cold-porcelain"
+      ],
+      "title": "FIMOair Safety Data Sheet, Version 1.0 (13 January 2026)",
+      "creator": "STAEDTLER SE",
+      "url": "https://d29jgius0lkvy0.cloudfront.net/sds/14168/14168-SDS.pdf",
+      "resource_type": "sds",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Current located SDS identifies FIMOair 8100, 8101 and 8103 as modelling clay; records no CLP classification in the retrieved first page. It explicitly advises against food contact.",
+      "limitations": "This is a commercial air-drying modelling clay, not a cold-porcelain recipe. Check the full current regional SDS and exact article before use; no food-contact suitability is claimed."
+    },
+    {
+      "id": "resinpro-art-pro-deluxe-documents",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "ART PRO DELUXE epoxy resin — product-specific Part A/Part B SDS and TDS index",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/documentiacion-sds-tds/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product index lists separate SDS documents for ART PRO DELUXE Part A and Part B and a product TDS. The supplier states that TDS contains mix ratio, working and cure times.",
+      "limitations": "Download the current documents for the exact kit, market and revision before extracting parameters. Do not infer the mix ratio from the catalogue page or transfer it to other resin systems."
+    },
+    {
+      "id": "resinpro-easysoap-documents",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "EasySoap pre-made soap base — SDS and TDS index",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/documentiacion-sds-tds/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Supplier product index lists separate SDS for white and transparent EasySoap bases and a shared TDS.",
+      "limitations": "This is a pre-made base, not a cold-process sodium-hydroxide recipe. Retrieve the current exact base documents and verify intended use, additives, fragrance limits and EU cosmetic obligations."
+    },
+    {
+      "id": "cosyowl-kerasoy-4130-docs",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "KeraSoy 4130 soy container wax — technical data sheet index",
+      "creator": "Cosy Owl (supplier documentation)",
+      "url": "https://cosyowl.com/data-sheets",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Supplier lists KeraSoy 4130 Soy Container Wax with a technical data sheet and traceability declarations; product code TCDL-CWAX-BKER-N4130-CSCP.",
+      "limitations": "The listing does not show an SDS for this wax entry. Do not claim one is available from this page. Wax TDS does not validate wick/vessel/fragrance combinations or finished-candle burn performance."
+    },
+    {
+      "id": "naturcera-wax-documentation",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Naturcera wax technical documentation and SDS index",
+      "creator": "Naturcera",
+      "url": "https://naturcera.com/en-eu/pages/technical-documentation",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Supplier provides downloadable TDS and SDS for several named wax families including premium soy wax, rapeseed wax, beeswax, gel wax and paraffin variants.",
+      "limitations": "Select and record the exact wax product and document revision; a general index is not a substitute for attaching the exact TDS/SDS to each record."
+    },
+    {
+      "id": "craft-resin-eu-documents",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Craft Resin EU — product guides, technical information and SDS request process",
+      "creator": "Craft Resin EU",
+      "url": "https://www.craft-resin.eu/pages/safety-data-sheet",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Supplier separates Arts & Crafts, Deep Pour, Table Top, UV and Silicone systems, publishes user/technical information and states current SDS are supplied on request for the named product and country.",
+      "limitations": "Do not treat low odour as absence of hazard. Obtain the current EU-market SDS for the exact product; uncured epoxy may cause skin irritation and sensitisation."
     }
   ]
 }
