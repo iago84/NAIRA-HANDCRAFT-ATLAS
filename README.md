@@ -34,6 +34,24 @@ The Atlas is a public, static reference library for handmade crafts. It organise
 
 The initial catalogue is a structured editorial index, **not a claim that every technique article has already been researched, tested or validated**. Detailed instructions will be added with source review and safety checks.
 
+## Editorial knowledge system
+
+The canonical content lives in bilingual JSON records under `data/`. Each record is checked against `schemas/content-record.schema.json`. The editorial charter, source policy, safety gates and reusable skills are documented in `docs/` and `.editorial/skills/`.
+
+The first structured discipline library is Wirework/Alambrismo. Its public page is generated at build time at `/wirework/` from `data/manifest.json`; do not edit the generated page by hand.
+
+## Validation and builds
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m unittest discover -s tests -v
+python scripts/validate_content.py
+python scripts/build_wirework_page.py
+python scripts/build_product_pdf.py --check-readiness
+```
+
+The commercial PDF builder uses fail-closed release gates. The first product remains blocked until its required records, practical evidence, rights review and original assets are complete.
+
 ## Run locally
 
 ```bash
