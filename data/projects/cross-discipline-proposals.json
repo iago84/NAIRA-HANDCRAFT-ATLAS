@@ -1,0 +1,1128 @@
+{
+  "generated_at": "2026-12-12",
+  "version": 1,
+  "disclaimer": "All 36 entries are unbuilt proposals. BOMs are candidate lists, not procurement specifications. No cost, dimensions, process validation, safety clearance or commercial readiness is claimed.",
+  "disciplines": {
+    "wirework": {
+      "material_candidates": [
+        "copper wire",
+        "brass wire",
+        "sterling silver wire",
+        "aluminium wire",
+        "craft wire",
+        "head pins"
+      ],
+      "tool_candidates": [
+        "round-nose pliers",
+        "chain-nose pliers",
+        "flat-nose pliers",
+        "flush cutters",
+        "nylon-jaw pliers",
+        "mandrels",
+        "jeweller's file"
+      ],
+      "technique_candidates": [
+        "simple loop",
+        "wrapped loop",
+        "jump-ring connection",
+        "spiral and coil",
+        "wrapped links",
+        "connector chain",
+        "pendant bail",
+        "basic frame wrap",
+        "finishing inspection"
+      ],
+      "projects": [
+        {
+          "id": "wirework-project-1",
+          "title": {
+            "es": "Cadena de lazos de práctica",
+            "en": "Practice loop chain"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Declared alloy/temper wire; round- and chain-nose pliers; flush cutters; ruler; eye protection.",
+          "quality_and_safety_checks": "Loop consistency, closed connections, sharp-end inspection.",
+          "validation_plan": "10 repeatable links; photograph and measurement sheet.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "wirework-project-2",
+          "title": {
+            "es": "Colgante de marco sencillo",
+            "en": "Framed pendant"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Documented wire; focal bead/stone; frame template; pliers; cutters; file.",
+          "quality_and_safety_checks": "Focal retention, edges, balance and connection integrity.",
+          "validation_plan": "One prototype and handling observations; no durability claim.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "wirework-project-3",
+          "title": {
+            "es": "Pendientes de lazo simétrico",
+            "en": "Symmetrical loop earrings"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known skin-contact findings; matched wire; beads; pliers; file.",
+          "quality_and_safety_checks": "Pair symmetry, smooth contact surfaces, component declarations.",
+          "validation_plan": "Matched pair, dimensions and material traceability.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        }
+      ]
+    },
+    "cold-porcelain": {
+      "material_candidates": [
+        "air-dry clay brands",
+        "white/coloured modelling mass",
+        "compatible pigments",
+        "armature wire",
+        "compatible adhesives",
+        "varnishes",
+        "release agents"
+      ],
+      "tool_candidates": [
+        "non-food rolling pin",
+        "acrylic roller",
+        "cutters",
+        "ball tools",
+        "silicone moulds",
+        "shaping tools",
+        "drying supports"
+      ],
+      "technique_candidates": [
+        "conditioning",
+        "tinting",
+        "rolling/thinning",
+        "petal shaping",
+        "joining",
+        "texturing",
+        "mould release",
+        "controlled drying",
+        "sealing",
+        "repair"
+      ],
+      "projects": [
+        {
+          "id": "cold-porcelain-project-1",
+          "title": {
+            "es": "Set de flores decorativas",
+            "en": "Decorative flower set"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "low",
+          "bill_of_materials_candidates": "Named air-dry clay; compatible pigments; non-food tools; drying support.",
+          "quality_and_safety_checks": "Brand-specific conditioning, shrinkage, drying, adhesion and varnish compatibility.",
+          "validation_plan": "Three flower forms with drying log; decorative use only.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "cold-porcelain-project-2",
+          "title": {
+            "es": "Miniatura botánica en maceta",
+            "en": "Botanical miniature"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "low",
+          "bill_of_materials_candidates": "Clay; compatible armature; pot; pigments; brushes; approved adhesive.",
+          "quality_and_safety_checks": "Weight, balance, cracks and attachment after full drying.",
+          "validation_plan": "One miniature with mass/dimension log.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "cold-porcelain-project-3",
+          "title": {
+            "es": "Placa texturizada",
+            "en": "Textured tile"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "low",
+          "bill_of_materials_candidates": "Clay; texture tools; flat support; pigments and compatible finish.",
+          "quality_and_safety_checks": "Thickness, warping, texture reproduction and finish adhesion.",
+          "validation_plan": "Three samples using different textures.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        }
+      ]
+    },
+    "masks": {
+      "material_candidates": [
+        "paper",
+        "cardboard",
+        "paper pulp",
+        "EVA foam",
+        "plaster bandage where suitable",
+        "adhesives",
+        "coatings",
+        "straps"
+      ],
+      "tool_candidates": [
+        "pattern templates",
+        "scissors",
+        "craft knife",
+        "shaping forms",
+        "hole punch",
+        "clamps",
+        "sanding tools"
+      ],
+      "technique_candidates": [
+        "patterning",
+        "forming",
+        "papier-mâché layering",
+        "EVA shaping",
+        "relief",
+        "coating",
+        "painting",
+        "strap attachment",
+        "fit checks"
+      ],
+      "projects": [
+        {
+          "id": "masks-project-1",
+          "title": {
+            "es": "Máscara decorativa de cartón",
+            "en": "Cardboard mask"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known paper/cardboard; adhesive with SDS; shaping support; strap; cutting tools; paint.",
+          "quality_and_safety_checks": "Visibility, breathing clearance, fit, edges and strap attachment.",
+          "validation_plan": "Display-only prototype; fit checks documented.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "masks-project-2",
+          "title": {
+            "es": "Máscara de papel maché",
+            "en": "Paper-mâché mask"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Paper; known paste; mould; release layer; paints and varnish.",
+          "quality_and_safety_checks": "Drying, mould release, warping, ventilation and finish.",
+          "validation_plan": "One mask and drying observations.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "masks-project-3",
+          "title": {
+            "es": "Máscara EVA de cosplay",
+            "en": "EVA cosplay mask"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "EVA with manufacturer data; pattern; cutting tools; compatible adhesive and coatings.",
+          "quality_and_safety_checks": "Heat controls, fumes, vision, breathability, fit and edge finish.",
+          "validation_plan": "Non-protective costume prototype; SDS recorded.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        }
+      ]
+    },
+    "candles": {
+      "material_candidates": [
+        "paraffin wax",
+        "soy wax",
+        "beeswax",
+        "coconut wax blends",
+        "wick series",
+        "vessels",
+        "dyes",
+        "fragrance oils"
+      ],
+      "tool_candidates": [
+        "scale",
+        "thermometer",
+        "controlled wax melter",
+        "pouring pitcher",
+        "wick-centering tools",
+        "vessel inspection tools",
+        "fire controls"
+      ],
+      "technique_candidates": [
+        "wax preparation",
+        "wick selection",
+        "vessel compatibility",
+        "fragrance incorporation per supplier data",
+        "pouring",
+        "cooling",
+        "adhesion observation",
+        "full burn testing"
+      ],
+      "projects": [
+        {
+          "id": "candles-project-1",
+          "title": {
+            "es": "Muestrario de cera sin mecha",
+            "en": "Unwicked wax samples"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Supplier-identified waxes; labelled heat-safe vessels; thermometer; scale.",
+          "quality_and_safety_checks": "Appearance, adhesion and cooling only; no flame/burn claims.",
+          "validation_plan": "Small samples with supplier batch IDs.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "candles-project-2",
+          "title": {
+            "es": "Panel de compatibilidad de fragancias",
+            "en": "Fragrance compatibility panel"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Wax/fragrance samples with SDS and technical sheets; scale; sample vessels.",
+          "quality_and_safety_checks": "Exact identity, classification inputs, supplier recommended use and stability.",
+          "validation_plan": "Compatibility log only; not a formula or commercial safety approval.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "candles-project-3",
+          "title": {
+            "es": "Protocolo de prueba de vela",
+            "en": "Candle test protocol"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Exact wax, wick, vessel, additives if used, fire-safe test environment and log.",
+          "quality_and_safety_checks": "Full-life trials; vessel integrity/temperature; flame, soot and repeatability.",
+          "validation_plan": "Protocol only; must be physically executed by competent person.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        }
+      ]
+    },
+    "soap": {
+      "material_candidates": [
+        "melt-and-pour bases",
+        "oils and fats",
+        "sodium/potassium hydroxide",
+        "colourants",
+        "fragrances",
+        "clays",
+        "packaging"
+      ],
+      "tool_candidates": [
+        "scale",
+        "dedicated heat-safe containers",
+        "thermometer",
+        "process-appropriate blender",
+        "moulds",
+        "chemical PPE",
+        "emergency eyewash/rinse"
+      ],
+      "technique_candidates": [
+        "base melting",
+        "moulding",
+        "trace observation",
+        "saponification study",
+        "curing",
+        "additive compatibility",
+        "batch records",
+        "stability/QC"
+      ],
+      "projects": [
+        {
+          "id": "soap-project-1",
+          "title": {
+            "es": "Jabón melt-and-pour de muestra",
+            "en": "Melt-and-pour sample"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Commercial pre-made soap base; supplier instructions; compatible additives; dedicated tools.",
+          "quality_and_safety_checks": "Follow base instructions; document batch/additive identity; no assumption of cosmetic compliance.",
+          "validation_plan": "Small learning batch; retail gate closed.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "soap-project-2",
+          "title": {
+            "es": "Muestrario de aceites y bases",
+            "en": "Oil/base comparison board"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Supplier documentation; sealed samples; labels and data sheet.",
+          "quality_and_safety_checks": "Identity, storage, oxidation data, supplier purity and intended-use documents.",
+          "validation_plan": "Reference board only; no lye formula.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "soap-project-3",
+          "title": {
+            "es": "Expediente de desarrollo cosmético",
+            "en": "Cosmetic development dossier"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Exact prototype formula; raw-material SDS/specifications; packaging data; qualified assessor.",
+          "quality_and_safety_checks": "Safety assessment, PIF, responsible person, labelling and CPNP applicability.",
+          "validation_plan": "Checklist only; no release before statutory obligations.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        }
+      ]
+    },
+    "perfumery": {
+      "material_candidates": [
+        "ethanol/solvents",
+        "fragrance materials",
+        "essential oils",
+        "fixatives",
+        "carriers",
+        "packaging"
+      ],
+      "tool_candidates": [
+        "precision scale",
+        "blotters",
+        "sealed bottles",
+        "pipettes",
+        "labels",
+        "ventilated workspace",
+        "fire controls"
+      ],
+      "technique_candidates": [
+        "olfactive classification",
+        "accord trials",
+        "weighing",
+        "dilution studies",
+        "maturation observation",
+        "filtration",
+        "compatibility",
+        "stability",
+        "labelling"
+      ],
+      "projects": [
+        {
+          "id": "perfumery-project-1",
+          "title": {
+            "es": "Kit olfativo de materias primas",
+            "en": "Raw material smelling set"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Identified blotters and closed labelled samples; SDS and allergen data.",
+          "quality_and_safety_checks": "Avoid skin application; record identity, lot, odour and storage.",
+          "validation_plan": "Non-skin-contact learning kit.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "perfumery-project-2",
+          "title": {
+            "es": "Cuaderno de acordes en blotter",
+            "en": "Blotter accord notebook"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Documented materials; blotters; precision scale; supplier intended-use information.",
+          "quality_and_safety_checks": "Follow SDS; do not treat blotter trials as skin-safe formulas.",
+          "validation_plan": "Olfactory study record only.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "perfumery-project-3",
+          "title": {
+            "es": "Brief de perfume cosmético",
+            "en": "Cosmetic perfume brief"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Formula proposal; supplier records; intended category; packaging and assessor brief.",
+          "quality_and_safety_checks": "IFRA category/current standards; EU cosmetics; stability and safety assessment.",
+          "validation_plan": "Development brief only; no formula approval.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        }
+      ]
+    },
+    "incense": {
+      "material_candidates": [
+        "traceable botanicals",
+        "resins",
+        "binders",
+        "combustible base",
+        "carriers",
+        "packaging"
+      ],
+      "tool_candidates": [
+        "precision scale",
+        "mortar and pestle",
+        "sieve",
+        "forming tools",
+        "drying racks",
+        "fire-resistant holder",
+        "ventilation"
+      ],
+      "technique_candidates": [
+        "material identification",
+        "milling",
+        "blending",
+        "forming",
+        "drying",
+        "storage",
+        "holder design",
+        "combustion observation",
+        "smoke review"
+      ],
+      "projects": [
+        {
+          "id": "incense-project-1",
+          "title": {
+            "es": "Muestrario botánico sin combustión",
+            "en": "Unburned botanical library"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Traceable dried botanicals/resins; sealed jars; labels; source/lot register.",
+          "quality_and_safety_checks": "Identity, contamination, moisture and allergens; do not inhale powders.",
+          "validation_plan": "Reference library without burning.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "incense-project-2",
+          "title": {
+            "es": "Soporte estable para incienso",
+            "en": "Stable incense holder"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Heat-resistant base with manufacturer data; stable geometry and tools.",
+          "quality_and_safety_checks": "Tip stability, heat transfer and ash containment; claims require testing.",
+          "validation_plan": "Holder prototype after physical heat/stability testing.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "incense-project-3",
+          "title": {
+            "es": "Protocolo de evaluación de humo",
+            "en": "Smoke evaluation protocol"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Known composition; controlled space; suitable measurement method; assessor.",
+          "quality_and_safety_checks": "Combustion consistency, particulate exposure, ventilation and fire risk.",
+          "validation_plan": "Protocol only; no exposure-safe or therapeutic claims.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        }
+      ]
+    },
+    "recycling": {
+      "material_candidates": [
+        "paper/cardboard",
+        "clean glass",
+        "known plastics",
+        "textiles",
+        "clean wood",
+        "metal"
+      ],
+      "tool_candidates": [
+        "gloves",
+        "eye protection",
+        "cutters",
+        "pliers",
+        "clamps",
+        "sanding/extraction tools",
+        "cleaning tools"
+      ],
+      "technique_candidates": [
+        "sorting",
+        "cleaning",
+        "deconstruction",
+        "cutting",
+        "joining",
+        "surface preparation",
+        "repair",
+        "mosaic",
+        "structural review",
+        "end-of-life review"
+      ],
+      "projects": [
+        {
+          "id": "recycling-project-1",
+          "title": {
+            "es": "Organizador de cartón recuperado",
+            "en": "Cardboard organiser"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Clean dry cardboard of known history; ruler; cutter; adhesive with SDS; finish.",
+          "quality_and_safety_checks": "Cleanliness, moisture, stability, sharp edges and adhesive compatibility.",
+          "validation_plan": "One organiser with provenance.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "recycling-project-2",
+          "title": {
+            "es": "Mosaico con fragmentos cerámicos",
+            "en": "Ceramic mosaic board"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known ceramic fragments; substrate; compatible adhesive/grout; eye/hand protection.",
+          "quality_and_safety_checks": "Sharp edges, dust, substrate strength, SDS and intended environment.",
+          "validation_plan": "Sample board after edge/bond inspection.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "recycling-project-3",
+          "title": {
+            "es": "Lámpara decorativa de reutilización",
+            "en": "Upcycled lamp concept"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known-origin clean material; certified electrical components; competent electrical work.",
+          "quality_and_safety_checks": "Electrical safety, heat clearance, stability and fire risk.",
+          "validation_plan": "Concept only until assessed/built by competent person; no mains-wiring DIY.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        }
+      ]
+    },
+    "textile": {
+      "material_candidates": [
+        "woven/knit fabrics",
+        "cotton/linen/wool fibres",
+        "thread",
+        "interfacing",
+        "cord",
+        "dyes and finishes"
+      ],
+      "tool_candidates": [
+        "guarded sewing machine",
+        "needles",
+        "scissors",
+        "rotary cutter/mat",
+        "measuring tape",
+        "iron",
+        "crochet/knitting tools"
+      ],
+      "technique_candidates": [
+        "hand stitch",
+        "machine seam",
+        "hemming",
+        "crochet",
+        "knitting",
+        "macramé",
+        "embroidery",
+        "dyeing",
+        "pattern adaptation",
+        "repair"
+      ],
+      "projects": [
+        {
+          "id": "textile-project-1",
+          "title": {
+            "es": "Muestrario de puntadas",
+            "en": "Stitch sampler"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known fabric/thread; hand needle or guarded machine; scissors; ruler.",
+          "quality_and_safety_checks": "Stitch consistency, fabric/thread match and needle handling.",
+          "validation_plan": "Sampler grid and thread/fabric log.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "textile-project-2",
+          "title": {
+            "es": "Bolsa reutilizable sencilla",
+            "en": "Reusable tote"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Fabric, thread, pattern, scissors, machine/needle and iron.",
+          "quality_and_safety_checks": "Seam strength, handle attachment, dimensions, wash and colour transfer.",
+          "validation_plan": "One bag; dimensions and wash test log.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "textile-project-3",
+          "title": {
+            "es": "Panel de macramé decorativo",
+            "en": "Macramé panel"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known cord/fibre; support rod; scissors; measuring tape.",
+          "quality_and_safety_checks": "Knot consistency, fibre shedding, load and hanging attachment.",
+          "validation_plan": "One panel with cord identity and dimensions.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        }
+      ]
+    },
+    "resins": {
+      "material_candidates": [
+        "exact epoxy systems",
+        "UV resin systems",
+        "hardeners",
+        "silicone moulds",
+        "pigments",
+        "fillers and inclusions",
+        "release agents"
+      ],
+      "tool_candidates": [
+        "dedicated scale",
+        "compatible mixing vessels",
+        "spatulas",
+        "moulds",
+        "splash goggles",
+        "product-compatible gloves",
+        "assessed extraction"
+      ],
+      "technique_candidates": [
+        "measure per technical data",
+        "mix",
+        "cast",
+        "layer",
+        "embed inclusion",
+        "manage bubbles per maker",
+        "cure",
+        "demould",
+        "finish/sand with controls"
+      ],
+      "projects": [
+        {
+          "id": "resins-project-1",
+          "title": {
+            "es": "Muestrario de curado del proveedor",
+            "en": "Supplier-specific cure samples"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Exact resin system; SDS/TDS; compatible moulds; scale; dedicated tools; specified PPE.",
+          "quality_and_safety_checks": "Ratios per product TDS; exposure, exotherm, ventilation, cure and waste per SDS.",
+          "validation_plan": "Samples only under product-specific controls; no generic PPE/cure claim.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "resins-project-2",
+          "title": {
+            "es": "Colgante encapsulado de prueba",
+            "en": "Encapsulated pendant study"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Identified resin; compatible mould; known dry inclusion; approved pigment.",
+          "quality_and_safety_checks": "Compatibility, exotherm, bubbles, cure, sanding dust and skin-contact finish.",
+          "validation_plan": "Non-wear study until cured/evaluated.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "resins-project-3",
+          "title": {
+            "es": "Panel de lijado y acabado",
+            "en": "Sanding/finish panel"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Fully cured supplier-approved sample; approved wet/dry method; extraction and assessed PPE.",
+          "quality_and_safety_checks": "Dust, cure state, speed/heat and waste collection.",
+          "validation_plan": "Test panel only; do not sand uncured/unknown resin.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        }
+      ]
+    },
+    "miniatures": {
+      "material_candidates": [
+        "styrene kits",
+        "resin/metal parts",
+        "modelling putty",
+        "primers",
+        "acrylic paints",
+        "pigments",
+        "terrain materials",
+        "adhesives"
+      ],
+      "tool_candidates": [
+        "flush cutters",
+        "hobby knife",
+        "files",
+        "sanding sticks",
+        "brushes",
+        "assessed airbrush setup",
+        "clamps",
+        "scale ruler"
+      ],
+      "technique_candidates": [
+        "assembly",
+        "seam filling",
+        "priming",
+        "base coating",
+        "layering",
+        "dry brushing",
+        "washes",
+        "weathering",
+        "terrain/sculpting",
+        "low-voltage lighting"
+      ],
+      "projects": [
+        {
+          "id": "miniatures-project-1",
+          "title": {
+            "es": "Diorama de escena sencilla",
+            "en": "Simple scene diorama"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known substrate; terrain materials; paints/adhesives with SDS; cutting tools.",
+          "quality_and_safety_checks": "Scale, adhesive/paint ventilation, dust and sharp tools.",
+          "validation_plan": "One display diorama with list.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "miniatures-project-2",
+          "title": {
+            "es": "Figura imprimada y pintada",
+            "en": "Primed and painted miniature"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Commercial miniature; primer; paints; brushes; ventilation; SDS.",
+          "quality_and_safety_checks": "Surface prep, primer compatibility, paint handling and small-parts risk.",
+          "validation_plan": "One figure with product/lot traceability.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "miniatures-project-3",
+          "title": {
+            "es": "Escena con iluminación LED de baja tensión",
+            "en": "Low-voltage LED scene"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Commercial low-voltage LED kit; insulated wiring; switch; enclosure; maker instructions.",
+          "quality_and_safety_checks": "Kit voltage/current limits; strain relief; heat and battery access.",
+          "validation_plan": "Prototype only; no mains wiring.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        }
+      ]
+    },
+    "decor": {
+      "material_candidates": [
+        "paper",
+        "wood",
+        "plaster",
+        "fabric",
+        "glass/ceramic",
+        "adhesives",
+        "paints",
+        "sealants",
+        "binding materials"
+      ],
+      "tool_candidates": [
+        "cutting mat",
+        "craft knife",
+        "scissors",
+        "brushes",
+        "rollers",
+        "clamps",
+        "dust-controlled sanding tools",
+        "binding tools"
+      ],
+      "technique_candidates": [
+        "decoupage",
+        "transfer",
+        "scrapbooking",
+        "bookbinding",
+        "mosaic",
+        "plaster relief",
+        "surface painting",
+        "sealing",
+        "furniture refresh",
+        "packaging"
+      ],
+      "projects": [
+        {
+          "id": "decor-project-1",
+          "title": {
+            "es": "Panel de decoupage",
+            "en": "Decoupage panel"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known substrate; paper; adhesive/sealer with SDS; brush and cutting tools.",
+          "quality_and_safety_checks": "Adhesive compatibility, warping, cure and ventilation.",
+          "validation_plan": "One panel with named products.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "decor-project-2",
+          "title": {
+            "es": "Cuaderno scrapbook",
+            "en": "Scrapbook notebook"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Paper; adhesives; tools; cover and binding components.",
+          "quality_and_safety_checks": "Adhesive longevity, sharp tools, pigment transfer and archival claims.",
+          "validation_plan": "Sample pages and inventory.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        },
+        {
+          "id": "decor-project-3",
+          "title": {
+            "es": "Bandeja de relieve decorativo",
+            "en": "Relief tray"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known tray substrate; plaster/paste; paints; sealant; SDS-based PPE.",
+          "quality_and_safety_checks": "Weight, adhesion, edge durability; heat/water resistance only if tested.",
+          "validation_plan": "Decorative tray; no food-contact claim.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "pending_supplier_quotes",
+          "dimensions": "to_be_defined_by_prototype",
+          "commercial_use": "blocked_pending_validation"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "generated_at": "2026-12-12",
+  "version": 1,
+  "rights_default": "link_only",
+  "records": [
+    {
+      "id": "echa-candles-clp-2025",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Complying with CLP when making or importing candles",
+      "creator": "European Chemicals Agency / Publications Office of the European Union",
+      "url": "https://op.europa.eu/en/publication-detail/-/publication/e3e46b67-2bc3-11f0-8a44-01aa75ed71a1",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Latest located EU/EEA guidance: candle and wax-melt mixtures may trigger REACH/CLP duties according to classification and composition; supplier SDS is a key input.",
+      "limitations": "Does not validate formulations, wick sizes, vessels, emissions or combustion performance."
+    },
+    {
+      "id": "eu-cosmetics-regulation-1223-2009",
+      "discipline_scope": [
+        "soap",
+        "perfumery"
+      ],
+      "title": "Regulation (EC) No 1223/2009 on cosmetic products",
+      "creator": "European Union",
+      "url": "https://eur-lex.europa.eu/eli/reg/2009/1223/2024-04-04/eng",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Legal framework for cosmetic products, including responsible person and placing products on the EU market.",
+      "limitations": "Confirm intended purpose and claims; this record is not a compliance opinion."
+    },
+    {
+      "id": "eu-cpnp-portal",
+      "discipline_scope": [
+        "soap",
+        "perfumery"
+      ],
+      "title": "Cosmetic Products Notification Portal (CPNP)",
+      "creator": "European Commission",
+      "url": "https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-product-notification-portal_en",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Official portal and explanation of notification duties under Article 13.",
+      "limitations": "Notification does not replace safety assessment or other statutory duties."
+    },
+    {
+      "id": "ifra-standards",
+      "discipline_scope": [
+        "perfumery",
+        "incense",
+        "candles",
+        "soap"
+      ],
+      "title": "IFRA Standards",
+      "creator": "International Fragrance Association",
+      "url": "https://ifrafragrance.org/initiatives-positions/safe-use-fragrance-science/ifra-standards",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Voluntary industry risk-management standards that restrict, prohibit or set specifications for certain fragrance ingredients.",
+      "limitations": "Conformity certificate does not replace safety assessment or applicable law; intended-use category and current amendment must be checked."
+    },
+    {
+      "id": "ifra-code-practice",
+      "discipline_scope": [
+        "perfumery",
+        "incense",
+        "candles",
+        "soap"
+      ],
+      "title": "IFRA Code of Practice",
+      "creator": "International Fragrance Association",
+      "url": "https://ifrafragrance.org/initiatives-positions/safe-use-fragrance-science/ifra-standards/ifra-code-of-practice",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Explains safe use, regulatory compliance and good operating practices.",
+      "limitations": "Industry code; not a substitute for EU legal assessment."
+    },
+    {
+      "id": "euosha-epoxy-exposure",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Occupational exposure to epoxy resins",
+      "creator": "European Agency for Safety and Health at Work (EU-OSHA)",
+      "url": "https://oshwiki.osha.europa.eu/en/themes/occupational-exposure-epoxy-resins",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Describes skin and inhalation exposure routes, sensitisation and control measures.",
+      "limitations": "Exact product SDS/TDS and assessment control PPE; generic PPE statements do not apply to all resin systems."
+    },
+    {
+      "id": "poisoncontrol-soapmaking",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Is it safe to make soap at home?",
+      "creator": "Poison Control",
+      "url": "https://www.poison.org/articles/is-it-safe-to-make-soap",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Describes caustic lye hazards and precautions; identifies pre-made melt-and-pour bases as a lower-risk alternative to handling lye.",
+      "limitations": "US consumer-health source; not EU cosmetics law and not a validated production recipe."
+    },
+    {
+      "id": "govuk-sodium-hydroxide",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Sodium hydroxide: chemical risks to human health",
+      "creator": "UK Health Security Agency / GOV.UK",
+      "url": "https://www.gov.uk/chemical-risks-to-human-health/sodium-hydroxide",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Health hazards and exposure considerations for sodium hydroxide.",
+      "limitations": "Follow exact product SDS, local emergency procedures and competent safety review."
+    },
+    {
+      "id": "hse-sewing-machines",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Sewing machines: machinery safety",
+      "creator": "UK Health and Safety Executive",
+      "url": "https://www.hse.gov.uk/textiles/machinery/sewing-machines.htm",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Machine guarding, needle guards, lighting, posture, maintenance and safe isolation during adjustments or needle changes.",
+      "limitations": "Workplace guidance; adapt through task-specific assessment and machine manual."
+    },
+    {
+      "id": "rio-grande-wire-guide",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "Guide to buying jewelry wire",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/guide-to-buying-jewelry-wire-from-rio-grande",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Technical orientation for jewellery wire selection and terminology.",
+      "limitations": "Confirm alloy, temper, diameter, coating and supplier specifications for each SKU."
+    },
+    {
+      "id": "rio-grande-metal-hardness",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "Understanding metal hardness",
+      "creator": "Rio Grande",
+      "url": "https://prod.riogrande.com/knowledge-hub/articles/understanding-metal-hardness/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Introduces hardness and work-hardening considerations relevant to jewellery metal forming.",
+      "limitations": "Do not infer wire temper from a generic description; consult exact product datasheets."
+    },
+    {
+      "id": "rio-grande-silver-types",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "Types of silver metals for jewelry",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/the-rio-grande-guide-to-types-of-silver-metals-for-jewelry",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Reference to distinguish silver material types used in jewellery.",
+      "limitations": "Confirm hallmarking, alloy composition and local consumer-product requirements."
+    },
+    {
+      "id": "echa-candles-fact-sheet-2024",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Fact sheet on candles under CLP (2024 edition)",
+      "creator": "European Chemicals Agency",
+      "url": "https://echa.europa.eu/documents/10162/17217/candle_fact_sheet.pdf",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Earlier ECHA explanatory fact sheet; historical cross-reference for candle mixture classification and SDS inputs.",
+      "limitations": "A newer 2025 edition exists; use the 2025 publication as primary current reference."
+    }
+  ]
+}
