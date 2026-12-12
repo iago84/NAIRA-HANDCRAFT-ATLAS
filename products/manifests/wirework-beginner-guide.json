@@ -1,0 +1,55 @@
+{
+  "product_id": "wirework-beginner-guide",
+  "title": {
+    "es": "Alambrismo desde cero",
+    "en": "Wirework from Scratch"
+  },
+  "version": "0.1.0",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "format": "A4",
+  "required_record_ids": [
+    "wirework-simple-loop",
+    "wirework-wrapped-loop",
+    "wirework-jump-ring-connection",
+    "wirework-straightening",
+    "wirework-coils-spirals",
+    "wirework-wrapped-links",
+    "wirework-connector-chain",
+    "wirework-pendant-bail",
+    "wirework-basic-frame-wrap",
+    "wirework-finishing-inspection",
+    "wirework-practice-chain-from-loops",
+    "wirework-project-pendant",
+    "wirework-project-earrings",
+    "wirework-round-nose-pliers",
+    "wirework-chain-nose-pliers",
+    "wirework-flush-cutters",
+    "wirework-nylon-jaw-pliers",
+    "wirework-craft-wire",
+    "wirework-head-pins"
+  ],
+  "product_rights_review": {
+    "status": "pending",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  "original_assets": {
+    "cover": null,
+    "diagrams": [],
+    "project_photos": []
+  },
+  "release_policy": {
+    "required_evidence_level": [
+      "tested",
+      "expert-reviewed"
+    ],
+    "required_status": [
+      "approved",
+      "published"
+    ],
+    "required_commercial_eligibility": "eligible"
+  }
+}

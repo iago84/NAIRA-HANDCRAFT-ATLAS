@@ -1,14 +1,83 @@
-# Structured Atlas data
+# NAIRA HANDCRAFT ATLAS
 
-JSON records under this directory are the canonical editorial source for the Atlas and future NAIRA CONTENT PLATFORM products.
+**An open, bilingual craft knowledge atlas by NAIRA Studio.**
 
-- `techniques/`: technique articles.
-- `tools/`: tool references.
-- `materials/`: material references.
-- `projects/`: project briefs and tested builds.
-- `resources/`: curated external tutorials and references.
-- `manifest.json`: initial wirework record inventory.
+Live site: https://iago84.github.io/NAIRA-HANDCRAFT-ATLAS/
 
-Each record has a stable ID and bilingual metadata. Validate with `python scripts/validate_content.py`. The normative schema is `schemas/content-record.schema.json`.
+The Atlas is a public, static reference library for handmade crafts. It organises disciplines, techniques, materials, tools, project ideas and carefully attributed learning resources. Its editorial research can later feed printable guides and collections published through **NAIRA-CONTENT-PLATFORM**.
 
-A researched record is not physically tested. Never upgrade evidence without a documented real-world test. Public availability and attribution do not grant redistribution rights.
+## Editorial scope
+
+1. Wirework and jewellery
+2. Cold porcelain and modelling
+3. Masks and decorative art
+4. Handmade candles
+5. Handmade soap
+6. Artisan perfumery
+7. Incense and home fragrance
+8. Creative upcycling and reuse
+9. Textile crafts
+10. Resin and specialist materials
+11. Miniatures and dioramas
+12. Decor and mixed media
+
+## Current MVP
+
+- Responsive static website (HTML, CSS and vanilla JavaScript).
+- Spanish and English interface.
+- Search across disciplines and technique names/descriptions.
+- Filter by skill level.
+- Category detail dialogs with a starter technique taxonomy.
+- Pinterest and YouTube discovery links.
+- No backend, account system, tracking or paid content.
+- GitHub Pages deployment workflow.
+
+The initial catalogue is a structured editorial index, **not a claim that every technique article has already been researched, tested or validated**. Detailed instructions will be added with source review and safety checks.
+
+## Editorial knowledge system
+
+The canonical content lives in bilingual JSON records under `data/`. Each record is checked against `schemas/content-record.schema.json`. The editorial charter, source policy, safety gates and reusable skills are documented in `docs/` and `.editorial/skills/`.
+
+The first structured discipline library is Wirework/Alambrismo. Its public page is generated at build time at `/wirework/` from `data/manifest.json`; do not edit the generated page by hand.
+
+## Validation and builds
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m unittest discover -s tests -v
+python scripts/validate_content.py
+python scripts/build_wirework_page.py
+python scripts/build_product_pdf.py --check-readiness
+```
+
+The commercial PDF builder uses fail-closed release gates. The first product remains blocked until its required records, practical evidence, rights review and original assets are complete.
+
+## Run locally
+
+```bash
+python -m http.server 8000
+```
+
+Open http://localhost:8000.
+
+## GitHub Pages
+
+The workflow in `.github/workflows/pages.yml` publishes the repository root to GitHub Pages on pushes to `main`. In repository settings, choose **Settings → Pages → Build and deployment → Source: GitHub Actions** if it is not already selected.
+
+## Content principles
+
+- Cite the original creator or publisher for tutorials and images.
+- Link to Pinterest pins as discovery references; do not download and republish creators' work without permission.
+- Embed videos only when the platform and creator permit embedding.
+- Keep inspiration, researched information, tested procedures and original NAIRA material clearly distinguished.
+- Include suitable PPE, ventilation, chemical handling, fire prevention and disposal notes where relevant.
+- Never present a recipe as safe merely because it appears in a video or pin.
+- Keep external-resource metadata and review dates in the content records.
+
+## Relationship to NAIRA CONTENT PLATFORM
+
+The Atlas is the open discovery and knowledge layer. NAIRA CONTENT PLATFORM remains the separate publishing, packaging, licensing, subscription and private-delivery system. Atlas entries may become source briefs for premium PDFs, but third-party photographs, patterns and tutorials are not automatically licensed for reuse.
+
+## Licence
+
+Original code and editorial text are licensed under MIT unless otherwise stated. Third-party media, linked tutorials and trademarks remain under their respective owners' rights. See [Sources and Licensing](docs/SOURCES_AND_LICENSING.md).

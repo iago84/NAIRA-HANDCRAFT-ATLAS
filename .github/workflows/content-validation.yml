@@ -1,0 +1,27 @@
+name: Validate editorial content
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validation dependencies
+        run: python -m pip install -r requirements-dev.txt
+      - name: Run validator tests
+        run: python -m unittest discover -s tests -v
+      - name: Build wirework encyclopedia page
+        run: python scripts/build_wirework_page.py
+      - name: Validate Atlas records
+        run: python scripts/validate_content.py
+      - name: Check commercial product readiness
+        run: python scripts/build_product_pdf.py --check-readiness

@@ -1,0 +1,101 @@
+{
+  "id": "discipline-recycling",
+  "record_type": "discipline",
+  "title": {
+    "es": "Reciclaje y reutilización creativa",
+    "en": "Creative recycling and upcycling"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "medium",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Transformación de materiales recuperados en objetos útiles y decorativos.",
+    "en": "Turning recovered materials into useful and decorative objects."
+  },
+  "content": {
+    "subtopics": [
+      {
+        "es": "papel",
+        "en": "papel"
+      },
+      {
+        "es": "cartón",
+        "en": "cartón"
+      },
+      {
+        "es": "plástico",
+        "en": "plástico"
+      },
+      {
+        "es": "vidrio",
+        "en": "vidrio"
+      },
+      {
+        "es": "mosaico",
+        "en": "mosaico"
+      },
+      {
+        "es": "madera",
+        "en": "madera"
+      },
+      {
+        "es": "palés",
+        "en": "palés"
+      },
+      {
+        "es": "textiles",
+        "en": "textiles"
+      },
+      {
+        "es": "latas",
+        "en": "latas"
+      },
+      {
+        "es": "metal",
+        "en": "metal"
+      },
+      {
+        "es": "limpieza",
+        "en": "limpieza"
+      },
+      {
+        "es": "clasificación",
+        "en": "clasificación"
+      },
+      {
+        "es": "corte",
+        "en": "corte"
+      },
+      {
+        "es": "lijado",
+        "en": "lijado"
+      },
+      {
+        "es": "reparación",
+        "en": "reparación"
+      },
+      {
+        "es": "reciclabilidad",
+        "en": "reciclabilidad"
+      }
+    ],
+    "research_queue": {
+      "es": "Investigar materiales, herramientas, técnicas, proveedores, tutoriales ES/EN, seguridad, normativa y proyectos originales.",
+      "en": "Research materials, tools, techniques, suppliers, ES/EN tutorials, safety, regulation and original projects."
+    },
+    "validation_gates": {
+      "es": "No marcar técnicas como probadas sin prototipo documentado; productos cosméticos, químicos o de combustión requieren revisión especializada y legal antes de comercializarse.",
+      "en": "Do not mark techniques tested without documented prototypes; cosmetic, chemical or combustion products require specialist and legal review before sale."
+    }
+  }
+}

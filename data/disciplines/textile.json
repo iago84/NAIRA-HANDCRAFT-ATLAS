@@ -1,0 +1,93 @@
+{
+  "id": "discipline-textile",
+  "record_type": "discipline",
+  "title": {
+    "es": "Textil, costura y fibras",
+    "en": "Textiles, sewing and fibres"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "medium",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Construcción y ornamentación con fibras y tejidos.",
+    "en": "Construction and embellishment using fibres and fabrics."
+  },
+  "content": {
+    "subtopics": [
+      {
+        "es": "costura",
+        "en": "costura"
+      },
+      {
+        "es": "máquina",
+        "en": "máquina"
+      },
+      {
+        "es": "crochet",
+        "en": "crochet"
+      },
+      {
+        "es": "punto",
+        "en": "punto"
+      },
+      {
+        "es": "macramé",
+        "en": "macramé"
+      },
+      {
+        "es": "bordado",
+        "en": "bordado"
+      },
+      {
+        "es": "fieltro",
+        "en": "fieltro"
+      },
+      {
+        "es": "teñido",
+        "en": "teñido"
+      },
+      {
+        "es": "estampación",
+        "en": "estampación"
+      },
+      {
+        "es": "patronaje",
+        "en": "patronaje"
+      },
+      {
+        "es": "tallas",
+        "en": "tallas"
+      },
+      {
+        "es": "acabados",
+        "en": "acabados"
+      },
+      {
+        "es": "reparación",
+        "en": "reparación"
+      },
+      {
+        "es": "upcycling",
+        "en": "upcycling"
+      }
+    ],
+    "research_queue": {
+      "es": "Investigar materiales, herramientas, técnicas, proveedores, tutoriales ES/EN, seguridad, normativa y proyectos originales.",
+      "en": "Research materials, tools, techniques, suppliers, ES/EN tutorials, safety, regulation and original projects."
+    },
+    "validation_gates": {
+      "es": "No marcar técnicas como probadas sin prototipo documentado; productos cosméticos, químicos o de combustión requieren revisión especializada y legal antes de comercializarse.",
+      "en": "Do not mark techniques tested without documented prototypes; cosmetic, chemical or combustion products require specialist and legal review before sale."
+    }
+  }
+}

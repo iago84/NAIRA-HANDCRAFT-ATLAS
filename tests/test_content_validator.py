@@ -1,0 +1,23 @@
+import json, tempfile, unittest
+from pathlib import Path
+from scripts.validate_content import validate_record, validate_directory
+SCHEMA=json.loads(Path("schemas/content-record.schema.json").read_text(encoding="utf-8"))
+def valid_record():
+ return {"id":"wirework-basic-loop","record_type":"technique","title":{"es":"Lazo simple","en":"Simple loop"},"status":"draft","evidence_level":"researched","risk_level":"low","languages":["es","en"],"author":"NAIRA Studio","created_at":"2026-12-12","updated_at":"2026-12-12","sources":[{"id":"source-simple-loop","title":"How to Create a Simple Wire Loop","creator":"Beadaholique","url":"https://beadaholique.com/blogs/techniques-guides/how-to-create-a-simple-wire-loop","resource_type":"article","language":"en","reviewed_at":"2026-12-12","rights":{"reuse":"link_only","embedding":"not_applicable"}}],"related_records":[],"commercial_eligibility":"pending"}
+class ContentValidatorTests(unittest.TestCase):
+ def test_accepts_well_formed_researched_record(self): self.assertEqual(validate_record(valid_record(),SCHEMA),[])
+ def test_rejects_missing_stable_identifier(self):
+  r=valid_record(); del r["id"]; self.assertTrue(validate_record(r,SCHEMA))
+ def test_rejects_unknown_rights_for_commercial_record(self):
+  r=valid_record(); r["commercial_eligibility"]="eligible"; r["sources"][0]["rights"]["reuse"]="unknown"; self.assertTrue(validate_record(r,SCHEMA))
+ def test_rejects_high_risk_published_without_safety_approval(self):
+  r=valid_record(); r["risk_level"]="high"; r["status"]="published"; r["safety_review"]={"status":"pending","reviewer":None,"reviewed_at":None}; self.assertTrue(validate_record(r,SCHEMA))
+ def test_detects_duplicate_ids(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   p=Path(tmp); (p/"a.json").write_text(json.dumps(valid_record())); (p/"b.json").write_text(json.dumps(valid_record()))
+   self.assertTrue(any("duplicate id" in e.lower() for e in validate_directory(p,SCHEMA)))
+ def test_manifest_index_is_not_validated_as_record(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   p=Path(tmp); (p/"manifest.json").write_text(json.dumps({"version":1,"records":[]})); (p/"record.json").write_text(json.dumps(valid_record()))
+   self.assertEqual(validate_directory(p,SCHEMA),[])
+if __name__=="__main__": unittest.main()

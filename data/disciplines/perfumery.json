@@ -1,0 +1,89 @@
+{
+  "id": "discipline-perfumery",
+  "record_type": "discipline",
+  "title": {
+    "es": "Perfumería artesanal",
+    "en": "Artisan perfumery"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "high",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Composición de fragancias, acordes y productos perfumados.",
+    "en": "Fragrance composition, accords and scented products."
+  },
+  "content": {
+    "subtopics": [
+      {
+        "es": "familias olfativas",
+        "en": "familias olfativas"
+      },
+      {
+        "es": "notas",
+        "en": "notas"
+      },
+      {
+        "es": "materias primas",
+        "en": "materias primas"
+      },
+      {
+        "es": "acordes",
+        "en": "acordes"
+      },
+      {
+        "es": "diluciones",
+        "en": "diluciones"
+      },
+      {
+        "es": "disolventes",
+        "en": "disolventes"
+      },
+      {
+        "es": "perfumes alcohólicos",
+        "en": "perfumes alcohólicos"
+      },
+      {
+        "es": "sólidos",
+        "en": "sólidos"
+      },
+      {
+        "es": "maceración",
+        "en": "maceración"
+      },
+      {
+        "es": "estabilidad",
+        "en": "estabilidad"
+      },
+      {
+        "es": "IFRA",
+        "en": "IFRA"
+      },
+      {
+        "es": "alérgenos",
+        "en": "alérgenos"
+      },
+      {
+        "es": "etiquetado",
+        "en": "etiquetado"
+      }
+    ],
+    "research_queue": {
+      "es": "Investigar materiales, herramientas, técnicas, proveedores, tutoriales ES/EN, seguridad, normativa y proyectos originales.",
+      "en": "Research materials, tools, techniques, suppliers, ES/EN tutorials, safety, regulation and original projects."
+    },
+    "validation_gates": {
+      "es": "No marcar técnicas como probadas sin prototipo documentado; productos cosméticos, químicos o de combustión requieren revisión especializada y legal antes de comercializarse.",
+      "en": "Do not mark techniques tested without documented prototypes; cosmetic, chemical or combustion products require specialist and legal review before sale."
+    }
+  }
+}
