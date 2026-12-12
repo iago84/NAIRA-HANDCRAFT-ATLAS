@@ -13,7 +13,7 @@ def validate_record(record, schema):
 def validate_directory(directory, schema):
     errors, seen = [], {}
     for path in sorted(Path(directory).rglob("*.json")):
-        if path.name == "manifest.json":
+        if path.name in {"manifest.json", "shared-sources.json", "safety-matrix.json", "cross-discipline-proposals.json"}:
             continue
         try:
             record = json.loads(path.read_text(encoding="utf-8"))
