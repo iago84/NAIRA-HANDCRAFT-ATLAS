@@ -589,6 +589,81 @@
       },
       "relevance": "Supplier separates Arts & Crafts, Deep Pour, Table Top, UV and Silicone systems, publishes user/technical information and states current SDS are supplied on request for the named product and country.",
       "limitations": "Do not treat low odour as absence of hazard. Obtain the current EU-market SDS for the exact product; uncured epoxy may cause skin irritation and sensitisation."
+    },
+    {
+      "id": "rio-grande-copper-wire-132506",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "Copper half-round wire 132506 — product specifications",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/product/copper-half-round-wire-1-lb.-spool-dead-soft/132506GP/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product listing identifies item 132506 as CDA #110 copper, 99.9% pure, dead-soft, half-round, 6 gauge, with listed dimensions and spool length.",
+      "limitations": "US supplier specification for this SKU only. Gauge and dimensions must be preserved as stated; do not generalise to other copper wire, tempers or suppliers. Check current availability and market-specific product details."
+    },
+    {
+      "id": "cosyowl-fragrance-oil-documentation",
+      "discipline_scope": [
+        "perfumery",
+        "candles",
+        "soap"
+      ],
+      "title": "Fragrance and essential oil data sheets — SDS, CLP, IFRA and allergen files",
+      "creator": "Cosy Owl",
+      "url": "https://cosyowl.com/fragrance-and-essential-oil-data-sheets/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Supplier index exposes product-coded fragrance entries and document categories including SDS, CLP concentration sheets, IFRA information and allergen declarations; example product code TCDL-CFRA-BOWL-N1MT.",
+      "limitations": "Retrieve the documents for the exact fragrance SKU, concentration, intended application and current revision. Do not copy limits from one fragrance or application to another; supplier documents do not replace finished-product safety assessment or EU legal compliance."
+    },
+    {
+      "id": "perfumedom-eu-regulatory-docs",
+      "discipline_scope": [
+        "perfumery"
+      ],
+      "title": "SDS and IFRA documentation for fragrance oils and essential oils",
+      "creator": "Perfumedom / Helessence S.M.P.C.",
+      "url": "https://perfumedom.com/contact-us/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "EU-based supplier states SDS, IFRA certificates and allergen declarations are provided for its fragrance oils, essential oils and aroma molecules.",
+      "limitations": "This is a supplier documentation statement, not an individual product specification. Obtain exact SKU documents and verify IFRA intended-use category, market, revision and finished-product regulatory pathway."
+    },
+    {
+      "id": "staedtler-fimo-professional-8041",
+      "discipline_scope": [
+        "miniatures",
+        "decor"
+      ],
+      "title": "FIMO professional 8041 oven-hardening modelling clay",
+      "creator": "STAEDTLER",
+      "url": "https://www.staedtler.com/es/es/productos/pasta-para-modelar-y-accesorios-fimo/fimo-professional/fimo-professional-8041-arcilla-para-modelar-secado-al-horno-m8041/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact article 8041 is described as oven-hardening modelling clay with firm consistency and dimensional stability; manufacturer lists 110 °C for 30 minutes and applications including jewellery, home decoration and doll modelling.",
+      "limitations": "Parameters apply only to the named product and current packaging/instructions. Use a dedicated non-food oven/workflow and follow the current manufacturer safety instructions; do not transfer cure settings to other polymer clays."
     }
   ]
 }
