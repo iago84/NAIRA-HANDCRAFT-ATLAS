@@ -31,8 +31,9 @@ The Atlas is a public, static reference library for handmade crafts. It organise
 - Pinterest and YouTube discovery links.
 - No backend, account system, tracking or paid content.
 - GitHub Pages deployment workflow.
+- Installable PWA foundation: web app manifest, service worker, offline fallback, app icons and installation guidance. Browser/device certification remains a release check.
 
-The initial catalogue is a structured editorial index, **not a claim that every technique article has already been researched, tested or validated**. Detailed instructions will be added with source review and safety checks.
+The initial catalogue is a structured editorial index, **not a claim that every technique article has already been researched, tested or validated**. The next production gate is documented in [`docs/PRODUCTION_RESEARCH_GATES.md`](docs/PRODUCTION_RESEARCH_GATES.md): exact products/SKUs, manufacturer TDS/SDS, sourced procedures, tutorial curation and independent review. Detailed instructions will be added with source review and safety checks.
 
 ## Editorial knowledge system
 
@@ -51,6 +52,10 @@ python scripts/build_product_pdf.py --check-readiness
 ```
 
 The commercial PDF builder uses fail-closed release gates. The first product remains blocked until its required records, practical evidence, rights review and original assets are complete.
+
+## Progressive Web App
+
+The Atlas includes a project-path-aware PWA shell for GitHub Pages. See [`docs/PWA_IMPLEMENTATION.md`](docs/PWA_IMPLEMENTATION.md) for installability, offline behaviour, platform limitations and the test matrix. The service worker caches the application shell and same-origin assets; external tutorials, fonts and media remain network-dependent.
 
 ## Run locally
 
