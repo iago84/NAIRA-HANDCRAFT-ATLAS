@@ -1,11 +1,14 @@
-# Data directory
+# Structured Atlas data
 
-Structured content records will be added here as the Atlas grows.
+JSON records under this directory are the canonical editorial source for the Atlas and future NAIRA CONTENT PLATFORM products.
 
-Proposed files:
-- `categories.json` — category metadata and translations.
-- `techniques/` — one JSON record per technique.
-- `resources.json` — Pinterest pins, original websites and video records.
-- `materials.json` — material and tool reference records.
+- `techniques/`: technique articles.
+- `tools/`: tool references.
+- `materials/`: material references.
+- `projects/`: project briefs and tested builds.
+- `resources/`: curated external tutorials and references.
+- `manifest.json`: initial wirework record inventory.
 
-Use the schema described in [CONTENT_MODEL.md](../docs/CONTENT_MODEL.md). Keep source attribution and rights data with each external asset.
+Each record has a stable ID and bilingual metadata. Validate with `python scripts/validate_content.py`. The normative schema is `schemas/content-record.schema.json`.
+
+A researched record is not physically tested. Never upgrade evidence without a documented real-world test. Public availability and attribution do not grant redistribution rights.

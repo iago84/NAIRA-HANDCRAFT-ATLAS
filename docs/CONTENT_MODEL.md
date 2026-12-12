@@ -1,52 +1,40 @@
-# Content model
+# Content model and schema
 
-The Atlas uses a consistent editorial record for every technique. The visible starter catalogue currently lives in `assets/js/catalog.js`; future articles should move to structured JSON records under `data/`.
+Structured Atlas records are UTF-8 JSON under `data/`. The normative contract is `schemas/content-record.schema.json`.
 
-## Technique record
+## Record types
+`discipline`, `technique`, `tool`, `material`, `project`, `resource`.
 
-| Field | Purpose |
-|---|---|
-| id | Stable, URL-safe identifier |
-| category_id | Parent discipline |
-| title.es / title.en | Bilingual title |
-| summary.es / summary.en | Short explanation |
-| difficulty | beginner, intermediate, advanced |
-| estimated_time | Honest estimate, where known |
-| materials | Materials and quantities |
-| tools | Tools and alternatives |
-| prerequisites | Prior skills or knowledge |
-| steps | Ordered instructions, each with a clear action |
-| troubleshooting | Common defects and causes |
-| variations | Safe variations and design ideas |
-| safety | PPE, ventilation, heat, chemicals, dust and disposal |
-| references | Source records with attribution and review date |
-| videos | Video URLs, embed permission/status and creator |
-| pinterest | Discovery pins/boards, not presumed licences |
-| validation | idea, research, reviewed, tested, needs_update |
-| last_reviewed | ISO date |
-| author | Original author/editor |
-| rights | Rights statement for original text and assets |
+## Required metadata
+Stable kebab-case ID, bilingual title, type, status, evidence level, risk level, language list, author, created/updated dates, source records, related record IDs and commercial eligibility.
 
-## Editorial validation states
+## Editorial states
+- `idea`: proposed subject, not researched.
+- `research`: evidence collection in progress.
+- `draft`: structured content being prepared.
+- `review`: awaiting one or more gates.
+- `approved`: gates passed for the declared scope.
+- `published`: public Atlas record.
+- `withdrawn`: no longer recommended or reliable.
 
-- **idea:** a topic proposed for research.
-- **research:** sources being collected and compared.
-- **reviewed:** information checked against reliable sources; no physical test is implied.
-- **tested:** the procedure was actually performed and its conditions/results documented.
-- **needs_update:** the entry needs review because a source, product or rule changed.
+## Evidence levels
+- `unverified`: insufficient research.
+- `researched`: sources reviewed; not physically tested.
+- `partially-tested`: some steps/materials tested; limits recorded.
+- `tested`: procedure performed under recorded conditions.
+- `expert-reviewed`: competent review of a defined scope.
 
-Never label an entry as tested unless someone has recorded the actual test.
+Evidence level and publication status are separate. A record may be published as researched only if its limitations are clear; do not imply practical testing.
 
-## Difficulty guidelines
+## Rights and commercial eligibility
+Source rights describe reuse permission for the referenced asset. `link_only` means link to the original and do not republish the asset. A commercial derivative may cite a link-only source as research while independently creating its own text, images and patterns. Unknown reuse rights block a commercial eligibility decision.
 
-- beginner: minimal tools, low complexity and manageable risks with normal precautions.
-- intermediate: requires control of multiple operations, tools or materials.
-- advanced: requires specialist skill, controlled conditions or more complex risk management.
+## Safety gate
+High-risk content cannot be published without a recorded approved safety review. AI safety assessment is preliminary triage only and does not replace competent review.
 
-Difficulty is not a safety rating. A beginner-friendly activity may still require strict precautions.
-
-## PDF opportunity mapping
-
-For future NAIRA CONTENT PLATFORM briefs, identify audience, skill level, original value beyond the free Atlas entry, original diagrams/photographs/templates required, bill of materials, cost assumptions, practical validation status, rights clearance, version and review date.
-
-A paid PDF must add coherent value (original patterns, a full project sequence, printable templates, tested recipes or a curated collection), not simply repackage third-party material.
+## Validation
+```bash
+python -m pip install -r requirements-dev.txt
+python -m unittest discover -s tests -v
+python scripts/validate_content.py
+```
