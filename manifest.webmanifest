@@ -1,0 +1,19 @@
+{
+  "id": "/NAIRA-HANDCRAFT-ATLAS/",
+  "name": "NAIRA Handcraft Atlas",
+  "short_name": "NAIRA Atlas",
+  "description": "Bilingual craft knowledge atlas by NAIRA Studio.",
+  "lang": "es",
+  "start_url": "/NAIRA-HANDCRAFT-ATLAS/",
+  "scope": "/NAIRA-HANDCRAFT-ATLAS/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f4f0e8",
+  "theme_color": "#17251f",
+  "categories": ["education", "books", "lifestyle"],
+  "icons": [
+    {"src": "assets/icons/atlas-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
+    {"src": "assets/icons/atlas-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable"}
+  ]
+}
