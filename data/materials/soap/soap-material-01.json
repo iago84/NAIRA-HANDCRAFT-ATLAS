@@ -41,6 +41,19 @@
         "reuse": "link_only",
         "embedding": "not_checked"
       }
+    },
+    {
+      "id": "resinpro-easysoap-documents",
+      "title": "EasySoap pre-made soap base — SDS and TDS index",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/documentiacion-sds-tds/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
     }
   ],
   "related_records": [],
@@ -51,8 +64,8 @@
   },
   "content": {
     "scope": {
-      "es": "Registro candidato para investigación técnica. Confirmar variante, composición, fabricante y uso previsto antes de recomendarlo.",
-      "en": "Candidate record for technical research. Confirm variant, composition, manufacturer and intended use before recommendation."
+      "es": "Referencia comercial localizada: ResinPro EasySoap, base preformulada para jabón. El proveedor lista SDS separadas para las variantes blanca y transparente y una TDS compartida. Esta documentación corresponde a una base preformulada y no debe confundirse con saponificación en frío con hidróxido sódico.",
+      "en": "Commercial reference located: ResinPro EasySoap pre-made soap base. The supplier lists separate SDS documents for white and transparent variants and a shared TDS. This documentation applies to a pre-made base and must not be confused with cold-process saponification using sodium hydroxide."
     },
     "selection": {
       "es": "Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes.",
@@ -63,10 +76,10 @@
       "en": "Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation."
     },
     "safety": {
-      "es": "Evaluar riesgos de la tarea y del producto exacto. Consultar SDS/TDS y manual del fabricante; aplicar controles específicos.",
-      "en": "Assess hazards for the exact task and product. Consult SDS/TDS and manufacturer instructions; apply product-specific controls."
+      "es": "Descargar la SDS de la variante exacta y la TDS vigente antes de trabajar. No añadir fragancias, colorantes o aditivos sin confirmar compatibilidad y límites del fabricante. La eventual comercialización como cosmético en la UE exige evaluar las obligaciones legales aplicables; la ficha del proveedor no sustituye una evaluación de seguridad.",
+      "en": "Download the SDS for the exact variant and current TDS before use. Do not add fragrances, colourants or additives without confirming manufacturer compatibility and limits. Placing the product on the EU market as a cosmetic requires assessment of applicable legal duties; the supplier sheet does not replace a safety assessment."
     },
-    "research_status": "candidate_record_created_source_review_pending",
+    "research_status": "named_pre_made_base_identified_exact_document_download_pending",
     "verification_requirements": {
       "es": "Registrar SKU y proveedor; extraer propiedades de la fuente primaria; verificar compatibilidades y límites; comprobar normativa/seguridad aplicable; revisión técnica bilingüe.",
       "en": "Record SKU and supplier; extract properties from primary source; verify compatibility and limits; check applicable safety/regulatory requirements; bilingual technical review."
