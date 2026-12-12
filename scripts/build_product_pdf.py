@@ -78,9 +78,25 @@ def build_product_pdf(root, product_manifest, language="es", output=None):
         story.append(Paragraph(html.escape(record["title"][lang]), styles["RecordTitle"]))
         summary = record.get("summary", {}).get(lang, "")
         if summary: story.append(Paragraph(html.escape(summary), styles["BodyText"]))
-        for step in record.get("content", {}).get("steps", []):
+        content = record.get("content", {})
+        for step in content.get("steps", []):
             text = step.get(lang, "")
             if text: story.append(Paragraph("• " + html.escape(text), styles["BodyText"]))
+        for key, label in (("selection", "Selección / Selection"), ("maintenance", "Mantenimiento / Maintenance"),
+                           ("storage", "Almacenamiento / Storage"), ("safety", "Seguridad / Safety")):
+            value = content.get(key, {})
+            if isinstance(value, dict) and value.get(lang):
+                story.append(Paragraph(html.escape(label), styles["Heading4"]))
+                story.append(Paragraph(html.escape(value[lang]), styles["BodyText"]))
+        for item in content.get("bill_of_materials", []):
+            if isinstance(item, dict):
+                story.append(Paragraph("• " + html.escape(str(item.get("item", ""))) + ": " +
+                                       html.escape(str(item.get("quantity", ""))), styles["BodyText"]))
+        for source in record.get("sources", []):
+            url = source.get("url", "")
+            if isinstance(url, str) and url.startswith("https://"):
+                link = f'<link href="{html.escape(url, quote=True)}">{html.escape(source.get("title", url))}</link>'
+                story.append(Paragraph(link, styles["BodyText"]))
         story.append(Spacer(1, 4*mm))
     def footer(canvas, doc):
         canvas.saveState()
