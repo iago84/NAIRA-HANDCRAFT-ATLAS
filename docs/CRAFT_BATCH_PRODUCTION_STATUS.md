@@ -8,3 +8,8 @@ The 12-discipline minimum targets (5 materials, 5 tools, 5 techniques, 5 tutoria
 ## Batch 02–04 expansion — 2026-12-13
 
 Added 165 individual bilingual research records across 11 disciplines: 55 materials, 55 tools and 55 techniques. Wirework already exceeds the minimum with 7 materials, 8 tools and 10 techniques. New records remain `research/unverified`, with commercial eligibility pending; source links are leads with explicit limitations, not blanket validation. See `BATCH_02_04_INDIVIDUAL_RECORD_EXPANSION.md`.
+
+
+## Product specification research — Batch 02 — 2026-12-13
+
+Added four source-register entries for exact or supplier-documented product leads covering wirework (Rio Grande copper wire item 132506), perfumery (Cosy Owl fragrance document index and Perfumedom EU documentation statement), and miniatures (STAEDTLER FIMO professional 8041). Source register now contains 36 entries. Masks, incense, recycling, textile and mixed decoration remain explicit product-documentation gaps; generic guides and catalogues have not been treated as product specifications. No evidence level, physical-test status, safety approval or commercial eligibility was upgraded. Full scope and limitations: `docs/PRODUCT_SPECIFICATION_RESEARCH_BATCH_02.md`.
