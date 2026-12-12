@@ -13,3 +13,8 @@ Added 165 individual bilingual research records across 11 disciplines: 55 materi
 ## Product specification research — Batch 02 — 2026-12-13
 
 Added four source-register entries for exact or supplier-documented product leads covering wirework (Rio Grande copper wire item 132506), perfumery (Cosy Owl fragrance document index and Perfumedom EU documentation statement), and miniatures (STAEDTLER FIMO professional 8041). Source register now contains 36 entries. Masks, incense, recycling, textile and mixed decoration remain explicit product-documentation gaps; generic guides and catalogues have not been treated as product specifications. No evidence level, physical-test status, safety approval or commercial eligibility was upgraded. Full scope and limitations: `docs/PRODUCT_SPECIFICATION_RESEARCH_BATCH_02.md`.
+
+
+## Product specification research — Batch 03 — 2026-12-13
+
+Added seven manufacturer/source records covering masks (Worbla Finest Art), incense (Nippon Kodo raw materials and Baieido Makko item #822), textile (Gütermann Mara article 707694 and Mara rPET), recycled feedstock (Sinox HDPE PCR #080204), and decoration (Plaid Mod Podge Matte product page and 2022 SDS). Shared source register now contains 43 entries. These are source leads with explicit limitations, not physical tests, expert approvals or commercial clearances. Full findings and follow-up checks: `docs/PRODUCT_SPECIFICATION_RESEARCH_BATCH_03.md`.
