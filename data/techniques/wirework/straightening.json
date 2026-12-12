@@ -1,0 +1,93 @@
+{
+  "id": "wirework-straightening",
+  "record_type": "technique",
+  "title": {
+    "es": "Enderezado y preparación del alambre",
+    "en": "Straightening and preparing wire"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "rio-wire-guide",
+      "title": "Guide to Buying Jewelry Wire",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/guide-to-buying-jewelry-wire-from-rio-grande",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Preparación antes de medir, cortar y formar; depende del metal, calibre y recubrimiento.",
+    "en": "Preparation before measuring, cutting and forming; depends on metal, gauge and coating."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar propósito y límites de la técnica.",
+      "en": "Identify purpose and limitations."
+    },
+    {
+      "es": "Inspeccionar deformaciones y puntas.",
+      "en": "Inspect deformation and sharp ends."
+    }
+  ],
+  "content": {
+    "prerequisites": {
+      "es": "Manejo básico de alicates y alambre.",
+      "en": "Basic plier and wire handling."
+    },
+    "tools": [
+      "wirework-round-nose-pliers",
+      "wirework-chain-nose-pliers",
+      "wirework-flush-cutters"
+    ],
+    "materials": [
+      "wirework-craft-wire"
+    ],
+    "steps": [
+      {
+        "es": "Desenrolla sin tirar bruscamente.",
+        "en": "Uncoil without pulling sharply."
+      },
+      {
+        "es": "Apoya e inspecciona curvas y torsiones.",
+        "en": "Lay down and inspect bends and twists."
+      },
+      {
+        "es": "Usa mordazas de nylon o enderezadora compatible con presión suave.",
+        "en": "Use nylon jaws or a compatible straightener gently."
+      },
+      {
+        "es": "Prueba en retal y evita marcar recubrimientos.",
+        "en": "Test on scrap and avoid marking coatings."
+      },
+      {
+        "es": "Mide, corta con herramienta adecuada y revisa rebabas.",
+        "en": "Measure, cut with a suitable tool and inspect burrs."
+      }
+    ],
+    "validation_note": {
+      "es": "Investigado; no probado físicamente por NAIRA.",
+      "en": "Researched; not physically tested by NAIRA."
+    },
+    "safety": {
+      "es": "Recoge recortes y evita extremos cortantes expuestos.",
+      "en": "Collect offcuts and avoid exposed sharp ends."
+    }
+  }
+}

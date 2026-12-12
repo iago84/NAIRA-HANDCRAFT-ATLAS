@@ -1,0 +1,100 @@
+{
+  "id": "wirework-project-pendant",
+  "record_type": "project",
+  "title": {
+    "es": "Colgante geométrico sencillo",
+    "en": "Simple geometric pendant"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "rio-wire-guide",
+      "title": "Guide to Buying Jewelry Wire",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/guide-to-buying-jewelry-wire-from-rio-grande",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "rio-hardness",
+      "title": "Understanding Metal Hardness",
+      "creator": "Rio Grande",
+      "url": "https://prod.riogrande.com/knowledge-hub/articles/understanding-metal-hardness/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Proyecto para formar un marco y añadir un bail mediante conexiones de alambre.",
+    "en": "Project to form a frame and add a bail using wire connections."
+  },
+  "skill_level": "beginner",
+  "content": {
+    "estimated_duration_minutes": null,
+    "finished_dimensions_mm": null,
+    "bill_of_materials": [
+      {
+        "item": "wirework-craft-wire",
+        "quantity": "to be determined during prototype"
+      },
+      {
+        "item": "wirework-copper-wire",
+        "quantity": "to be determined during prototype"
+      }
+    ],
+    "tools": [
+      "wirework-round-nose-pliers",
+      "wirework-chain-nose-pliers",
+      "wirework-flush-cutters"
+    ],
+    "steps": [
+      {
+        "es": "Dibuja silueta y define dimensiones.",
+        "en": "Draw silhouette and define dimensions."
+      },
+      {
+        "es": "Selecciona alambres según ficha del fabricante.",
+        "en": "Select wires using manufacturer specifications."
+      },
+      {
+        "es": "Forma marco sobre plantilla y comprueba que queda plano.",
+        "en": "Form frame over template and check it lies flat."
+      },
+      {
+        "es": "Añade un bail compatible con la cadena.",
+        "en": "Add a bail compatible with the chain."
+      },
+      {
+        "es": "Inspecciona estabilidad, puntas y comodidad.",
+        "en": "Inspect stability, ends and comfort."
+      }
+    ],
+    "validation_plan": {
+      "es": "Propuesta no construida por NAIRA. Antes de marcar como probada: prototipo, medidas, fotos propias, materiales reales, inspección e incidencias.",
+      "en": "Proposal not built by NAIRA. Before marking tested: prototype, dimensions, original photos, actual materials, inspection and issue log."
+    },
+    "rights_review": "pending",
+    "safety_review": "pending"
+  }
+}

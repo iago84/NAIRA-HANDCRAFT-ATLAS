@@ -1,0 +1,100 @@
+{
+  "id": "wirework-project-earrings",
+  "record_type": "project",
+  "title": {
+    "es": "Pendientes de lazos",
+    "en": "Wire bow earrings"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "rio-wire-guide",
+      "title": "Guide to Buying Jewelry Wire",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/guide-to-buying-jewelry-wire-from-rio-grande",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "rio-hardness",
+      "title": "Understanding Metal Hardness",
+      "creator": "Rio Grande",
+      "url": "https://prod.riogrande.com/knowledge-hub/articles/understanding-metal-hardness/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Par simétrico; verifica peso, equilibrio y adecuación de componentes para contacto con oreja.",
+    "en": "Symmetrical pair; verify weight, balance and suitability of ear-contact components."
+  },
+  "skill_level": "beginner",
+  "content": {
+    "estimated_duration_minutes": null,
+    "finished_dimensions_mm": null,
+    "bill_of_materials": [
+      {
+        "item": "wirework-craft-wire",
+        "quantity": "to be determined during prototype"
+      },
+      {
+        "item": "wirework-head-pins",
+        "quantity": "to be determined during prototype"
+      }
+    ],
+    "tools": [
+      "wirework-round-nose-pliers",
+      "wirework-chain-nose-pliers",
+      "wirework-flush-cutters"
+    ],
+    "steps": [
+      {
+        "es": "Diseña dos plantillas especulares y registra dimensiones.",
+        "en": "Design two mirrored templates and record dimensions."
+      },
+      {
+        "es": "Selecciona componentes de oreja con composición identificada.",
+        "en": "Select ear components with identified composition."
+      },
+      {
+        "es": "Forma dos lazos con la misma secuencia.",
+        "en": "Form two bows using the same sequence."
+      },
+      {
+        "es": "Fija envolturas y recorta extremos.",
+        "en": "Secure wraps and trim ends."
+      },
+      {
+        "es": "Comprueba peso, equilibrio, bordes y compatibilidad.",
+        "en": "Check weight, balance, edges and suitability."
+      }
+    ],
+    "validation_plan": {
+      "es": "Propuesta no construida por NAIRA. Antes de marcar como probada: prototipo, medidas, fotos propias, materiales reales, inspección e incidencias.",
+      "en": "Proposal not built by NAIRA. Before marking tested: prototype, dimensions, original photos, actual materials, inspection and issue log."
+    },
+    "rights_review": "pending",
+    "safety_review": "pending"
+  }
+}

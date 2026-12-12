@@ -1,0 +1,67 @@
+{
+  "id": "wirework-sterling-silver-wire",
+  "record_type": "material",
+  "title": {
+    "es": "Alambre de plata de ley",
+    "en": "Sterling silver wire"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "rio-silver",
+      "title": "Types of Silver Metals for Jewelry",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/the-rio-grande-guide-to-types-of-silver-metals-for-jewelry",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "rio-hardness",
+      "title": "Understanding Metal Hardness",
+      "creator": "Rio Grande",
+      "url": "https://prod.riogrande.com/knowledge-hub/articles/understanding-metal-hardness/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Aleación para joyería; verifica marca, composición y temple.",
+    "en": "Jewellery alloy; verify mark, composition and temper."
+  },
+  "material_category": "wire",
+  "content": {
+    "selection": {
+      "es": "Distingue plata fina, plata de ley, Argentium, silver-filled y plateado.",
+      "en": "Distinguish fine silver, sterling, Argentium, silver-filled and plated."
+    },
+    "storage": {
+      "es": "Almacena en seco y etiqueta metal, aleación y acabado.",
+      "en": "Store dry and label metal, alloy and finish."
+    },
+    "safety": {
+      "es": "Evita polvo de lijado y sigue la ficha de seguridad.",
+      "en": "Avoid sanding dust and follow safety data."
+    }
+  }
+}

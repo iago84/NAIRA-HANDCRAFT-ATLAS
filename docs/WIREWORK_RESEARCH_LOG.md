@@ -1,15 +1,18 @@
-# Wirework research log — first batch
+# Wirework research log — expanded batch
 
-Review date: 2026-12-12. Scope: beginner wire-loop and connection techniques, initial tools and tutorial curation.
+Date: 2026-12-12. New records are researched drafts, not physically tested.
 
-## Inspected sources
-- Beadaholique, [How to Create a Simple Wire Loop](https://beadaholique.com/blogs/techniques-guides/how-to-create-a-simple-wire-loop): written sequence and supporting video/photos inspected.
-- Beadaholique, [How to Make a Wrapped Wire Loop](https://beadaholique.com/blogs/techniques-guides/how-to-make-a-wrapped-wire-loop): written sequence inspected.
-- Beadaholique, [How to Make Wrapped Wire Loops](https://www.youtube.com/watch?v=s9mSfXyeTOY): video result and description inspected; published 2010-09-24. Embedding permission not confirmed; link only.
-- Beadaholique, [Basics of Wire Wrapping — Live Class](https://www.youtube.com/watch?v=nbIUDpB7B60): video result and description inspected; published 2019-07-05. Embedding permission not confirmed; link only.
+## Manufacturer/supplier references
+- [Rio Grande — Guide to Buying Jewelry Wire](https://www.riogrande.com/knowledge-hub/articles/guide-to-buying-jewelry-wire-from-rio-grande): metal families, Brown & Sharpe/AWG gauge, warning that SWG differs, and dead-soft/half-hard/full-hard descriptions. Larger AWG/B&S numbers indicate smaller diameters. Gauge examples are indicative, not universal prescriptions.
+- [Rio Grande — Understanding Metal Hardness](https://prod.riogrande.com/knowledge-hub/articles/understanding-metal-hardness/): hardness is relative to each metal/alloy; cold working increases hardness; heat changes properties. Recommendations vary by alloy and application.
+- [Rio Grande — Types of Silver Metals](https://www.riogrande.com/knowledge-hub/articles/the-rio-grande-guide-to-types-of-silver-metals-for-jewelry): supports distinctions among silver materials; verify each product specification.
+- [Rio Grande — Copper product example](https://www.riogrande.com/product/copper-round-wire-dead-soft/132310gp): one CDA #110, 99.9% example; do not generalise to all copper.
 
-## Editorial assessment
-These are useful beginner demonstrations, but they are third-party commercial educational resources. Link to them; do not reproduce their media, patterns or product imagery. Atlas drafts are original summaries, not copied transcripts. Gauge, alloy, temper and tool-capacity recommendations are not standardised yet: product-specific manufacturer documentation is required before numerical guidance is published. Records remain researched/draft and have not been physically tested by NAIRA.
+## Spanish resource
+- [Isa a Mano — Cómo Hacer Aretes de Lazos en Alambre](https://www.youtube.com/watch?v=Q3OiGT7l6dY): Spanish beginner tutorial; description mentions #24 and #18 wire. Confirm gauge system and inspect full video before adopting measurements. Link only; embedding permission not checked.
 
-## Next research requirements
-Find manufacturer documentation for wire alloy, gauge, temper and tool limits. Review additional creators and Spanish-language resources. Inspect video content directly before promoting it as a complete learning path.
+## Rules and limitations
+Do not publish universal gauge recommendations. Distinguish B&S/AWG from SWG and label units. Temper terms are relative to the alloy, not absolute interchangeable hardness. No annealing temperatures are provided. Brass, aluminium, sterling, gold-filled and coated craft wire have variants; require manufacturer composition/coating data. No claim is made about hypoallergenic status, nickel compliance or skin-contact suitability. New techniques are researched drafts; new projects are unbuilt proposals. No physical product photos are claimed.
+
+## Follow-up
+Find a primary gauge-standard source; add manufacturer-specific specifications; inspect Spanish videos fully; verify tool capacities; physically build and document projects before upgrading evidence levels.

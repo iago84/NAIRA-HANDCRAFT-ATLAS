@@ -1,0 +1,54 @@
+{
+  "id": "wirework-brass-wire",
+  "record_type": "material",
+  "title": {
+    "es": "Alambre de latón",
+    "en": "Brass wire"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "rio-wire-guide",
+      "title": "Guide to Buying Jewelry Wire",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/guide-to-buying-jewelry-wire-from-rio-grande",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Aleación de cobre y zinc disponible en composiciones distintas.",
+    "en": "Copper-zinc alloy available in different compositions."
+  },
+  "material_category": "wire",
+  "content": {
+    "selection": {
+      "es": "Solicita composición y recubrimiento; no presupongas idoneidad para contacto prolongado con piel.",
+      "en": "Request composition and coating; do not assume suitability for prolonged skin contact."
+    },
+    "storage": {
+      "es": "Almacena en seco y etiqueta metal, aleación y acabado.",
+      "en": "Store dry and label metal, alloy and finish."
+    },
+    "safety": {
+      "es": "Evita polvo de lijado y sigue la ficha de seguridad.",
+      "en": "Avoid sanding dust and follow safety data."
+    }
+  }
+}
