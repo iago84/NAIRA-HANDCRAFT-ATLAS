@@ -3,3 +3,8 @@
 Batches 00–11 are executed as far as documentary research can responsibly carry them. Batch 00 is complete. Batch 01, 05 and 06 have partial outputs; Batches 02–04 have candidate queues only; Batch 07 has 36 project proposals; Batches 08–10 need original visuals, physical testing, and independent editorial review; Batch 11 remains blocked by evidence, safety, rights and asset gates. See `CRAFT_BATCH_01_07_RESEARCH_DOSSIERS.md` and the structured files under `data/`.
 
 The 12-discipline minimum targets (5 materials, 5 tools, 5 techniques, 5 tutorials, 3 proposed projects) are not declared met merely because candidate lists exist. The remaining work is source-level research, not copy expansion.
+
+
+## Batch 02–04 expansion — 2026-12-13
+
+Added 165 individual bilingual research records across 11 disciplines: 55 materials, 55 tools and 55 techniques. Wirework already exceeds the minimum with 7 materials, 8 tools and 10 techniques. New records remain `research/unverified`, with commercial eligibility pending; source links are leads with explicit limitations, not blanket validation. See `BATCH_02_04_INDIVIDUAL_RECORD_EXPANSION.md`.

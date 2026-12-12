@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "version": 1,
   "rights_default": "link_only",
   "records": [
@@ -244,6 +244,243 @@
       },
       "relevance": "Earlier ECHA explanatory fact sheet; historical cross-reference for candle mixture classification and SDS inputs.",
       "limitations": "A newer 2025 edition exists; use the 2025 publication as primary current reference."
+    },
+    {
+      "id": "staedtler-fimoair",
+      "discipline_scope": [
+        "cold-porcelain"
+      ],
+      "title": "FIMOair air-drying modelling clay product information",
+      "creator": "STAEDTLER",
+      "url": "https://www.staedtler.com/intl/en/products/fimo-modelling-clay-accessories/fimoair/fimoair-8101-air-drying-modelling-clay-m8101/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer data for a named air-drying clay product and its declared properties.",
+      "limitations": "Applies only to the named product family; not homemade cold porcelain."
+    },
+    {
+      "id": "staedtler-fimoair-techniques",
+      "discipline_scope": [
+        "cold-porcelain"
+      ],
+      "title": "Tips and tricks for working with FIMOair",
+      "creator": "STAEDTLER",
+      "url": "https://e.staedtlercdn.com/fileadmin/user_upload/Product/PDF/STAEDTLER-Creative-ideas-Modelling-catalogue-2025-EN.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer guidance on work surfaces, tools, drying and rotation.",
+      "limitations": "Applies to FIMOair; no universal recipe or drying time."
+    },
+    {
+      "id": "intertek-candle-testing",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Candle safety testing",
+      "creator": "Intertek",
+      "url": "https://www.intertek.com/products-retail/candle-testing/",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Lists wax, fragrance, colourant, wick, container and accessories as safety/performance factors.",
+      "limitations": "Testing service overview; not a test result or full standards text."
+    },
+    {
+      "id": "soapguild-cold-process",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Make Cold Process Soap",
+      "creator": "Handcrafted Soap and Cosmetic Guild",
+      "url": "https://www.soapguild.org/tools-and-resources/resource-center/42/make-cp-soap",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Educational cold-process overview covering weighing oils, heating and process records.",
+      "limitations": "US educational source; not an EU compliance opinion or universal formula."
+    },
+    {
+      "id": "edqm-essential-oils",
+      "discipline_scope": [
+        "perfumery"
+      ],
+      "title": "Guidance on essential oils in cosmetic products",
+      "creator": "EDQM / Council of Europe",
+      "url": "https://www.edqm.eu/en/guidance-on-essential-oils-in-cosmetic-products",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "European public-health guidance on quality and safety assessment; highlights sensitisation via skin and inhalation.",
+      "limitations": "Cosmetics guidance; exact product safety assessment still required."
+    },
+    {
+      "id": "incense-smoke-review",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Health and Environmental Risks of Incense Smoke",
+      "creator": "Journal of Inflammation Research / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35509323/",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Peer-reviewed review of incense smoke composition and potential health/environmental risks.",
+      "limitations": "Review-level evidence; exposure varies with product and environment."
+    },
+    {
+      "id": "indoor-air-combustion",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Response to the Air Quality Expert Group report on indoor air quality",
+      "creator": "UK Government",
+      "url": "https://www.gov.uk/government/publications/comeap-response-to-aqeg-report-on-indoor-air-quality/response-to-the-air-quality-expert-group-aqeg-report-on-indoor-air-quality",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Government review identifies combustion, including candles and incense, as an indoor VOC source.",
+      "limitations": "Not a universal safe burn duration or ventilation prescription."
+    },
+    {
+      "id": "west-epoxy-tds",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Technical Data Sheets — WEST SYSTEM Epoxy",
+      "creator": "WEST SYSTEM",
+      "url": "https://eu.westsystem.com/safety/technical-data-sheets/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product TDS provides cure, storage, shelf life, mix ratio and viscosity for named systems.",
+      "limitations": "Only the exact product TDS applies; never transfer ratios between brands."
+    },
+    {
+      "id": "west-epoxy-mixing",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Dispensing and Mixing Epoxy",
+      "creator": "WEST SYSTEM",
+      "url": "https://www.westsystem.com/eu/instruction/epoxy-basics/dispensing-and-mixing/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer instructions stress correct proportion, thorough mixing and exotherm-aware containers.",
+      "limitations": "Applies to WEST SYSTEM instructions; use exact product SDS/TDS."
+    },
+    {
+      "id": "hse-textile-machinery",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Machinery risks in the textile industry",
+      "creator": "UK Health and Safety Executive",
+      "url": "https://www.hse.gov.uk/textiles/machinery/index.htm",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Overview of machinery hazards across textile processes.",
+      "limitations": "UK workplace guidance; adapt to exact machine and EU/Spain context."
+    },
+    {
+      "id": "rivm-diy-products",
+      "discipline_scope": [
+        "masks",
+        "miniatures",
+        "decor"
+      ],
+      "title": "Do-It-Yourself Products Fact Sheet",
+      "creator": "RIVM / NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563307/",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exposure assessment reference for glues, fillers, plaster and coatings via inhalation, dermal and oral routes.",
+      "limitations": "Older fact sheet; not product-specific SDS or a craft procedure."
+    },
+    {
+      "id": "epa-recycling-system",
+      "discipline_scope": [
+        "recycling",
+        "decor"
+      ],
+      "title": "The U.S. Recycling System",
+      "creator": "US Environmental Protection Agency",
+      "url": "https://www.epa.gov/circulareconomy/us-recycling-system",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Explains collection, sorting, cleaning, processing and remanufacturing of recovered materials.",
+      "limitations": "US recycling context; Spanish waste rules and local contamination controls differ."
+    },
+    {
+      "id": "eva-foam-cosplay",
+      "discipline_scope": [
+        "masks"
+      ],
+      "title": "EVA foam and cosplay guides",
+      "creator": "EVA Foam Cosplay",
+      "url": "https://eva-foam-cosplay.com/guides/",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Secondary guide index for EVA thickness/density, heat forming and sealing.",
+      "limitations": "Not a manufacturer or regulator; verify against exact foam and tool manuals."
     }
   ]
 }
