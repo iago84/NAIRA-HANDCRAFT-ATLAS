@@ -89,3 +89,8 @@ The first project of each discipline now has an editable SVG concept plate under
 ## Tranche 03 — construction diagrams
 
 The initial editable construction library is under `assets/visual-system/construction-diagrams/`, with its gallery at `assets/visual-system/construction-diagrams/index.html`. It includes tool anatomy, project breakdowns, low-risk process sequences and a reusable PDF plate template. Diagrams use original vector pictograms, bilingual labels and accessible SVG metadata. They are draft schematics, not-to-scale and not physically validated. High-risk processes remain documentary-only. See `docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_03.md`.
+
+
+## Tranche 04 — cross-discipline project views
+
+Use the common construction-diagram frame for a compact project breakdown and perspective view in every discipline. Each plate must state the component map and scope limits. High-risk disciplines are documentation-only or finished-component display; do not turn these plates into recipes or process instructions. The gallery at `assets/visual-system/construction-diagrams/index.html` now indexes 20 editable SVG diagrams. See `docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_04.md`.
