@@ -138,3 +138,8 @@ Prepared 18 practical prototype protocols across wirework, cold porcelain/identi
 ### Batch 10 Tranche 01 — CI verification
 
 GitHub Actions run #84 (`49096667721`) on commit `285b02e27113eecbb2b51ad8d7deda7de590c7a3` completed successfully. Validator tests, wirework page build, Atlas validation (including the new prototype-validation aggregate schema) and commercial product readiness all passed. The result confirms the tested commit only; the later documentation-only record of this result needs its own run before the newest documentation head is described as CI-green. See `docs/BATCH_10_PROTOTYPE_VALIDATION_TRANCHE_01.md`.
+
+
+## Batch 10 — documentary and virtual validation, Tranche 01 — 2026-12-13
+
+**Operating decision:** physical fabrication, workshop testing, purchasing and prototype photography are out of scope in the current phase. The 18 protocols have been reframed as documentary/virtual review records. Their existing bilingual steps and core fields were checked for structural completeness (18/18 have five ES and five EN steps, materials, tools, acceptance criteria and safety notes). Exact product compatibility, dimension rationale, project-level visual matching, human visual review and supplier-based costs remain pending. Costs are not invented; the dataset now contains a dated-quote worksheet method. No physical testing, repeatability or commercial clearance is claimed. See `docs/BATCH_10_PROTOTYPE_VALIDATION_TRANCHE_01.md` and `data/prototype-validation/batch-10-tranche-01.json`.
