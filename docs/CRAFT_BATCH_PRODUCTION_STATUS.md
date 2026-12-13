@@ -2,7 +2,7 @@
 
 ## Executive status
 
-The repository has a substantial editorial and technical foundation, but **Batches 00–12 are not all complete**. Current work is documentary; no physical fabrication or prototype testing is required. The current PR establishes the Atlas structure, wirework generation/validation, PWA foundation and cross-discipline research assets. The next phase must close content-depth gaps and complete editorial/product readiness without overstating evidence.
+The repository has a substantial editorial and technical foundation, but **Batches 00–12 are not all complete**. Current work is documentary; no physical fabrication or prototype testing is required. Merged PRs #1–#3 establish the Atlas structure, twelve generated discipline pages, scoped resource libraries, wirework generation/validation, PWA foundation and cross-discipline research assets. The next phase must close content-depth gaps and complete editorial/product readiness without overstating evidence.
 
 | Batch | Current state | Remaining work |
 |---|---|---|
@@ -10,15 +10,15 @@ The repository has a substantial editorial and technical foundation, but **Batch
 | 01 Base research | Partial | Strengthen primary sources and process coverage across 12 disciplines |
 | 02 Materials | Candidate expansion present | Verify exact products, technical properties and source links |
 | 03 Tools | Candidate expansion present | Add use limits, maintenance and reliable manufacturer references |
-| 04 Techniques | Candidate expansion present | Expand sourced bilingual procedures, variants and failure modes |
-| 05 Original designs | 96 concept briefs | Add more original concepts, variations and project-specific design briefs |
-| 06 Tutorials | 88 source records | Reach five qualifying individual tutorials per discipline; check language, quality and rights |
+| 04 Techniques | 77 structured technique records, including 12 new source-backed tranche records | Continue source verification, detailed variants and discipline-specific failure modes |
+| 05 Original designs | 144 concept briefs across 12 visual families | Add project-specific patterns and complete rights/similarity review |
+| 06 Tutorials | 113 shared reference records; discipline pages now display scoped resources | Curate five qualifying individual tutorials per discipline and verify links, language, quality and rights |
 | 07 Safety | Preliminary matrices and dossiers | Close product/task evidence and qualified review gates where needed |
 | 08 Projects | 36 bilingual project proposals | Complete source-backed BOM, dimension rationale and cost sheets |
 | 09 Visual production | Visual system, 12 discipline plates and 20 construction diagrams | Map visuals to projects, improve visual coverage and perform human editorial review |
 | 10 Documentary/virtual validation | 18 documentary protocol records | Complete per-project compatibility, dimension, visual and cost desk reviews; no physical build |
-| 11 Editorial review | Not complete | Run exactness, source, safety, rights, translation and accessibility review |
-| 12 Editorial products | Not complete | Assemble ES/EN manuals, patterns, courses and PDF packs after readiness gates |
+| 11 Editorial review | Partial: internal preflight of the latest 12 techniques and 48 designs | Complete all-record claim/source, safety, rights, translation and accessibility review; obtain expert review where required |
+| 12 Editorial products | 12 bilingual product outlines; no sale-ready PDFs | Complete source-backed manuscripts, original assets, rights/safety gates, costing and PDF QA |
 
 Batch numbering is canonicalised in `docs/CRAFT_BATCH_PRODUCTION_PLAN.md`. Earlier documents may retain historical tranche labels; use the canonical table and this status file for current progress.
 
