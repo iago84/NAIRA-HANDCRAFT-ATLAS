@@ -48,3 +48,8 @@ Do not require PDF archiving or SHA-256 for ordinary external tutorial links. Pr
 ## Batch 09 — visual production clarification — 2026-12-13
 
 Batch 09 establishes the visual system and reusable assets described in docs/VISUAL_PRODUCTION_SYSTEM.md. The plan's older batch numbering is retained for historical continuity; the current execution log uses Batch 09 for visual production following the 36 project briefs. The first tranche covers all 12 discipline visual directions and one editable template plus one wirework schematic. Remaining discipline-specific plates and reviewed diagrams continue in later tranches.
+
+
+## Batch 09 — Tranche 03
+
+The construction-diagram tranche adds eight editable SVG assets and a gallery, covering anatomy, project breakdowns, low-risk step sequences and a reusable manual/PDF plate. Keep future diagram work aligned with the evidence label, scale disclaimer, bilingual equivalence and accessibility conventions. The existing CI schema integration failure is recorded separately; do not weaken validation to make the pipeline appear green.
