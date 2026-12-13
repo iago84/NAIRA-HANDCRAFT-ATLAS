@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2026-12-13",
+  "status": "design_direction",
+  "evidence_level": "concept_only",
+  "disciplines": [
+    {
+      "discipline_id": "wirework",
+      "accent_name": "Copper",
+      "accent_hex": "#B87333",
+      "motif": "Continuous line, loops and joins",
+      "visual_status": "concept_direction",
+      "not_a_safety_or_quality_claim": true
+    },
+    {
+      "discipline_id": "cold-porcelain",
+      "accent_name": "Soft rose",
+      "accent_hex": "#C98591",
+      "motif": "Petals and sculpted silhouettes",
+      "visual_status": "concept_direction",
+      "not_a_safety_or_quality_claim": true
+    },
+    {
+      "discipline_id": "masks",
+      "accent_name": "Deep plum",
+      "accent_hex": "#65445F",
+      "motif": "Symmetry and cut-out planes",
+      "visual_status": "concept_direction",
+      "not_a_safety_or_quality_claim": true
+    },
+    {
+      "discipline_id": "candles",
+      "accent_name": "Amber",
+      "accent_hex": "#D99A36",
+      "motif": "Wax layers and flame silhouette",
+      "visual_status": "concept_direction",
+      "not_a_safety_or_quality_claim": true
+    },
+    {
+      "discipline_id": "soap",
+      "accent_name": "Sea teal",
+      "accent_hex": "#4F9B91",
+      "motif": "Blocks, swirls and clean geometry",
+      "visual_status": "concept_direction",
+      "not_a_safety_or_quality_claim": true
+    },
+    {
+      "discipline_id": "perfumery",
+      "accent_name": "Violet",
+      "accent_hex": "#8872A8",
+      "motif": "Notes, blotters and scent trails",
+      "visual_status": "concept_direction",
+      "not_a_safety_or_quality_claim": true
+    },
+    {
+      "discipline_id": "incense",
+      "accent_name": "Terracotta",
+      "accent_hex": "#B86D50",
+      "motif": "Botanical forms and rising line",
+      "visual_status": "concept_direction",
+      "not_a_safety_or_quality_claim": true
+    },
+    {
+      "discipline_id": "recycling",
+      "accent_name": "Leaf green",
+      "accent_hex": "#668B63",
+      "motif": "Reused shapes and modular assembly",
+      "visual_status": "concept_direction",
+      "not_a_safety_or_quality_claim": true
+    },
+    {
+      "discipline_id": "textile",
+      "accent_name": "Indigo",
+      "accent_hex": "#536D9A",
+      "motif": "Stitch paths and weave grids",
+      "visual_status": "concept_direction",
+      "not_a_safety_or_quality_claim": true
+    },
+    {
+      "discipline_id": "resins",
+      "accent_name": "Mineral blue",
+      "accent_hex": "#4E8FA3",
+      "motif": "Transparent layers and cast forms",
+      "visual_status": "concept_direction",
+      "not_a_safety_or_quality_claim": true
+    },
+    {
+      "discipline_id": "miniatures",
+      "accent_name": "Slate",
+      "accent_hex": "#777C8A",
+      "motif": "Scale cues and layered scenery",
+      "visual_status": "concept_direction",
+      "not_a_safety_or_quality_claim": true
+    },
+    {
+      "discipline_id": "decor",
+      "accent_name": "Ochre",
+      "accent_hex": "#B28A4D",
+      "motif": "Surface, pattern and composition",
+      "visual_status": "concept_direction",
+      "not_a_safety_or_quality_claim": true
+    }
+  ],
+  "global_rules": [
+    "Concept artwork is not a prototype photograph.",
+    "Technical diagrams require technical review before instructional use.",
+    "Do not imply safety, durability, dimensions or performance without evidence.",
+    "External media remain link-only unless reuse permission is documented.",
+    "All published plates require Spanish and English equivalents and accessible text alternatives."
+  ]
+}

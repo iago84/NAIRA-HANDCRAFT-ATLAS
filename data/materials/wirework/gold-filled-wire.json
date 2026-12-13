@@ -1,0 +1,54 @@
+{
+  "id": "wirework-gold-filled-wire",
+  "record_type": "material",
+  "title": {
+    "es": "Alambre gold-filled",
+    "en": "Gold-filled wire"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "rio-wire-guide",
+      "title": "Guide to Buying Jewelry Wire",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/guide-to-buying-jewelry-wire-from-rio-grande",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Material compuesto con capa de oro unida a un núcleo; no es oro macizo.",
+    "en": "Composite material with a gold layer bonded to a core; not solid gold."
+  },
+  "material_category": "wire",
+  "content": {
+    "selection": {
+      "es": "Solicita proporción de oro y metal del núcleo; distingue gold-filled, gold-plated y vermeil.",
+      "en": "Request gold-layer ratio and core metal; distinguish gold-filled, gold-plated and vermeil."
+    },
+    "storage": {
+      "es": "Almacena en seco y etiqueta metal, aleación y acabado.",
+      "en": "Store dry and label metal, alloy and finish."
+    },
+    "safety": {
+      "es": "Evita polvo de lijado y sigue la ficha de seguridad.",
+      "en": "Avoid sanding dust and follow safety data."
+    }
+  }
+}

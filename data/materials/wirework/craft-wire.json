@@ -1,0 +1,55 @@
+{
+  "id": "wirework-craft-wire",
+  "record_type": "material",
+  "title": {
+    "es": "Alambre para bisutería",
+    "en": "Craft wire"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "beadaholique-wire-wrapping-class",
+      "title": "Basics of Wire Wrapping — Live Class",
+      "creator": "Beadaholique",
+      "url": "https://www.youtube.com/watch?v=nbIUDpB7B60",
+      "resource_type": "video",
+      "language": "en",
+      "published_at": "2019-07-05",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Alambre comercial destinado a proyectos de bisutería. La aleación, el recubrimiento, la dureza y el calibre dependen del producto concreto.",
+    "en": "Commercial wire intended for jewellery projects. Alloy, coating, temper and gauge depend on the specific product."
+  },
+  "material_category": "wire",
+  "content": {
+    "selection": {
+      "es": "Registra fabricante, referencia, metal base, recubrimiento, calibre y dureza declarada. No deduzcas la composición por el color.",
+      "en": "Record manufacturer, product reference, base metal, coating, gauge and stated temper. Do not infer composition from colour."
+    },
+    "storage": {
+      "es": "Guarda el alambre seco, separado por tipo y etiquetado para evitar mezclas.",
+      "en": "Store wire dry, separated by type and labelled to prevent mix-ups."
+    },
+    "safety": {
+      "es": "Los extremos cortados pueden pinchar o arañar. Gestiona los recortes y evita el contacto con ojos y piel.",
+      "en": "Cut ends can puncture or scratch. Collect offcuts and keep them away from eyes and skin."
+    }
+  }
+}

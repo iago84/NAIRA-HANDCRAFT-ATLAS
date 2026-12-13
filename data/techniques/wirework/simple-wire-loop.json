@@ -1,0 +1,98 @@
+{
+  "id": "wirework-simple-loop",
+  "record_type": "technique",
+  "title": {
+    "es": "Lazo simple en alambre",
+    "en": "Simple wire loop"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "beadaholique-simple-loop-guide",
+      "title": "How to Create a Simple Wire Loop",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/blogs/techniques-guides/how-to-create-a-simple-wire-loop",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Técnica básica para formar un lazo abierto en el extremo de un alfiler o alambre, útil para conectar cuentas y componentes.",
+    "en": "A foundational method for forming an open loop at the end of a head pin or wire, used to connect beads and components."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Formar un lazo de tamaño regular.",
+      "en": "Form a consistently sized loop."
+    },
+    {
+      "es": "Reconocer cuándo una unión abierta necesita un cierre adicional.",
+      "en": "Recognise when an open connection needs an additional closure."
+    }
+  ],
+  "content": {
+    "prerequisites": {
+      "es": "Familiaridad básica con alicates y corte de alambre.",
+      "en": "Basic familiarity with pliers and wire cutting."
+    },
+    "tools": [
+      "wirework-round-nose-pliers",
+      "wirework-chain-nose-pliers",
+      "wirework-flush-cutters"
+    ],
+    "materials": [
+      "wirework-head-pins",
+      "wirework-craft-wire"
+    ],
+    "steps": [
+      {
+        "es": "Coloca la cuenta en un alfiler de cabeza o prepara el extremo del alambre.",
+        "en": "Place the bead on a head pin or prepare the wire end."
+      },
+      {
+        "es": "Con alicates de punta plana, dobla el alambre cerca de la cuenta para crear el cuello del lazo.",
+        "en": "Use chain-nose pliers to bend the wire near the bead, creating the loop neck."
+      },
+      {
+        "es": "Sujeta el alambre con alicates de punta redonda y curva el extremo alrededor de una de sus mordazas.",
+        "en": "Grip the wire with round-nose pliers and curve the end around one jaw."
+      },
+      {
+        "es": "Recoloca los alicates si hace falta y completa el círculo hasta que el extremo se encuentre con el cuello.",
+        "en": "Reposition the pliers if needed and complete the circle until the tail meets the neck."
+      },
+      {
+        "es": "Recorta el sobrante con un cortador adecuado y elimina cualquier punta que sobresalga.",
+        "en": "Trim the excess with an appropriate cutter and remove any protruding sharp end."
+      },
+      {
+        "es": "Comprueba que el lazo queda alineado y que no presenta bordes que puedan engancharse.",
+        "en": "Check that the loop is aligned and has no snagging edges."
+      }
+    ],
+    "validation_note": {
+      "es": "Procedimiento sintetizado a partir de la fuente citada; no probado físicamente por NAIRA.",
+      "en": "Procedure synthesised from the cited source; not physically tested by NAIRA."
+    },
+    "safety": {
+      "es": "El alambre cortado puede dejar puntas afiladas. Mantén los dedos fuera de la trayectoria de corte y recoge los recortes.",
+      "en": "Cut wire can leave sharp ends. Keep fingers clear of the cutting path and collect offcuts."
+    }
+  }
+}

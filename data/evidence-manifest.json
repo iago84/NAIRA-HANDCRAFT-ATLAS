@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-13",
+  "policy": "Link-only by default. Original supplier PDFs are not considered archived unless exact binary bytes are stored and SHA-256 is computed from those bytes. Never infer a checksum from extracted text.",
+  "documents": [
+    {
+      "id": "resinpro-artpro-part-a-sds",
+      "discipline": "resins",
+      "supplier": "ResinPro",
+      "sku": "ART PRO DELUXE Part A",
+      "document_type": "SDS",
+      "revision_date": null,
+      "source_url": "https://resinpro.es/wp-content/uploads/2019/12/FDS-ART-PRO-DELUXE-part-A.es_.pdf",
+      "review_status": "listed_not_extracted",
+      "binary_archived": false,
+      "sha256": null
+    },
+    {
+      "id": "resinpro-artpro-part-b-sds",
+      "discipline": "resins",
+      "supplier": "ResinPro",
+      "sku": "ART PRO DELUXE Part B",
+      "document_type": "SDS",
+      "revision_date": "2018-06-20",
+      "source_url": "https://resinpro.es/wp-content/uploads/2019/12/FDS-ART-PRO-DELUXE-parte-B.es_.pdf",
+      "review_status": "text_reviewed_industrial_only_scope",
+      "binary_archived": false,
+      "sha256": null
+    },
+    {
+      "id": "resinpro-artpro-tds",
+      "discipline": "resins",
+      "supplier": "ResinPro",
+      "sku": "ART PRO DELUXE",
+      "document_type": "TDS",
+      "revision_date": "2023-08-04",
+      "source_url": "https://resinpro.es/wp-content/uploads/2019/12/TDS-ART-PRO-DELUXE.es-1.pdf",
+      "review_status": "text_reviewed",
+      "binary_archived": false,
+      "sha256": null
+    },
+    {
+      "id": "stephenson-crystal-st-sds",
+      "discipline": "soap",
+      "supplier": "Stephenson",
+      "sku": "CRYSTAL ST WCR0089",
+      "document_type": "SDS",
+      "revision_date": "2025-07-24",
+      "source_url": "https://stephenson.lon1.cdn.digitaloceanspaces.com/CRYSTAL-ST-%28EN%29---SDS-V12.pdf",
+      "review_status": "text_reviewed_v12",
+      "binary_archived": false,
+      "sha256": null
+    },
+    {
+      "id": "quimipur-naoh-sds",
+      "discipline": "soap",
+      "supplier": "Quimipur",
+      "sku": "SODIO HIDROXIDO PERLAS CAS 1310-73-2",
+      "document_type": "SDS",
+      "revision_date": "2024-04-09",
+      "source_url": "https://quimipur.com/wp-content/uploads/2024/10/SODIO-HIDROXIDO-PERLAS-Espanol.pdf",
+      "review_status": "text_reviewed_v2",
+      "binary_archived": false,
+      "sha256": null
+    },
+    {
+      "id": "cosyowl-lemon-lavender-ifra",
+      "discipline": "perfumery",
+      "supplier": "Cosy Owl",
+      "sku": "TCDL-CFRA-BOWL-NLAL",
+      "document_type": "IFRA certificate",
+      "revision_date": "2024-02-09",
+      "source_url": "https://cosyowl.com/wp-content/uploads/pdf/lemon-lavender-TCDL-CFRA-BOWL-NLAL_IFRA.pdf",
+      "review_status": "text_reviewed_51st_amendment_supplier_validity_confirmation_pending",
+      "binary_archived": false,
+      "sha256": null
+    },
+    {
+      "id": "cosyowl-lemon-lavender-sds",
+      "discipline": "perfumery",
+      "supplier": "Cosy Owl",
+      "sku": "TCDL-CFRA-BOWL-NLAL",
+      "document_type": "SDS",
+      "revision_date": null,
+      "source_url": "https://cosyowl.com/wp-content/uploads/pdf/lemon-lavender-TCDL-CFRA-BOWL-NLAL_SDS.pdf",
+      "review_status": "listed_not_extracted",
+      "binary_archived": false,
+      "sha256": null
+    },
+    {
+      "id": "cosyowl-lemon-lavender-allergen",
+      "discipline": "perfumery",
+      "supplier": "Cosy Owl",
+      "sku": "TCDL-CFRA-BOWL-NLAL",
+      "document_type": "Allergen declaration",
+      "revision_date": null,
+      "source_url": "https://cosyowl.com/wp-content/uploads/pdf/lemon-lavender-TCDL-CFRA-BOWL-NLAL_ALLERGEN.pdf",
+      "review_status": "listed_not_extracted",
+      "binary_archived": false,
+      "sha256": null
+    },
+    {
+      "id": "naturcera-premium-soy-wax-sds-tds",
+      "discipline": "candles",
+      "supplier": "Naturcera",
+      "sku": "NC-CER-017-001KG",
+      "document_type": "SDS and TDS",
+      "revision_date": null,
+      "source_url": "https://naturcera.com/pages/documentacion-tecnica",
+      "review_status": "listed_in_official_portal_not_extracted",
+      "binary_archived": false,
+      "sha256": null
+    },
+    {
+      "id": "kerax-kerasoy-4130-tds",
+      "discipline": "candles",
+      "supplier": "Kerax",
+      "sku": "KeraSoy Container 4130",
+      "document_type": "TDS",
+      "revision_date": "2020-08-26",
+      "source_url": "https://kitlumanari.ro/wp-content/uploads/2025/09/KeraSoy4130_TDS.pdf",
+      "review_status": "text_reviewed_reseller_hosted_version_5_supplier_canonical_confirmation_pending",
+      "binary_archived": false,
+      "sha256": null
+    }
+  ]
+}

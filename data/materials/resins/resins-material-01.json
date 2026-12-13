@@ -1,0 +1,119 @@
+{
+  "id": "resins-material-01",
+  "record_type": "material",
+  "title": {
+    "es": "Sistema epoxi resina/endurecedor identificado",
+    "en": "Identified epoxy resin/hardener system"
+  },
+  "status": "research",
+  "evidence_level": "unverified",
+  "risk_level": "high",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "euosha-epoxy-exposure",
+      "title": "Occupational exposure to epoxy resins",
+      "creator": "European Agency for Safety and Health at Work (EU-OSHA)",
+      "url": "https://oshwiki.osha.europa.eu/en/themes/occupational-exposure-epoxy-resins",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "resinpro-art-pro-deluxe-documents",
+      "title": "ART PRO DELUXE epoxy resin — product-specific Part A/Part B SDS and TDS index",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/documentiacion-sds-tds/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "craft-resin-eu-documents",
+      "title": "Craft Resin EU — product guides, technical information and SDS request process",
+      "creator": "Craft Resin EU",
+      "url": "https://www.craft-resin.eu/pages/safety-data-sheet",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "resinpro-artpro-part-b-sds-2018",
+      "title": "ART PRO DELUXE Part B SDS (compiled 20/06/2018)",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/wp-content/uploads/2019/12/FDS-ART-PRO-DELUXE-parte-B.es_.pdf",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "resinpro-artpro-tds-2023",
+      "title": "ART PRO DELUXE TDS revision 04/08/2023",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/wp-content/uploads/2019/12/TDS-ART-PRO-DELUXE.es-1.pdf",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "ResinPro ART PRO DELUXE: TDS rev. 04/08/2023 localizada (A:B 100:70 en peso; datos de proceso específicos del producto) y SDS de Parte B localizada con fecha de compilación 20/06/2018. La SDS B declara uso industrial exclusivo, en tensión con la descripción artística de la TDS. SDS A legible/vigente y aclaración escrita del proveedor pendientes.",
+    "en": "ResinPro ART PRO DELUXE: TDS rev. 04/08/2023 located (A:B 100:70 by weight; product-specific process data) and Part B SDS compiled 20/06/2018 located. Part B SDS states industrial-only use, conflicting with the TDS artistic-use description. Readable/current Part A SDS and written supplier clarification remain outstanding."
+  },
+  "content": {
+    "scope": {
+      "es": "La TDS rev. 04/08/2023 describe un sistema epoxi bicomponente sin disolventes, de alta viscosidad, y aplicaciones artísticas/superficiales. La SDS B localizada fue compilada 20/06/2018 y declara uso industrial exclusivo para tratamiento de piedra natural. No resolver la discrepancia suponiendo que la SDS es obsoleta. La SDS A está listada en el portal del proveedor, pero no se pudo extraer en esta revisión. Revisión 13/12/2026: la biblioteca oficial de ResinPro sigue listando los PDFs A/B y TDS, pero la SDS B accesible continúa fechada 20/06/2018 y declara usuario industrial exclusivo. La SDS A sigue listada pero no ha podido revisarse. No se ha encontrado una revisión actualizada verificable.",
+      "en": "The TDS rev. 04/08/2023 describes a solvent-free, high-viscosity two-part epoxy and artistic/surface applications. The located Part B SDS was compiled 20/06/2018 and states industrial-only use for natural-stone treatment. Do not resolve the discrepancy by assuming the SDS is obsolete. Part A SDS is listed by the supplier but could not be extracted in this review. Review 13/12/2026: ResinPro's official library still lists A/B SDS and TDS PDFs, but accessible Part B SDS remains dated 20/06/2018 and states industrial-only user. Part A SDS remains listed but has not been reviewed. No verifiable updated revision found."
+    },
+    "selection": {
+      "es": "Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes.",
+      "en": "Verify manufacturer, reference/SKU, composition or specification, technical data sheet and SDS where applicable. Do not assume equivalence across brands or variants."
+    },
+    "application": {
+      "es": "La TDS indica una proporción A:B de 100:70 en peso y parámetros temporales/de curado específicos. Son datos del fabricante, no ensayos Atlas. No publicarlos como instrucciones hasta recibir SDS actuales A/B y confirmación de uso artesanal para el SKU.",
+      "en": "The TDS states an A:B ratio of 100:70 by weight and product-specific working/cure parameters. These are manufacturer data, not Atlas tests. Do not publish as instructions until current A/B SDS and craft-use confirmation for the SKU are obtained."
+    },
+    "safety": {
+      "es": "La SDS B declara H302+H332, H412, H318, H314 y H317, e indica uso industrial exclusivo. La clasificación y controles de la parte B no pueden sustituir la SDS A ni una evaluación por tarea. Bloqueado para recomendar como resina de manualidades de consumo hasta aclaración escrita y documentos actuales.",
+      "en": "Part B SDS declares H302+H332, H412, H318, H314 and H317, and states industrial-only use. Part B classification/controls cannot replace Part A SDS or task assessment. Blocked from recommendation as a consumer craft resin pending written clarification and current documents."
+    },
+    "research_status": "Part_B_SDS_2018_and_TDS_2023_reviewed; official_supplier_library_still_lists_Part_A_B_TDS; no_updated_SDS_or_written_supplier_scope_clarification_found",
+    "verification_requirements": {
+      "es": "Obtener SDS A y B actuales para mercado ES/UE, confirmar por escrito uso artesanal/usuario final y vigencia TDS 2023, registrar SKU/kit y revisiones; revisión profesional de exposición y controles. Revisión del portal oficial a 13/12/2026: los enlaces siguen listados, sin revisión nueva verificable. No considerar cerrada la petición ni asumir respuesta del proveedor.",
+      "en": "Obtain current Part A and B SDS for ES/EU market, written confirmation of craft/end-user use and validity of 2023 TDS, record exact kit/SKU and revisions; professional exposure/control review. Official supplier portal rechecked 13/12/2026: links remain listed, with no verifiable new revision. Do not consider supplier clarification complete or assume a reply."
+    },
+    "not_claimed": {
+      "es": "No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización.",
+      "en": "Not claimed as tested, physically validated, safe for all uses, or commercially eligible."
+    }
+  },
+  "material_category": "resins"
+}

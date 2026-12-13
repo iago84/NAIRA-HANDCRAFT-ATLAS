@@ -1,0 +1,49 @@
+{
+  "id": "resource-isa-a-mano-bows",
+  "record_type": "resource",
+  "title": {
+    "es": "Cómo hacer aretes de lazos en alambre",
+    "en": "Cómo hacer aretes de lazos en alambre"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "isa-bows",
+      "title": "Cómo Hacer Aretes de Lazos en Alambre",
+      "creator": "Isa a Mano",
+      "url": "https://www.youtube.com/watch?v=Q3OiGT7l6dY",
+      "resource_type": "video",
+      "language": "es",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Tutorial en español; la descripción menciona alambres #24 y #18. Confirma sistema de calibre y revisa el vídeo antes de recomendar medidas.",
+    "en": "Spanish tutorial; description mentions #24 and #18 wire. Confirm gauge system and inspect video before recommending measurements."
+  },
+  "resource_metadata": {
+    "creator": "Isa a Mano",
+    "canonical_url": "https://www.youtube.com/watch?v=Q3OiGT7l6dY",
+    "language": "es",
+    "format": "video",
+    "skill_level": "beginner",
+    "embedding_status": "not_checked",
+    "editorial_decision": "link_only",
+    "note": "Recurso de terceros; enlace únicamente."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "discipline-cold-porcelain",
+  "record_type": "discipline",
+  "title": {
+    "es": "Porcelana fría y modelado",
+    "en": "Cold porcelain and modelling"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Modelado decorativo con pastas de secado al aire.",
+    "en": "Decorative modelling with air-dry clays."
+  },
+  "content": {
+    "subtopics": [
+      {
+        "es": "masas",
+        "en": "masas"
+      },
+      {
+        "es": "acondicionamiento",
+        "en": "acondicionamiento"
+      },
+      {
+        "es": "pigmentos",
+        "en": "pigmentos"
+      },
+      {
+        "es": "flores",
+        "en": "flores"
+      },
+      {
+        "es": "figuras",
+        "en": "figuras"
+      },
+      {
+        "es": "miniaturas",
+        "en": "miniaturas"
+      },
+      {
+        "es": "moldes",
+        "en": "moldes"
+      },
+      {
+        "es": "texturas",
+        "en": "texturas"
+      },
+      {
+        "es": "armaduras",
+        "en": "armaduras"
+      },
+      {
+        "es": "secado",
+        "en": "secado"
+      },
+      {
+        "es": "contracción",
+        "en": "contracción"
+      },
+      {
+        "es": "barnices",
+        "en": "barnices"
+      },
+      {
+        "es": "reparación",
+        "en": "reparación"
+      }
+    ],
+    "research_queue": {
+      "es": "Investigar materiales, herramientas, técnicas, proveedores, tutoriales ES/EN, seguridad, normativa y proyectos originales.",
+      "en": "Research materials, tools, techniques, suppliers, ES/EN tutorials, safety, regulation and original projects."
+    },
+    "validation_gates": {
+      "es": "No marcar técnicas como probadas sin prototipo documentado; productos cosméticos, químicos o de combustión requieren revisión especializada y legal antes de comercializarse.",
+      "en": "Do not mark techniques tested without documented prototypes; cosmetic, chemical or combustion products require specialist and legal review before sale."
+    }
+  }
+}

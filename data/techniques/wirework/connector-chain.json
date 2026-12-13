@@ -1,0 +1,106 @@
+{
+  "id": "wirework-connector-chain",
+  "record_type": "technique",
+  "title": {
+    "es": "Cadena de conectores",
+    "en": "Connector chain"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "beadaholique-wrapped",
+      "title": "How to Make a Wrapped Wire Loop",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/blogs/techniques-guides/how-to-make-a-wrapped-wire-loop",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "rio-wire-guide",
+      "title": "Guide to Buying Jewelry Wire",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/guide-to-buying-jewelry-wire-from-rio-grande",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Ensamblaje de eslabones en una cadena flexible.",
+    "en": "Assembly of links into a flexible chain."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar propósito y límites de la técnica.",
+      "en": "Identify purpose and limitations."
+    },
+    {
+      "es": "Inspeccionar deformaciones y puntas.",
+      "en": "Inspect deformation and sharp ends."
+    }
+  ],
+  "content": {
+    "prerequisites": {
+      "es": "Manejo básico de alicates y alambre.",
+      "en": "Basic plier and wire handling."
+    },
+    "tools": [
+      "wirework-round-nose-pliers",
+      "wirework-chain-nose-pliers",
+      "wirework-flush-cutters"
+    ],
+    "materials": [
+      "wirework-craft-wire"
+    ],
+    "steps": [
+      {
+        "es": "Define longitud y tamaño de eslabón.",
+        "en": "Define length and link size."
+      },
+      {
+        "es": "Prepara conectores iguales.",
+        "en": "Prepare matching connectors."
+      },
+      {
+        "es": "Añade cada eslabón antes de cerrar su lazo.",
+        "en": "Add each link before closing its loop."
+      },
+      {
+        "es": "Alterna orientación para permitir movimiento.",
+        "en": "Alternate orientation to allow movement."
+      },
+      {
+        "es": "Mide e inspecciona uniones y enganches.",
+        "en": "Measure and inspect connections and snags."
+      }
+    ],
+    "validation_note": {
+      "es": "Investigado; no probado físicamente por NAIRA.",
+      "en": "Researched; not physically tested by NAIRA."
+    },
+    "safety": {
+      "es": "Recoge recortes y evita extremos cortantes expuestos.",
+      "en": "Collect offcuts and avoid exposed sharp ends."
+    }
+  }
+}

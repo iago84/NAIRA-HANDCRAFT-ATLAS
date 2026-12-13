@@ -1,0 +1,119 @@
+{
+  "id": "soap-material-01",
+  "record_type": "material",
+  "title": {
+    "es": "Base comercial melt-and-pour",
+    "en": "Commercial melt-and-pour base"
+  },
+  "status": "research",
+  "evidence_level": "unverified",
+  "risk_level": "high",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "poisoncontrol-soapmaking",
+      "title": "Is it safe to make soap at home?",
+      "creator": "Poison Control",
+      "url": "https://www.poison.org/articles/is-it-safe-to-make-soap",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "eu-cosmetics-regulation-1223-2009",
+      "title": "Regulation (EC) No 1223/2009 on cosmetic products",
+      "creator": "European Union",
+      "url": "https://eur-lex.europa.eu/eli/reg/2009/1223/2024-04-04/eng",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "resinpro-easysoap-documents",
+      "title": "EasySoap pre-made soap base — SDS and TDS index",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/documentiacion-sds-tds/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "quimipur-sodium-hydroxide-pearls-sds-2024",
+      "title": "Sodium Hydroxide Pearls SDS revision 2 (09/04/2024)",
+      "creator": "Quimipur",
+      "url": "https://quimipur.com/wp-content/uploads/2024/10/SODIO-HIDROXIDO-PERLAS-Espanol.pdf",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "stephenson-crystal-st-sds-v12-2025",
+      "title": "CRYSTAL ST SDS Version 12, 24/07/2025, Article WCR0089",
+      "creator": "Stephenson",
+      "url": "https://stephenson.lon1.cdn.digitaloceanspaces.com/CRYSTAL-ST-%28EN%29---SDS-V12.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Stephenson CRYSTAL ST, artículo WCR0089: SDS del fabricante v12, 24/07/2025, identifica uso Personal Care/Cosmetic y mezcla no clasificada como peligrosa. Confirmar que el artículo del distribuidor coincide con WCR0089 y que la SDS cubre el mercado de destino. Quimipur NaOH perlas: SDS v2, 09/04/2024, CAS 1310-73-2, H290/H314; no es una receta ni valida el proceso.",
+    "en": "Stephenson CRYSTAL ST, article WCR0089: manufacturer SDS v12, 24/07/2025, identifies Personal Care/Cosmetic use and mixture not classified as dangerous. Confirm distributor article matches WCR0089 and SDS covers target market. Quimipur NaOH pearls: SDS v2, 09/04/2024, CAS 1310-73-2, H290/H314; not a formula or process validation."
+  },
+  "content": {
+    "scope": {
+      "es": "La SDS directa del fabricante Stephenson, versión 12 de 24/07/2025, identifica CRYSTAL ST artículo WCR0089 y uso Personal Care/Cosmetic. Declara que la mezcla no está clasificada como peligrosa bajo CLP. Esto no significa ausencia de peligros en todos los ingredientes ni aprueba el jabón terminado. La SDS rev. 9 de 2020 queda sustituida para el artículo WCR0089. La SDS Quimipur de NaOH perlas v2 09/04/2024 identifica CAS 1310-73-2, H290/H314 y usos laboratorio/industriales/alimentarios; no identifica específicamente fabricación artesanal de jabón.",
+      "en": "Stephenson's direct manufacturer SDS version 12 dated 24/07/2025 identifies CRYSTAL ST article WCR0089 and Personal Care/Cosmetic use. It states the mixture is not classified as dangerous under CLP. This does not mean all ingredients are hazard-free or approve finished soap. The 2020 rev. 9 SDS is superseded for article WCR0089. Quimipur NaOH pearls SDS v2 dated 09/04/2024 identifies CAS 1310-73-2, H290/H314 and laboratory/industrial/food-industry uses; it does not specifically identify craft soapmaking."
+    },
+    "selection": {
+      "es": "Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes.",
+      "en": "Verify manufacturer, reference/SKU, composition or specification, technical data sheet and SDS where applicable. Do not assume equivalence across brands or variants."
+    },
+    "application": {
+      "es": "La aplicación debe documentarse para la variante exacta. Este registro no constituye una instrucción validada ni una recomendación universal.",
+      "en": "Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation."
+    },
+    "safety": {
+      "es": "Para CRYSTAL ST la SDS v12 indica mezcla no clasificada; la composición contiene ingredientes con clasificaciones propias, incluidos H315/H318/H412. Revisar aditivos y fragancias por separado. Confirmar correspondencia de artículo y mercado. Para NaOH, el uso en proceso frío/caliente sigue bloqueado hasta evaluación de tarea, fórmula y emergencia por profesional competente.",
+      "en": "For CRYSTAL ST, SDS v12 states the mixture is not classified; composition includes ingredients with their own classifications, including H315/H318/H412. Review additives and fragrances separately. Confirm article and market match. NaOH use in cold/hot process remains blocked pending competent task, formula and emergency assessment."
+    },
+    "research_status": "Stephenson_manufacturer_SDS_v12_2025_reviewed; Quimipur_NaOH_SDS_v2_2024_reviewed; exact_distributor_article_match_and_task_assessment_pending",
+    "verification_requirements": {
+      "es": "Confirmar por escrito con Stephenson/distribuidor que WCR0089 corresponde a la base vendida como TSOA-CBSE-BSTE-NSTS y que SDS v12 cubre el mercado ES/UE; obtener INCI y declaración actuales. Para NaOH, confirmar grado, concentración/pureza, proveedor y lote; documentar evaluación de proceso y revisión competente.",
+      "en": "Obtain written confirmation from Stephenson/distributor that WCR0089 matches the base sold as TSOA-CBSE-BSTE-NSTS and SDS v12 covers ES/EU market; obtain current INCI and declaration. For NaOH, confirm grade, purity/concentration, supplier and lot; document process assessment and competent review."
+    },
+    "not_claimed": {
+      "es": "No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización.",
+      "en": "Not claimed as tested, physically validated, safe for all uses, or commercially eligible."
+    }
+  },
+  "material_category": "soap"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "discipline-candles",
+  "record_type": "discipline",
+  "title": {
+    "es": "Velas y wax melts",
+    "en": "Candles and wax melts"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "high",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Velas funcionales y decorativas, ceras aromáticas y piezas moldeadas.",
+    "en": "Functional and decorative candles, scented wax melts and moulded wax."
+  },
+  "content": {
+    "subtopics": [
+      {
+        "es": "parafina",
+        "en": "parafina"
+      },
+      {
+        "es": "soja",
+        "en": "soja"
+      },
+      {
+        "es": "abeja",
+        "en": "abeja"
+      },
+      {
+        "es": "coco",
+        "en": "coco"
+      },
+      {
+        "es": "mechas",
+        "en": "mechas"
+      },
+      {
+        "es": "recipientes",
+        "en": "recipientes"
+      },
+      {
+        "es": "moldes",
+        "en": "moldes"
+      },
+      {
+        "es": "fragancias",
+        "en": "fragancias"
+      },
+      {
+        "es": "colorantes",
+        "en": "colorantes"
+      },
+      {
+        "es": "temperaturas",
+        "en": "temperaturas"
+      },
+      {
+        "es": "adherencia",
+        "en": "adherencia"
+      },
+      {
+        "es": "pruebas de combustión",
+        "en": "pruebas de combustión"
+      },
+      {
+        "es": "wax melts",
+        "en": "wax melts"
+      },
+      {
+        "es": "CLP/REACH",
+        "en": "CLP/REACH"
+      }
+    ],
+    "research_queue": {
+      "es": "Investigar materiales, herramientas, técnicas, proveedores, tutoriales ES/EN, seguridad, normativa y proyectos originales.",
+      "en": "Research materials, tools, techniques, suppliers, ES/EN tutorials, safety, regulation and original projects."
+    },
+    "validation_gates": {
+      "es": "No marcar técnicas como probadas sin prototipo documentado; productos cosméticos, químicos o de combustión requieren revisión especializada y legal antes de comercializarse.",
+      "en": "Do not mark techniques tested without documented prototypes; cosmetic, chemical or combustion products require specialist and legal review before sale."
+    }
+  }
+}

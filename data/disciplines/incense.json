@@ -1,0 +1,93 @@
+{
+  "id": "discipline-incense",
+  "record_type": "discipline",
+  "title": {
+    "es": "Inciensos y ambientación aromática",
+    "en": "Incense and home fragrance"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "high",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Productos aromáticos de combustión o difusión sin claims terapéuticos no demostrados.",
+    "en": "Combustion or diffusion fragrance products without unsupported therapeutic claims."
+  },
+  "content": {
+    "subtopics": [
+      {
+        "es": "varillas",
+        "en": "varillas"
+      },
+      {
+        "es": "conos",
+        "en": "conos"
+      },
+      {
+        "es": "resinas",
+        "en": "resinas"
+      },
+      {
+        "es": "aglutinantes",
+        "en": "aglutinantes"
+      },
+      {
+        "es": "botánicos",
+        "en": "botánicos"
+      },
+      {
+        "es": "mezclas",
+        "en": "mezclas"
+      },
+      {
+        "es": "dosificación",
+        "en": "dosificación"
+      },
+      {
+        "es": "secado",
+        "en": "secado"
+      },
+      {
+        "es": "quemadores",
+        "en": "quemadores"
+      },
+      {
+        "es": "difusores",
+        "en": "difusores"
+      },
+      {
+        "es": "sachets",
+        "en": "sachets"
+      },
+      {
+        "es": "humo",
+        "en": "humo"
+      },
+      {
+        "es": "ventilación",
+        "en": "ventilación"
+      },
+      {
+        "es": "exposición",
+        "en": "exposición"
+      }
+    ],
+    "research_queue": {
+      "es": "Investigar materiales, herramientas, técnicas, proveedores, tutoriales ES/EN, seguridad, normativa y proyectos originales.",
+      "en": "Research materials, tools, techniques, suppliers, ES/EN tutorials, safety, regulation and original projects."
+    },
+    "validation_gates": {
+      "es": "No marcar técnicas como probadas sin prototipo documentado; productos cosméticos, químicos o de combustión requieren revisión especializada y legal antes de comercializarse.",
+      "en": "Do not mark techniques tested without documented prototypes; cosmetic, chemical or combustion products require specialist and legal review before sale."
+    }
+  }
+}

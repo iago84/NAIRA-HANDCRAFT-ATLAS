@@ -1,0 +1,89 @@
+{
+  "id": "discipline-decor",
+  "record_type": "discipline",
+  "title": {
+    "es": "Decoración y manualidades mixtas",
+    "en": "Decor and mixed crafts"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Técnicas combinadas para decoración, regalos, papelería y hogar.",
+    "en": "Combined techniques for decor, gifts, stationery and home."
+  },
+  "content": {
+    "subtopics": [
+      {
+        "es": "decoupage",
+        "en": "decoupage"
+      },
+      {
+        "es": "transferencia",
+        "en": "transferencia"
+      },
+      {
+        "es": "scrapbooking",
+        "en": "scrapbooking"
+      },
+      {
+        "es": "encuadernación",
+        "en": "encuadernación"
+      },
+      {
+        "es": "flores artificiales",
+        "en": "flores artificiales"
+      },
+      {
+        "es": "mosaico",
+        "en": "mosaico"
+      },
+      {
+        "es": "yeso",
+        "en": "yeso"
+      },
+      {
+        "es": "relieves",
+        "en": "relieves"
+      },
+      {
+        "es": "madera",
+        "en": "madera"
+      },
+      {
+        "es": "muebles",
+        "en": "muebles"
+      },
+      {
+        "es": "centros de mesa",
+        "en": "centros de mesa"
+      },
+      {
+        "es": "packaging",
+        "en": "packaging"
+      },
+      {
+        "es": "color",
+        "en": "color"
+      }
+    ],
+    "research_queue": {
+      "es": "Investigar materiales, herramientas, técnicas, proveedores, tutoriales ES/EN, seguridad, normativa y proyectos originales.",
+      "en": "Research materials, tools, techniques, suppliers, ES/EN tutorials, safety, regulation and original projects."
+    },
+    "validation_gates": {
+      "es": "No marcar técnicas como probadas sin prototipo documentado; productos cosméticos, químicos o de combustión requieren revisión especializada y legal antes de comercializarse.",
+      "en": "Do not mark techniques tested without documented prototypes; cosmetic, chemical or combustion products require specialist and legal review before sale."
+    }
+  }
+}

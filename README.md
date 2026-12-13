@@ -31,8 +31,31 @@ The Atlas is a public, static reference library for handmade crafts. It organise
 - Pinterest and YouTube discovery links.
 - No backend, account system, tracking or paid content.
 - GitHub Pages deployment workflow.
+- Installable PWA foundation: web app manifest, service worker, offline fallback, app icons and installation guidance. Browser/device certification remains a release check.
 
-The initial catalogue is a structured editorial index, **not a claim that every technique article has already been researched, tested or validated**. Detailed instructions will be added with source review and safety checks.
+The initial catalogue is a structured editorial index, **not a claim that every technique article has already been researched, tested or validated**. The next production gate is documented in [`docs/PRODUCTION_RESEARCH_GATES.md`](docs/PRODUCTION_RESEARCH_GATES.md): exact products/SKUs, manufacturer TDS/SDS, sourced procedures, tutorial curation and independent review. Detailed instructions will be added with source review and safety checks.
+
+## Editorial knowledge system
+
+The canonical content lives in bilingual JSON records under `data/`. Each record is checked against `schemas/content-record.schema.json`. The editorial charter, source policy, safety gates and reusable skills are documented in `docs/` and `.editorial/skills/`.
+
+The first structured discipline library is Wirework/Alambrismo. Its public page is generated at build time at `/wirework/` from `data/manifest.json`; do not edit the generated page by hand.
+
+## Validation and builds
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m unittest discover -s tests -v
+python scripts/validate_content.py
+python scripts/build_wirework_page.py
+python scripts/build_product_pdf.py --check-readiness
+```
+
+The commercial PDF builder uses fail-closed release gates. The first product remains blocked until its required records, practical evidence, rights review and original assets are complete.
+
+## Progressive Web App
+
+The Atlas includes a project-path-aware PWA shell for GitHub Pages. See [`docs/PWA_IMPLEMENTATION.md`](docs/PWA_IMPLEMENTATION.md) for installability, offline behaviour, platform limitations and the test matrix. The service worker caches the application shell and same-origin assets; external tutorials, fonts and media remain network-dependent.
 
 ## Run locally
 
@@ -63,3 +86,22 @@ The Atlas is the open discovery and knowledge layer. NAIRA CONTENT PLATFORM rema
 ## Licence
 
 Original code and editorial text are licensed under MIT unless otherwise stated. Third-party media, linked tutorials and trademarks remain under their respective owners' rights. See [Sources and Licensing](docs/SOURCES_AND_LICENSING.md).
+
+## Visual production
+
+The reusable visual system and the first 12 editable discipline concept plates are documented in [Visual Production System](docs/VISUAL_PRODUCTION_SYSTEM.md). The SVG gallery and individual discipline plates are under [assets/visual-system/discipline-plates](assets/visual-system/discipline-plates/). These assets are concept/documentary illustrations, not prototype photographs or tested instructions.
+
+
+## Construction diagrams
+
+The next visual layer is available in the [construction-diagram gallery](assets/visual-system/construction-diagrams/). It contains editable SVG anatomy, exploded project views, low-risk process sequences and a reusable PDF manual plate. These are draft schematics, not physical prototypes or validated instructions. See [Batch 09 Tranche 03 report](docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_03.md).
+
+
+## Cross-discipline construction views
+
+The [construction-diagram gallery](assets/visual-system/construction-diagrams/) now includes a project-view plate for all twelve disciplines, alongside tool anatomy, low-risk technique sequences and a reusable PDF manual plate. High-risk plates are documentation-only or finished-component display concepts. The aggregate data validator now applies dedicated schemas to the design library, visual system and evidence manifest; see [Tranche 04](docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_04.md).
+
+
+## Batch 10 — current operating mode
+
+Batch 10 is currently documentary and virtual only. Physical fabrication, workshop tests, purchases and prototype photography are not required. The 18 project briefs are being reviewed for structure, material/tool coherence, dimension rationale, conceptual visual mapping and supplier-evidenced cost inputs. Concept visuals are not proof of construction; unknown prices remain unpriced; no physical validation or commercial clearance is implied. See `docs/BATCH_10_PROTOTYPE_VALIDATION_TRANCHE_01.md`.

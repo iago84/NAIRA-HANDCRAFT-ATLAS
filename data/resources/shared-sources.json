@@ -1,0 +1,1930 @@
+{
+  "generated_at": "2026-12-13",
+  "version": 3,
+  "rights_default": "link_only",
+  "records": [
+    {
+      "id": "echa-candles-clp-2025",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Complying with CLP when making or importing candles",
+      "creator": "European Chemicals Agency / Publications Office of the European Union",
+      "url": "https://op.europa.eu/en/publication-detail/-/publication/e3e46b67-2bc3-11f0-8a44-01aa75ed71a1",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Latest located EU/EEA guidance: candle and wax-melt mixtures may trigger REACH/CLP duties according to classification and composition; supplier SDS is a key input.",
+      "limitations": "Does not validate formulations, wick sizes, vessels, emissions or combustion performance."
+    },
+    {
+      "id": "eu-cosmetics-regulation-1223-2009",
+      "discipline_scope": [
+        "soap",
+        "perfumery"
+      ],
+      "title": "Regulation (EC) No 1223/2009 on cosmetic products",
+      "creator": "European Union",
+      "url": "https://eur-lex.europa.eu/eli/reg/2009/1223/2024-04-04/eng",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Legal framework for cosmetic products, including responsible person and placing products on the EU market.",
+      "limitations": "Confirm intended purpose and claims; this record is not a compliance opinion."
+    },
+    {
+      "id": "eu-cpnp-portal",
+      "discipline_scope": [
+        "soap",
+        "perfumery"
+      ],
+      "title": "Cosmetic Products Notification Portal (CPNP)",
+      "creator": "European Commission",
+      "url": "https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-product-notification-portal_en",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Official portal and explanation of notification duties under Article 13.",
+      "limitations": "Notification does not replace safety assessment or other statutory duties."
+    },
+    {
+      "id": "ifra-standards",
+      "discipline_scope": [
+        "perfumery",
+        "incense",
+        "candles",
+        "soap"
+      ],
+      "title": "IFRA Standards",
+      "creator": "International Fragrance Association",
+      "url": "https://ifrafragrance.org/initiatives-positions/safe-use-fragrance-science/ifra-standards",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Voluntary industry risk-management standards that restrict, prohibit or set specifications for certain fragrance ingredients.",
+      "limitations": "Conformity certificate does not replace safety assessment or applicable law; intended-use category and current amendment must be checked."
+    },
+    {
+      "id": "ifra-code-practice",
+      "discipline_scope": [
+        "perfumery",
+        "incense",
+        "candles",
+        "soap"
+      ],
+      "title": "IFRA Code of Practice",
+      "creator": "International Fragrance Association",
+      "url": "https://ifrafragrance.org/initiatives-positions/safe-use-fragrance-science/ifra-standards/ifra-code-of-practice",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Explains safe use, regulatory compliance and good operating practices.",
+      "limitations": "Industry code; not a substitute for EU legal assessment."
+    },
+    {
+      "id": "euosha-epoxy-exposure",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Occupational exposure to epoxy resins",
+      "creator": "European Agency for Safety and Health at Work (EU-OSHA)",
+      "url": "https://oshwiki.osha.europa.eu/en/themes/occupational-exposure-epoxy-resins",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Describes skin and inhalation exposure routes, sensitisation and control measures.",
+      "limitations": "Exact product SDS/TDS and assessment control PPE; generic PPE statements do not apply to all resin systems."
+    },
+    {
+      "id": "poisoncontrol-soapmaking",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Is it safe to make soap at home?",
+      "creator": "Poison Control",
+      "url": "https://www.poison.org/articles/is-it-safe-to-make-soap",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Describes caustic lye hazards and precautions; identifies pre-made melt-and-pour bases as a lower-risk alternative to handling lye.",
+      "limitations": "US consumer-health source; not EU cosmetics law and not a validated production recipe."
+    },
+    {
+      "id": "govuk-sodium-hydroxide",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Sodium hydroxide: chemical risks to human health",
+      "creator": "UK Health Security Agency / GOV.UK",
+      "url": "https://www.gov.uk/chemical-risks-to-human-health/sodium-hydroxide",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Health hazards and exposure considerations for sodium hydroxide.",
+      "limitations": "Follow exact product SDS, local emergency procedures and competent safety review."
+    },
+    {
+      "id": "hse-sewing-machines",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Sewing machines: machinery safety",
+      "creator": "UK Health and Safety Executive",
+      "url": "https://www.hse.gov.uk/textiles/machinery/sewing-machines.htm",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Machine guarding, needle guards, lighting, posture, maintenance and safe isolation during adjustments or needle changes.",
+      "limitations": "Workplace guidance; adapt through task-specific assessment and machine manual."
+    },
+    {
+      "id": "rio-grande-wire-guide",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "Guide to buying jewelry wire",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/guide-to-buying-jewelry-wire-from-rio-grande",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Technical orientation for jewellery wire selection and terminology.",
+      "limitations": "Confirm alloy, temper, diameter, coating and supplier specifications for each SKU."
+    },
+    {
+      "id": "rio-grande-metal-hardness",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "Understanding metal hardness",
+      "creator": "Rio Grande",
+      "url": "https://prod.riogrande.com/knowledge-hub/articles/understanding-metal-hardness/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Introduces hardness and work-hardening considerations relevant to jewellery metal forming.",
+      "limitations": "Do not infer wire temper from a generic description; consult exact product datasheets."
+    },
+    {
+      "id": "rio-grande-silver-types",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "Types of silver metals for jewelry",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/the-rio-grande-guide-to-types-of-silver-metals-for-jewelry",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Reference to distinguish silver material types used in jewellery.",
+      "limitations": "Confirm hallmarking, alloy composition and local consumer-product requirements."
+    },
+    {
+      "id": "echa-candles-fact-sheet-2024",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Fact sheet on candles under CLP (2024 edition)",
+      "creator": "European Chemicals Agency",
+      "url": "https://echa.europa.eu/documents/10162/17217/candle_fact_sheet.pdf",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Earlier ECHA explanatory fact sheet; historical cross-reference for candle mixture classification and SDS inputs.",
+      "limitations": "A newer 2025 edition exists; use the 2025 publication as primary current reference."
+    },
+    {
+      "id": "staedtler-fimoair",
+      "discipline_scope": [
+        "cold-porcelain"
+      ],
+      "title": "FIMOair air-drying modelling clay product information",
+      "creator": "STAEDTLER",
+      "url": "https://www.staedtler.com/intl/en/products/fimo-modelling-clay-accessories/fimoair/fimoair-8101-air-drying-modelling-clay-m8101/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer data for a named air-drying clay product and its declared properties.",
+      "limitations": "Applies only to the named product family; not homemade cold porcelain."
+    },
+    {
+      "id": "staedtler-fimoair-techniques",
+      "discipline_scope": [
+        "cold-porcelain"
+      ],
+      "title": "Tips and tricks for working with FIMOair",
+      "creator": "STAEDTLER",
+      "url": "https://e.staedtlercdn.com/fileadmin/user_upload/Product/PDF/STAEDTLER-Creative-ideas-Modelling-catalogue-2025-EN.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer guidance on work surfaces, tools, drying and rotation.",
+      "limitations": "Applies to FIMOair; no universal recipe or drying time."
+    },
+    {
+      "id": "intertek-candle-testing",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Candle safety testing",
+      "creator": "Intertek",
+      "url": "https://www.intertek.com/products-retail/candle-testing/",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Lists wax, fragrance, colourant, wick, container and accessories as safety/performance factors.",
+      "limitations": "Testing service overview; not a test result or full standards text."
+    },
+    {
+      "id": "soapguild-cold-process",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Make Cold Process Soap",
+      "creator": "Handcrafted Soap and Cosmetic Guild",
+      "url": "https://www.soapguild.org/tools-and-resources/resource-center/42/make-cp-soap",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Educational cold-process overview covering weighing oils, heating and process records.",
+      "limitations": "US educational source; not an EU compliance opinion or universal formula."
+    },
+    {
+      "id": "edqm-essential-oils",
+      "discipline_scope": [
+        "perfumery"
+      ],
+      "title": "Guidance on essential oils in cosmetic products",
+      "creator": "EDQM / Council of Europe",
+      "url": "https://www.edqm.eu/en/guidance-on-essential-oils-in-cosmetic-products",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "European public-health guidance on quality and safety assessment; highlights sensitisation via skin and inhalation.",
+      "limitations": "Cosmetics guidance; exact product safety assessment still required."
+    },
+    {
+      "id": "incense-smoke-review",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Health and Environmental Risks of Incense Smoke",
+      "creator": "Journal of Inflammation Research / PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35509323/",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Peer-reviewed review of incense smoke composition and potential health/environmental risks.",
+      "limitations": "Review-level evidence; exposure varies with product and environment."
+    },
+    {
+      "id": "indoor-air-combustion",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Response to the Air Quality Expert Group report on indoor air quality",
+      "creator": "UK Government",
+      "url": "https://www.gov.uk/government/publications/comeap-response-to-aqeg-report-on-indoor-air-quality/response-to-the-air-quality-expert-group-aqeg-report-on-indoor-air-quality",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Government review identifies combustion, including candles and incense, as an indoor VOC source.",
+      "limitations": "Not a universal safe burn duration or ventilation prescription."
+    },
+    {
+      "id": "west-epoxy-tds",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Technical Data Sheets — WEST SYSTEM Epoxy",
+      "creator": "WEST SYSTEM",
+      "url": "https://eu.westsystem.com/safety/technical-data-sheets/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product TDS provides cure, storage, shelf life, mix ratio and viscosity for named systems.",
+      "limitations": "Only the exact product TDS applies; never transfer ratios between brands."
+    },
+    {
+      "id": "west-epoxy-mixing",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Dispensing and Mixing Epoxy",
+      "creator": "WEST SYSTEM",
+      "url": "https://www.westsystem.com/eu/instruction/epoxy-basics/dispensing-and-mixing/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer instructions stress correct proportion, thorough mixing and exotherm-aware containers.",
+      "limitations": "Applies to WEST SYSTEM instructions; use exact product SDS/TDS."
+    },
+    {
+      "id": "hse-textile-machinery",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Machinery risks in the textile industry",
+      "creator": "UK Health and Safety Executive",
+      "url": "https://www.hse.gov.uk/textiles/machinery/index.htm",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Overview of machinery hazards across textile processes.",
+      "limitations": "UK workplace guidance; adapt to exact machine and EU/Spain context."
+    },
+    {
+      "id": "rivm-diy-products",
+      "discipline_scope": [
+        "masks",
+        "miniatures",
+        "decor"
+      ],
+      "title": "Do-It-Yourself Products Fact Sheet",
+      "creator": "RIVM / NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563307/",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exposure assessment reference for glues, fillers, plaster and coatings via inhalation, dermal and oral routes.",
+      "limitations": "Older fact sheet; not product-specific SDS or a craft procedure."
+    },
+    {
+      "id": "epa-recycling-system",
+      "discipline_scope": [
+        "recycling",
+        "decor"
+      ],
+      "title": "The U.S. Recycling System",
+      "creator": "US Environmental Protection Agency",
+      "url": "https://www.epa.gov/circulareconomy/us-recycling-system",
+      "resource_type": "other",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Explains collection, sorting, cleaning, processing and remanufacturing of recovered materials.",
+      "limitations": "US recycling context; Spanish waste rules and local contamination controls differ."
+    },
+    {
+      "id": "eva-foam-cosplay",
+      "discipline_scope": [
+        "masks"
+      ],
+      "title": "EVA foam and cosplay guides",
+      "creator": "EVA Foam Cosplay",
+      "url": "https://eva-foam-cosplay.com/guides/",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Secondary guide index for EVA thickness/density, heat forming and sealing.",
+      "limitations": "Not a manufacturer or regulator; verify against exact foam and tool manuals."
+    },
+    {
+      "id": "staedtler-fimoair-sds-2026",
+      "discipline_scope": [
+        "cold-porcelain"
+      ],
+      "title": "FIMOair Safety Data Sheet, Version 1.0 (13 January 2026)",
+      "creator": "STAEDTLER SE",
+      "url": "https://d29jgius0lkvy0.cloudfront.net/sds/14168/14168-SDS.pdf",
+      "resource_type": "sds",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Current located SDS identifies FIMOair 8100, 8101 and 8103 as modelling clay; records no CLP classification in the retrieved first page. It explicitly advises against food contact.",
+      "limitations": "This is a commercial air-drying modelling clay, not a cold-porcelain recipe. Check the full current regional SDS and exact article before use; no food-contact suitability is claimed."
+    },
+    {
+      "id": "resinpro-art-pro-deluxe-documents",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "ART PRO DELUXE epoxy resin — product-specific Part A/Part B SDS and TDS index",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/documentiacion-sds-tds/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product index lists separate SDS documents for ART PRO DELUXE Part A and Part B and a product TDS. The supplier states that TDS contains mix ratio, working and cure times.",
+      "limitations": "Download the current documents for the exact kit, market and revision before extracting parameters. Do not infer the mix ratio from the catalogue page or transfer it to other resin systems."
+    },
+    {
+      "id": "resinpro-easysoap-documents",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "EasySoap pre-made soap base — SDS and TDS index",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/documentiacion-sds-tds/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Supplier product index lists separate SDS for white and transparent EasySoap bases and a shared TDS.",
+      "limitations": "This is a pre-made base, not a cold-process sodium-hydroxide recipe. Retrieve the current exact base documents and verify intended use, additives, fragrance limits and EU cosmetic obligations."
+    },
+    {
+      "id": "cosyowl-kerasoy-4130-docs",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "KeraSoy 4130 soy container wax — technical data sheet index",
+      "creator": "Cosy Owl (supplier documentation)",
+      "url": "https://cosyowl.com/data-sheets",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Supplier lists KeraSoy 4130 Soy Container Wax with a technical data sheet and traceability declarations; product code TCDL-CWAX-BKER-N4130-CSCP.",
+      "limitations": "The listing does not show an SDS for this wax entry. Do not claim one is available from this page. Wax TDS does not validate wick/vessel/fragrance combinations or finished-candle burn performance."
+    },
+    {
+      "id": "naturcera-wax-documentation",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Naturcera wax technical documentation and SDS index",
+      "creator": "Naturcera",
+      "url": "https://naturcera.com/en-eu/pages/technical-documentation",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Supplier provides downloadable TDS and SDS for several named wax families including premium soy wax, rapeseed wax, beeswax, gel wax and paraffin variants.",
+      "limitations": "Select and record the exact wax product and document revision; a general index is not a substitute for attaching the exact TDS/SDS to each record."
+    },
+    {
+      "id": "craft-resin-eu-documents",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Craft Resin EU — product guides, technical information and SDS request process",
+      "creator": "Craft Resin EU",
+      "url": "https://www.craft-resin.eu/pages/safety-data-sheet",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Supplier separates Arts & Crafts, Deep Pour, Table Top, UV and Silicone systems, publishes user/technical information and states current SDS are supplied on request for the named product and country.",
+      "limitations": "Do not treat low odour as absence of hazard. Obtain the current EU-market SDS for the exact product; uncured epoxy may cause skin irritation and sensitisation."
+    },
+    {
+      "id": "rio-grande-copper-wire-132506",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "Copper half-round wire 132506 — product specifications",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/product/copper-half-round-wire-1-lb.-spool-dead-soft/132506GP/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product listing identifies item 132506 as CDA #110 copper, 99.9% pure, dead-soft, half-round, 6 gauge, with listed dimensions and spool length.",
+      "limitations": "US supplier specification for this SKU only. Gauge and dimensions must be preserved as stated; do not generalise to other copper wire, tempers or suppliers. Check current availability and market-specific product details."
+    },
+    {
+      "id": "cosyowl-fragrance-oil-documentation",
+      "discipline_scope": [
+        "perfumery",
+        "candles",
+        "soap"
+      ],
+      "title": "Fragrance and essential oil data sheets — SDS, CLP, IFRA and allergen files",
+      "creator": "Cosy Owl",
+      "url": "https://cosyowl.com/fragrance-and-essential-oil-data-sheets/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Supplier index exposes product-coded fragrance entries and document categories including SDS, CLP concentration sheets, IFRA information and allergen declarations; example product code TCDL-CFRA-BOWL-N1MT.",
+      "limitations": "Retrieve the documents for the exact fragrance SKU, concentration, intended application and current revision. Do not copy limits from one fragrance or application to another; supplier documents do not replace finished-product safety assessment or EU legal compliance."
+    },
+    {
+      "id": "perfumedom-eu-regulatory-docs",
+      "discipline_scope": [
+        "perfumery"
+      ],
+      "title": "SDS and IFRA documentation for fragrance oils and essential oils",
+      "creator": "Perfumedom / Helessence S.M.P.C.",
+      "url": "https://perfumedom.com/contact-us/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "EU-based supplier states SDS, IFRA certificates and allergen declarations are provided for its fragrance oils, essential oils and aroma molecules.",
+      "limitations": "This is a supplier documentation statement, not an individual product specification. Obtain exact SKU documents and verify IFRA intended-use category, market, revision and finished-product regulatory pathway."
+    },
+    {
+      "id": "staedtler-fimo-professional-8041",
+      "discipline_scope": [
+        "miniatures",
+        "decor"
+      ],
+      "title": "FIMO professional 8041 oven-hardening modelling clay",
+      "creator": "STAEDTLER",
+      "url": "https://www.staedtler.com/es/es/productos/pasta-para-modelar-y-accesorios-fimo/fimo-professional/fimo-professional-8041-arcilla-para-modelar-secado-al-horno-m8041/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact article 8041 is described as oven-hardening modelling clay with firm consistency and dimensional stability; manufacturer lists 110 °C for 30 minutes and applications including jewellery, home decoration and doll modelling.",
+      "limitations": "Parameters apply only to the named product and current packaging/instructions. Use a dedicated non-food oven/workflow and follow the current manufacturer safety instructions; do not transfer cure settings to other polymer clays."
+    },
+    {
+      "id": "worbla-finest-art-official-spec",
+      "discipline_scope": [
+        "masks",
+        "decor"
+      ],
+      "title": "Worbla Finest Art — manufacturer properties and activation instructions",
+      "creator": "Worbla Thermoplastics",
+      "url": "https://www.worbla.com/?page_id=6543",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer identifies Finest Art as a brown sheet thermoplastic, self-adhesive when activated, with stated activation at 90 °C and reworkability after cooling.",
+      "limitations": "Manufacturer marketing and handling guidance, not an independent toxicological assessment or EU-market SDS. Heating tools create burn/fire risks; confirm current product instructions and suitable ventilation/heat controls before instructional claims."
+    },
+    {
+      "id": "nippon-kodo-incense-raw-materials",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Raw materials of incense — botanical and material overview",
+      "creator": "Nippon Kodo",
+      "url": "https://www.nipponkodo.com/global/culture/materials.html",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer identifies Machilus thunbergii (tabu-no-ki) bark ground into powder as a base ingredient for incense and describes other aromatic raw materials.",
+      "limitations": "General raw-material description; not an individual SKU, composition certificate, SDS, emissions test or formulation specification. Do not infer purity, grade, particle size or safe dosage."
+    },
+    {
+      "id": "baieido-makko-powder-822",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Makko powder — ceremonial equipment item #822",
+      "creator": "Baieido USA",
+      "url": "https://www.baieido-usa.com/ceremonial-equipment",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Baieido USA lists Makko Powder as item #822 in its ceremonial equipment catalogue.",
+      "limitations": "Listing confirms product identity only. No botanical composition, SDS, particle size, grade, origin or combustion/emissions data was verified on this page; request current supplier documentation before technical or safety claims."
+    },
+    {
+      "id": "guetermann-mara-tex30-article-707694",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Mara industrial sewing thread — article 707694 / No. 100 / Tex 30",
+      "creator": "A&E Gütermann",
+      "url": "https://industry.guetermann.com/en/products/mara/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer identifies Mara as 100% polyester using Micro Core Technology. Its selection table lists article 707694 as No. 100, Tex 30, 1,000 m; article 707708 is the 5,000 m presentation.",
+      "limitations": "Thread specification does not determine suitability for every fabric, needle, machine or seam. Confirm live article availability, colour and current technical guide; use test seams for project-specific settings."
+    },
+    {
+      "id": "guetermann-mara-rpet",
+      "discipline_scope": [
+        "textile",
+        "recycling"
+      ],
+      "title": "Mara rPET — 100% recycled polyester sewing thread",
+      "creator": "A&E Gütermann",
+      "url": "https://industry.guetermann.com/en/products/mara-rpet/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer describes Mara rPET as sewing thread made from 100% recycled polyester using Micro Core Technology and provides a thread guide and certificate reference.",
+      "limitations": "No specific article number, recycled feedstock chain, percentage by mass beyond the manufacturer statement, or certificate scope/revision was independently extracted. Do not generalise to all recycled threads."
+    },
+    {
+      "id": "sinox-hdpe-pcr-080204",
+      "discipline_scope": [
+        "recycling",
+        "decor"
+      ],
+      "title": "HDPE Regranulate Black PCR — product code 080204",
+      "creator": "Sinox Polymers",
+      "url": "https://www.sinox-polymers.com/en/products/hdpe-regranulate-black-product-code-080204/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Supplier identifies code 080204 as black post-consumer recycled HDPE from Europe, 100% PCR, intended for extrusion, with RecyClass (EN 15343) certification and downloadable TDS/SDS.",
+      "limitations": "Regranulate is an industrial feedstock, not a ready-made craft sheet. Verify current TDS/SDS revisions, certification scope, batch traceability and processing controls; do not imply food-contact, skin-contact, toy or indoor-air suitability."
+    },
+    {
+      "id": "plaid-mod-podge-matte-sds-2022",
+      "discipline_scope": [
+        "decor"
+      ],
+      "title": "Mod Podge Matte — manufacturer product page and SDS (revision 2022-06-02)",
+      "creator": "Plaid Enterprises",
+      "url": "https://plaidonline.com/mod-podge-matte",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer product page describes a water-based matte glue/sealer/finish and its stated surface uses. Manufacturer-hosted SDS is dated 2022-06-02 and identifies the Matte product family and multiple SKUs.",
+      "limitations": "SDS is US-format and dated 2022; confirm whether it applies to the exact SKU and whether an EU/Spanish CLP SDS exists. Manufacturer states original Matte is not waterproof and full cure is approximately 28 days; conditions vary with thickness and humidity."
+    },
+    {
+      "id": "beadaholique-simple-loop-tutorial",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "How to Create a Simple Wire Loop",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/blogs/techniques-guides/how-to-create-a-simple-wire-loop",
+      "resource_type": "tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Step-by-step written and video-supported simple loop tutorial with photographs and tool sequence.",
+      "limitations": "Specific to basic beading wire-loop work; does not establish suitability of every wire alloy, gauge or temper.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "beadaholique-wrapped-loop-tutorial",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "How to Make a Wrapped Wire Loop",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/blogs/techniques-guides/how-to-make-a-wrapped-wire-loop",
+      "resource_type": "tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Written steps and visual/video support for a wrapped loop, including trimming and tucking the tail.",
+      "limitations": "Wire and tool examples are specific; inspect sharp ends and work-hardening during practice.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "beadaholique-jump-rings-video-library",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "Essential Jewelry Making Videos",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/collections/essential-jewelry-making-videos",
+      "resource_type": "tutorial_collection",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Curated collection includes opening/closing jump rings and simple/wrapped wire-loop videos.",
+      "limitations": "Collection page is a discovery index, not five individually counted tutorials; select and review each lesson separately.",
+      "curation_status": "discovery_only"
+    },
+    {
+      "id": "candlescience-beginner-candle-tutorial",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "How To Make A Candle",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/how-to-make-a-candle/",
+      "resource_type": "tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Beginner step-by-step container candle tutorial with a named wax, vessel, wick and small-batch workflow.",
+      "limitations": "US supplier-specific materials and process; not proof of safe wick/vessel/fragrance pairing or EU CLP compliance. Finished candles need burn testing.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "candlescience-candle-video-guides",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Candle Making Videos",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/candle-making-videos/",
+      "resource_type": "tutorial_collection",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Video guides include soy candles, wax melts and wick selection.",
+      "limitations": "Collection page is a discovery index; each video must be individually reviewed and product-specific safety evidence added.",
+      "curation_status": "discovery_only"
+    },
+    {
+      "id": "west-system-epoxy-basics",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Epoxy Basics",
+      "creator": "WEST SYSTEM",
+      "url": "https://www.westsystem.com/eu/instruction/epoxy-basics/",
+      "resource_type": "tutorial_collection",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer instruction series covering dispensing, mixing, surface preparation, bonding, coating and cleanup for WEST SYSTEM products.",
+      "limitations": "Marine epoxy system; do not transfer ratios, cure times or PPE to unrelated craft resins. Exact regional SDS/TDS required.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "west-system-epoxy-tutorials",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Epoxy Tutorials",
+      "creator": "WEST SYSTEM",
+      "url": "https://www.westsystem.com/eu/tutorials/",
+      "resource_type": "tutorial_collection",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Step-by-step manufacturer tutorials for surface preparation, epoxy application and fibreglass reinforcement.",
+      "limitations": "Focused on WEST SYSTEM marine applications, not jewellery casting or decorative resin moulding.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "poisoncontrol-soapmaking-guide",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Is it safe to make soap at home?",
+      "creator": "Poison Control",
+      "url": "https://www.poison.org/articles/is-it-safe-to-make-soap",
+      "resource_type": "safety_guide",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Explains caustic lye hazards and identifies pre-made melt-and-pour bases as a lower-risk alternative for home crafts.",
+      "limitations": "US consumer-health guidance, not a validated recipe or EU cosmetics compliance guide; cold-process work requires exact SDS and competent controls.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "ifra-spanish-standards-videos",
+      "discipline_scope": [
+        "perfumery"
+      ],
+      "title": "IFRA guidance and standards video resources",
+      "creator": "International Fragrance Association",
+      "url": "https://ifrafragrance.org/es/ayuda-y-consultas/preguntas-frecuentes-y-consultas",
+      "resource_type": "educational_resource",
+      "language": "es",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish-language FAQ points to IFRA short video series and current standards resources.",
+      "limitations": "Educational and regulatory orientation, not a perfume formulation tutorial or cosmetic safety assessment.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "hse-sewing-machine-safety-guide",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Sewing machines: machinery safety",
+      "creator": "UK Health and Safety Executive",
+      "url": "https://www.hse.gov.uk/textiles/machinery/sewing-machines.htm",
+      "resource_type": "safety_guide",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Practical guidance on guarding, needle hazards, lighting, maintenance and safe isolation.",
+      "limitations": "Workplace machinery safety guidance, not a beginner sewing lesson; adapt to exact machine manual and task risk assessment.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "staedtler-fimoair-es-techniques",
+      "discipline_scope": [
+        "cold-porcelain"
+      ],
+      "title": "Cómo trabajar con pasta de modelar FIMOair",
+      "creator": "STAEDTLER España",
+      "url": "https://www.staedtler.com/es/es/descubrir/hacer-manualidades-con-la-pasta-de-modelar-de-secado-al-aire-fimoair-es-muy-facil/",
+      "resource_type": "manufacturer_tutorial",
+      "language": "es",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Fabricante ofrece procedimientos ilustrados de acondicionamiento, unión con barbotina, secado, laminado, tiras, moldes, flores, texturas y acabado.",
+      "limitations": "FIMOair es arcilla comercial de secado al aire, no receta de porcelana fría tradicional. Respetar variante y documentación del producto.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "domestika-cold-porcelain-flowers",
+      "discipline_scope": [
+        "cold-porcelain"
+      ],
+      "title": "Esculpir flores con porcelana fría",
+      "creator": "Christina Wallis / Domestika",
+      "url": "https://www.domestika.org/es/courses/5118-esculpir-flores-con-porcelana-fria",
+      "resource_type": "course",
+      "language": "es",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Curso de iniciación de 22 lecciones y 4 h 37 min, con herramientas, materiales, teñido, pétalos, montaje y proyecto final; audio disponible en español e inglés.",
+      "limitations": "Curso de pago; verificar precio y disponibilidad. No se reutiliza su material didáctico ni sus patrones.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "worbla-tutorial-index",
+      "discipline_scope": [
+        "masks"
+      ],
+      "title": "Worbla Tutorials",
+      "creator": "Worbla",
+      "url": "https://www.worbla.com/?page_id=6730",
+      "resource_type": "manufacturer_tutorial_index",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Índice del fabricante con vídeos y guías de patrones, máscaras, costuras, acabado, reciclaje de recortes y espacio de trabajo.",
+      "limitations": "Índice de descubrimiento; cada vídeo debe abrirse y evaluarse individualmente. Trabajo térmico requiere controles específicos.",
+      "curation_status": "discovery_only"
+    },
+    {
+      "id": "worbla-mask-sculpting-video",
+      "discipline_scope": [
+        "masks"
+      ],
+      "title": "Making Masks: WORBLA Sculpting",
+      "creator": "YOGSCAST Kim / tutorial de Becky Pepperdine",
+      "url": "https://www.youtube.com/watch?v=QGN8yX0EuNg",
+      "resource_type": "video_tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Vídeo de una serie de cuatro partes que muestra materiales, patrón/molde, activación térmica, modelado, detalles y recortes.",
+      "limitations": "Vídeo comunitario, no instrucción oficial del fabricante. Requiere revisión de seguridad térmica y compatibilidad con el tipo exacto de Worbla.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "nippon-kodo-incense-process",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "How incense is made",
+      "creator": "Nippon Kodo",
+      "url": "https://www.nipponkodo.com/global/culture/made.html",
+      "resource_type": "manufacturer_process_overview",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Visión de fabricante sobre mezcla de materias aromáticas y aglutinantes, extrusión o moldeo en varillas, conos y espirales y secado controlado.",
+      "limitations": "Descripción industrial, no receta doméstica ni parámetros cuantitativos; no demuestra seguridad de emisiones o uso interior.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "mod-podge-decoupage-beginner",
+      "discipline_scope": [
+        "decor"
+      ],
+      "title": "How to Decoupage: Learn to Mod Podge Like an Expert",
+      "creator": "Mod Podge Rocks",
+      "url": "https://modpodgerocksblog.com/how-to-decoupage-with-mod-podge/",
+      "resource_type": "tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Guía ilustrada y vídeo con preparación de soporte, corte, adhesión, alisado de burbujas, tiempos entre capas y acabado.",
+      "limitations": "Consejos de creadora y producto; no garantiza compatibilidad, impermeabilidad ni durabilidad para todos los sustratos y fórmulas.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "instructables-plastic-bottle-upcycle",
+      "discipline_scope": [
+        "recycling"
+      ],
+      "title": "Recycle a Plastic Bottle",
+      "creator": "rkasem / Instructables",
+      "url": "https://www.instructables.com/Recycle-A-Plastic-Bottle/",
+      "resource_type": "community_project_tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Proyecto ilustrado de tres pasos para reutilizar la base de una botella como recipiente decorado con papel o tela.",
+      "limitations": "Tutorial comunitario antiguo; no incluye identificación completa de polímero ni evaluación de bordes/corte. No aplicar calor ni usar para alimentos sin evidencia.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "instructables-plastic-to-pride-flag",
+      "discipline_scope": [
+        "recycling"
+      ],
+      "title": "Plastic to Pride Flag (Easy Upcycling)",
+      "creator": "blorgggg / Instructables",
+      "url": "https://www.instructables.com/Plastic-to-Pride-Flag-Easy-Upcycling/",
+      "resource_type": "community_project_tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Proyecto documentado de reutilización de plástico procedente de impresiones 3D, con clasificación, limpieza y composición visual.",
+      "limitations": "Incluye fusión térmica de plástico: no reproducir sin identificar polímero, controlar temperatura, ventilación y equipo; no tomar sus indicaciones genéricas como aprobación de seguridad.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "mod-podge-beginner-guide",
+      "discipline_scope": [
+        "decor"
+      ],
+      "title": "Learn How to Mod Podge: The Ultimate Beginner’s Guide",
+      "creator": "Mod Podge Rocks",
+      "url": "https://modpodgerocksblog.com/learn-how-to-mod-podge/",
+      "resource_type": "tutorial_guide",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Guía de iniciación que reúne demostración, FAQ y método de preparación, aplicación y sellado.",
+      "limitations": "Fuente editorial de una creadora; las recomendaciones deben contrastarse con ficha técnica del producto y sustrato.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "squidmar-first-miniature-guide",
+      "discipline_scope": [
+        "miniatures"
+      ],
+      "title": "Ultimate Guide to Painting Your First Miniature",
+      "creator": "Squidmar Miniatures",
+      "url": "https://www.youtube.com/watch?v=S7-At4qVC84",
+      "resource_type": "video_tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Long-form beginner walkthrough covering model selection, assembly, gap filling, brushes, priming, acrylics, washes, contrast paints and simple basing.",
+      "limitations": "Creator-led video with affiliate disclosures; techniques and products are examples, not universal specifications. Knife, glue and paint hazards need separate controls.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "woodland-scenics-diorama-video-series",
+      "discipline_scope": [
+        "miniatures"
+      ],
+      "title": "Scene-A-Rama Diorama Videos",
+      "creator": "Woodland Scenics",
+      "url": "https://woodlandscenics.woodlandscenics.com/show/videos/scenearama",
+      "resource_type": "tutorial_collection",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer video collection includes start-to-finish dioramas, structures, easy landscape and sculpting tips.",
+      "limitations": "Collection/index rather than a single tutorial; select individual videos and verify materials, availability and safety before counting them as separate resources.",
+      "curation_status": "discovery_only"
+    },
+    {
+      "id": "practical-embroidery-18-stitches-es",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Puntadas de bordado básicas para principiantes",
+      "creator": "Practical Embroidery",
+      "url": "https://practicalembroidery.eu/es/PUNTADAS-DE-BORDADO-BASICAS-PARA-PRINCIPIANTES/",
+      "resource_type": "tutorial",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish-language beginner guide to 18 hand-embroidery stitches, with practice sampler, materials and video support.",
+      "limitations": "The downloadable sampler and instructional content remain third-party copyrighted material; Atlas should link rather than reproduce. Check fabric/needle suitability.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "practical-embroidery-video-lessons",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Video Lessons: Hand Embroidery",
+      "creator": "Practical Embroidery",
+      "url": "https://practicalembroidery.eu/es/lecciones-en-video/",
+      "resource_type": "tutorial_collection",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Video lesson library lists individual hand embroidery and hand-sewing techniques, including backstitch, ladder stitch, darning, catch stitch and slip stitch.",
+      "limitations": "Treat as a discovery index; open and curate each individual lesson before counting it toward discipline targets.",
+      "curation_status": "discovery_only"
+    },
+    {
+      "id": "domestika-raised-embroidery-course",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Introduction to Raised Embroidery",
+      "creator": "Adriana Torres / Domestika",
+      "url": "https://api.domestika.org/en/courses/711-introduction-to-raised-embroidery",
+      "resource_type": "course",
+      "language": "es-en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Beginner course with 25 lessons and 3h37, available Spanish and English audio, covering materials, foundational stitches and raised embroidery project.",
+      "limitations": "Paid-course listing; price/access may change. Do not copy course patterns, lesson assets or teaching text.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "ifixit-hand-sewing-path",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Learn to Hand Sew: A Guided Path",
+      "creator": "iFixit",
+      "url": "https://www.ifixit.com/Wiki/Learn_to_Hand_Sew",
+      "resource_type": "tutorial_collection",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Ordered learning path for hand-sewing tools and stitches, then practical repairs using backstitch, whip stitch and herringbone stitch.",
+      "limitations": "Landing page is a curated path; verify individual linked lessons and adapt repair advice to textile/fiber type.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "scent-institute-perfume-formulation-course",
+      "discipline_scope": [
+        "perfumery"
+      ],
+      "title": "Make Your Own Perfume — Professional Level 2",
+      "creator": "Scent Institute",
+      "url": "https://scentinstitute.com/courses/professional/",
+      "resource_type": "course",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Course page describes modules on raw materials, olfactory descriptors, weighed accords, dilution, maturation, stability testing, IFRA checks, allergen labelling and costing.",
+      "limitations": "Page states free access but verify current enrolment and syllabus. Training is not a qualified cosmetic safety assessment, Product Information File or EU market authorisation.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "lelegard-fragrance-development-training",
+      "discipline_scope": [
+        "perfumery"
+      ],
+      "title": "Perfume Creation Training — Fragrance Development",
+      "creator": "Laboratoires Lelégard",
+      "url": "https://www.laboratoireslelegard.com/en/product/perfume-development-training/",
+      "resource_type": "training",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Professional training outline covers raw-material families, olfactory notes, formulation, EU Cosmetics Regulation 1223/2009, IFRA checks and allergen calculations.",
+      "limitations": "Commercial training by quotation; page outline is not a complete course or a substitute for product-specific safety assessment.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "soapguild-hot-process-beginners",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Hot Process for Beginners",
+      "creator": "Handcrafted Soap and Cosmetic Guild",
+      "url": "https://www.soapguild.org/tools-and-resources/resource-center/71/hot-process-soap-beginners",
+      "resource_type": "tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Step-by-step educational introduction to hot-process soap, equipment, weighing, oil melting and lye-solution workflow.",
+      "limitations": "Uses caustic alkali and heated equipment. Do not reproduce as a ready-to-use formula; exact SDS, competent safety review, validated calculations and local cosmetics obligations are required.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "sare-cold-process-soap-manual",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Soap-making Manual — Cold Process Steps",
+      "creator": "SARE",
+      "url": "https://www.sare.org/wp-content/uploads/Soap-making-Manual-3-22-18-11.pdf",
+      "resource_type": "manual",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manual contains a cold-process sequence covering PPE, weighing, lye dilution, oil preparation, temperature control and reaching trace.",
+      "limitations": "US educational manual; not an EU cosmetic compliance assessment. Lye handling is high-risk and requires product SDS, suitable facilities and expert review; do not treat its example temperatures as universal.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "icea-natural-incense-standard",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Natural Incense and Home Fragrances Standard DTR 13",
+      "creator": "ICEA",
+      "url": "https://icea.bio/wp-content/uploads/2019/07/Technical-standard-Natural-Inceses-and-home-fragrances.pdf",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Describes production approaches including masala mixing, hand rolling, extrusion and cone/stick formats, with ingredient-function categories.",
+      "limitations": "2017 certification standard, not a validated household recipe or current EU legal opinion; verify current edition and scope before making certification claims.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "naha-incense-making-methods",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Aromatherapy Incense — Making Methods",
+      "creator": "National Association for Holistic Aromatherapy",
+      "url": "https://naha.org/assets/product-downloads/NAHA-Aromatherapy-Winter2021-Final-HQOptEmail-SECURED.pdf",
+      "resource_type": "educational_article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Magazine article section describes vertical and horizontal dipping approaches for incense sticks and drying/handling stages.",
+      "limitations": "Aromatherapy trade publication, not an independent emissions or occupational-safety assessment; essential-oil exposure and combustion risks need separate review.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "incense-small-factory-occupational-study",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Incense and Joss Stick Making in Small Household Factories, Thailand",
+      "creator": "International Journal of Occupational and Environmental Medicine / PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7767602/",
+      "resource_type": "research_article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Occupational study documents dust, chemical and equipment hazards observed in small incense-making workplaces.",
+      "limitations": "Study context and exposure conditions are specific to surveyed factories; do not generalise numeric exposure or assume every home process has identical risk.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "mingei-incense-cones-howto",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "How to Make Incense — Expanded Resources",
+      "creator": "Mingei International Museum",
+      "url": "https://mingei.cdn.rygn.io/media/Incense-Expanded-Resources.pdf?v=1615244573",
+      "resource_type": "tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Museum educational handout outlines a simple cone-making sequence: grind aromatics, combine with makko, add liquid gradually, shape and dry; includes adult-supervision warning for burning.",
+      "limitations": "Educational activity sheet, not a controlled formulation, emissions test or commercial manufacturing specification; review dust exposure, ingredient identity and indoor-air risks.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "imago-miniature-painting-beginners-es",
+      "discipline_scope": [
+        "miniatures"
+      ],
+      "title": "Pintura de miniaturas para principiantes: cómo empezar paso a paso",
+      "creator": "imago",
+      "url": "https://www.imagotribe.es/pintura-de-miniaturas-para-principiantes-como-empezar-paso-a-paso",
+      "resource_type": "tutorial",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish beginner guide with an ordered workflow: model preparation, primer, base colours, wash, drybrush, details, base and varnish.",
+      "limitations": "Retailer/editorial guide that names commercial products; treat recommendations as examples, not independent comparative testing. Spray primers and varnishes require label-compliant ventilation and PPE.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "los-juegos-avatar-miniature-painting-video-es",
+      "discipline_scope": [
+        "miniatures"
+      ],
+      "title": "¿Cómo empezar a pintar miniaturas? Guía para principiantes",
+      "creator": "Los Juegos de Ávatar",
+      "url": "https://www.youtube.com/watch?v=zM83iwBTVSo",
+      "resource_type": "video_tutorial",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish-language video with chapters on beginner materials, primer, painting stages, basing and practical starting advice.",
+      "limitations": "Personal creator demonstration, not a formal technical standard; verify product-specific instructions and do not assume spray use is safe indoors.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "wargamer-miniature-painting-beginners",
+      "discipline_scope": [
+        "miniatures"
+      ],
+      "title": "Painting miniatures — the complete beginner's guide",
+      "creator": "Wargamer",
+      "url": "https://www.wargamer.com/painting-miniatures",
+      "resource_type": "tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Illustrated beginner guide from model assembly and preparation through painting techniques, tools and finishing.",
+      "limitations": "Uses examples from specific tabletop miniature brands; check current product instructions. Editorial recommendations are not independent product tests.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "candle-science-wick-selection-guide",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "How to Properly Wick Container Candles",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/wicking-container-candles/",
+      "resource_type": "technical_tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Explains how to select a wick as a starting point from wax type and container diameter, then make labelled test candles and compare wick sizes.",
+      "limitations": "Recommendations are based on CandleScience waxes and test conditions; they are not transferable guarantees for other wax, fragrance, dye or vessel combinations.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "candle-science-basic-burn-test",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "How to Conduct a Basic Burn Test",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/how-to-conduct-a-burn-test/",
+      "resource_type": "testing_protocol",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Describes whole-life candle burn testing, sample labelling, observation, repeat burn cycles and recording soot/flame behaviour.",
+      "limitations": "Supplier guidance, not a complete EU conformity assessment. Candle formulation changes require retesting; supervised controlled testing and relevant European standards still need review.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "aromawax-candle-guide-es",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Cómo hacer velas: guía para principiantes",
+      "creator": "AROMA + WAX",
+      "url": "https://aromawax.eu/es/blogs/como-hacer-velas/como-hacer-velas-una-guia-sencilla-para-principiantes",
+      "resource_type": "tutorial",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish step-by-step guide covers formula recording, preparing the container and wick, wax handling, curing and a controlled burn-test procedure.",
+      "limitations": "Supplier guidance; wax temperatures, fragrance limits and wick selection must come from the exact product documentation. Does not itself certify a candle for sale.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "worbla-mask-making-guide",
+      "discipline_scope": [
+        "masks"
+      ],
+      "title": "Masks — Worbla Thermoplastics",
+      "creator": "Worbla",
+      "url": "https://www.worbla.com/?cat=48",
+      "resource_type": "tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer-hosted mask tutorial outlines forming a mask over a mould, smoothing seams, trimming, adding details, fitting straps and finishing.",
+      "limitations": "The tutorial mentions heat guns, craft knives, expanding foam and coatings. Follow each material's SDS and tool instructions; do not treat a maker tutorial as a ventilation or thermal-injury risk assessment.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "worbla-octopus-mask-costume-guide",
+      "discipline_scope": [
+        "masks"
+      ],
+      "title": "The Costume Making Guide — Octopus Mask Project",
+      "creator": "Worbla / Elemental Photography and Design",
+      "url": "https://www.worbla.com/?wps_products=the-costume-making-guide",
+      "resource_type": "project_tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Project walkthrough shows pattern drafting, EVA foam core, thermoplastic sandwiching, heat shaping, trimming and surface finishing.",
+      "limitations": "Project-specific build, not a universal pattern. Hot-air tools and blades require supervision, heat-safe workspace and exact material guidance.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "espazoabalar-epoxy-craft-es",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Artesanía con resina epoxi",
+      "creator": "espazoABALAR — Xunta de Galicia",
+      "url": "https://espazoabalar.edu.xunta.gal/es/agora-dixital/lab/microsecuencias/artesania-con-resina-epoxi",
+      "resource_type": "educational_tutorial",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Galician public educational resource in Spanish, with an interactive materials list and sequence for measuring, mixing two-part epoxy and casting a small craft object.",
+      "limitations": "The page describes ratios as product-dependent and includes heating advice that must not be generalised. Follow exact resin TDS/SDS; uncured epoxy can sensitise skin. Its educational PPE notes are not a complete exposure-control plan.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "quimicas-novelda-epoxy-craft-instructions",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Resina epoxi manualidades — modo de empleo",
+      "creator": "Químicas Novelda",
+      "url": "https://www.quimicasnovelda.com/wp-content/uploads/2020/03/Resina-Epoxi-Manualidades-Modo-de-empleo.pdf",
+      "resource_type": "product_instructions",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish product instruction sheet specifies the named craft resin's A:B mix ratio by weight, pigment guidance, mixing window, cure conditions and storage advice.",
+      "limitations": "The 2:1 ratio and times apply only to the product covered by this document. The document is from 2020; confirm current formulation, SDS, TDS and revision with supplier before use. Its bubble-removal suggestion must not be replicated with heat without checking flammability and manufacturer guidance.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "resinpro-epoxy-additives-guide-es",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Guía de aditivos en proyectos de arte con resina epoxi",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/ideas-y-consejos/paso-a-paso/aditivos-en-resina-epoxi/",
+      "resource_type": "tutorial",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish supplier guide explains mixing base and hardener, splitting batches for colours and adding liquid pigments, mica powders and decorative inclusions.",
+      "limitations": "Supplier-authored guidance; exact mixing ratio and additive loading are formulation-specific. Powder inhalation, uncured resin exposure and exotherm risks need separate controls.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "intertek-candle-safety-testing-es",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Servicios de ensayos de seguridad en velas",
+      "creator": "Intertek España",
+      "url": "https://www.intertek.es/bienes-de-consumo/ensayos-seguridad-velas/",
+      "resource_type": "testing_and_standards_reference",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish testing-laboratory overview describes European candle safety standards EN 15493, EN 15494 and EN 15426 and examples of fire, product and soot tests.",
+      "limitations": "Service overview, not the standards themselves or legal advice. Verify current standards editions, scope and applicability with a competent conformity specialist.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "resinpro-artpro-part-b-sds-2018",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "ART PRO DELUXE Part B safety data sheet (compiled 20/06/2018)",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/wp-content/uploads/2019/12/FDS-ART-PRO-DELUXE-parte-B.es_.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Supplier PDF classifies Part B H302+H332, H412, H318, H314 and H317; SDS says industrial-only use. Old revision and scope discrepancy with TDS; request current A/B SDS and written supplier clarification."
+    },
+    {
+      "id": "resinpro-artpro-tds-2023",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "ART PRO DELUXE technical data sheet rev. 04/08/2023",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/wp-content/uploads/2019/12/TDS-ART-PRO-DELUXE.es-1.pdf",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "TDS states two-part solvent-free high-viscosity epoxy, A:B 100:70 by weight and product-specific working/cure data. Not independently tested; applicability/currentness must be confirmed."
+    },
+    {
+      "id": "stephenson-crystal-st-sds-2020",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "CRYSTAL ST Melt & Pour clear base SDS revision 9 (31/01/2020)",
+      "creator": "Stephenson via Cosy Owl",
+      "url": "https://cosyowl.com/wp-content/uploads/pdf/Melt-Pour-ST-Clear-Base-1KG-R00562-MSDS.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Exact Stephenson base identified in supplier index as TSOA-CBSE-BSTE-NSTS. SDS rev 9 dated 31/01/2020; request current EU revision and accompanying INCI/product declaration."
+    },
+    {
+      "id": "quimipur-naoh-pearls-sds-2024",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Sodium hydroxide pearls SDS revision 2 (09/04/2024)",
+      "creator": "Quimipur",
+      "url": "https://quimipur.com/wp-content/uploads/2024/10/SODIO-HIDROXIDO-PERLAS-Espanol.pdf",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Product-specific NaOH pearls SDS under EU 2020/878; corrosive. Use only for exact grade/SKU and task-specific assessment; not a soap formula."
+    },
+    {
+      "id": "cosyowl-lemon-lavender-ifra-51-2024",
+      "discipline_scope": [
+        "perfumery",
+        "candles",
+        "soap"
+      ],
+      "title": "Lemon & Lavender IFRA certificate (51st Amendment; issued 09/02/2024)",
+      "creator": "Cosy Owl",
+      "url": "https://cosyowl.com/wp-content/uploads/pdf/lemon-lavender-TCDL-CFRA-BOWL-NLAL_IFRA.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Exact code TCDL-CFRA-BOWL-NLAL; historical category limits only. Not a comprehensive safety assessment and not current until latest amendment verified. SDS and allergen declaration listed separately."
+    },
+    {
+      "id": "perfumedom-product-document-library",
+      "discipline_scope": [
+        "perfumery",
+        "candles",
+        "soap"
+      ],
+      "title": "Product-specific fragrance SDS, IFRA and allergen documentation library",
+      "creator": "Perfumedom",
+      "url": "https://perfumedom.com/fragrance-oil-technical-data-sheets/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Supplier says raw-material documents include SDS, IFRA, allergen declaration and CoA where available. Finished-product CPSR, CLP, UFI/PCN and labels remain manufacturer responsibilities."
+    },
+    {
+      "id": "vwr-ethanol-96-20905-sds-2023",
+      "discipline_scope": [
+        "perfumery"
+      ],
+      "title": "Ethanol 96% vol Ph.Eur. 20905 SDS v7.6 (19/12/2023)",
+      "creator": "VWR / Avantor",
+      "url": "https://digitalassets.avantorsciences.com/adaptivemedia/rendition?clid=SAPDAM&id=e2b10e07494fc96be3cb781ea7eb03bb71f9d56c&prid=original&vid=07550ac1dc84aff796aac2d3e10f889830258a9c",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "SDS classifies H225 and H319; intended use chemical reagent and not consumer use. Hazard reference only, not a recommended consumer perfumery solvent."
+    },
+    {
+      "id": "kerasoy-4130-kerax-tds-2017",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "KeraSoy Container TDS v1.0 (prepared 28/02/2017)",
+      "creator": "Kerax via Cosy Owl",
+      "url": "https://cosyowl.com/wp-content/uploads/pdf/kerax-4130-kerasoy-container_TDS.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Applies to KeraSoy Container; old revision with no later revision date. States each container/wax/dye/fragrance/wick combination must be tested. Confirm currentness with supplier."
+    },
+    {
+      "id": "naturcera-premium-soy-wax-technical",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Premium Soy Wax for Candles SKU NC-CER-017-001KG and technical document listing",
+      "creator": "Naturcera",
+      "url": "https://naturcera.com/en-eu/collections/waxes/products/premium-soy-wax-for-candles",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Product page lists TDS and SDS for exact SKU; PDFs/revisions still need extraction. Marketing claims are not Atlas test results."
+    },
+    {
+      "id": "candlescience-wick-guide-testing",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Candle wick selection and burn-testing guide",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/wick-guide/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Wick chart is a starting point only; supplier advises burn testing because wax, diameter, fragrance, dye and additives change wick performance."
+    },
+    {
+      "id": "stephenson-crystal-st-sds-v12-2025",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "CRYSTAL ST SDS Version 12, 24/07/2025, Article WCR0089",
+      "creator": "Stephenson",
+      "url": "https://stephenson.lon1.cdn.digitaloceanspaces.com/CRYSTAL-ST-%28EN%29---SDS-V12.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product document or current supplier documentation route reviewed for Batch 07.",
+      "limitations": "Latest located supplier SDS. Identifies cosmetic/personal-care use and states mixture not classified dangerous; UK supplier emergency contacts. Confirm EU-market applicability and exact supplied article/batch."
+    },
+    {
+      "id": "naturcera-technical-documentation-portal-2026",
+      "discipline_scope": [
+        "candles",
+        "perfumery"
+      ],
+      "title": "Naturcera technical documentation portal: product TDS/SDS, fragrance IFRA/allergen files",
+      "creator": "Naturcera",
+      "url": "https://naturcera.com/pages/documentacion-tecnica",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product document or current supplier documentation route reviewed for Batch 07.",
+      "limitations": "Portal lists product-specific wax TDS/SDS and fragrance SDS/IFRA/allergen PDFs; binary files and revision dates still need extraction and archival."
+    },
+    {
+      "id": "kerax-kerasoy-container-tds-v5-2020",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "KeraSoy Container TDS Version 5.0, revised 26/08/2020",
+      "creator": "Kerax",
+      "url": "https://kitlumanari.ro/wp-content/uploads/2025/09/KeraSoy4130_TDS.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product document or current supplier documentation route reviewed for Batch 07.",
+      "limitations": "Supplier-origin Kerax PDF mirrored by reseller. Prepared 28/02/2017, revised 26/08/2020, v5.0. Obtain canonical current copy from Kerax/distributor before use."
+    },
+    {
+      "id": "ifra-52nd-amendment-status-2026",
+      "discipline_scope": [
+        "perfumery",
+        "candles",
+        "soap",
+        "incense"
+      ],
+      "title": "IFRA 52nd Amendment status and end-of-consultation update",
+      "creator": "IFRA",
+      "url": "https://ifrafragrance.org/latest-updates/ifra-news/ifra-publishes-end-of-consultation-letter-for-the-52nd-amendment-to-the-ifra-standards",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product document or current supplier documentation route reviewed for Batch 07.",
+      "limitations": "As of 13/12/2026, final 52nd Amendment notification expected January 2027; consultation completed, not yet final notified. Recheck before any future certificate/use limits."
+    },
+    {
+      "id": "candlescience-wick-guide-current",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "CandleScience wick selection guide and testing information",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/wick-guide/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product document or current supplier documentation route reviewed for Batch 07.",
+      "limitations": "Recommendations are starting estimates, not validation; supplier explicitly requires burn tests before sale."
+    },
+    {
+      "id": "candlescience-container-burn-test",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "How to conduct a basic candle burn test",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/how-to-conduct-a-burn-test/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product document or current supplier documentation route reviewed for Batch 07.",
+      "limitations": "Educational test protocol from supplier; not EN conformity assessment or third-party certification."
+    }
+  ]
+}

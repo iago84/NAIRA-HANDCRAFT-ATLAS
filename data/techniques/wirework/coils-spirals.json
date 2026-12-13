@@ -1,0 +1,106 @@
+{
+  "id": "wirework-coils-spirals",
+  "record_type": "technique",
+  "title": {
+    "es": "Espirales y bobinas",
+    "en": "Coils and spirals"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "rio-wire-guide",
+      "title": "Guide to Buying Jewelry Wire",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/guide-to-buying-jewelry-wire-from-rio-grande",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "rio-hardness",
+      "title": "Understanding Metal Hardness",
+      "creator": "Rio Grande",
+      "url": "https://prod.riogrande.com/knowledge-hub/articles/understanding-metal-hardness/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Formación de espirales y bobinas controlando diámetro, paso y tensión.",
+    "en": "Forming spirals and coils while controlling diameter, spacing and tension."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar propósito y límites de la técnica.",
+      "en": "Identify purpose and limitations."
+    },
+    {
+      "es": "Inspeccionar deformaciones y puntas.",
+      "en": "Inspect deformation and sharp ends."
+    }
+  ],
+  "content": {
+    "prerequisites": {
+      "es": "Manejo básico de alicates y alambre.",
+      "en": "Basic plier and wire handling."
+    },
+    "tools": [
+      "wirework-round-nose-pliers",
+      "wirework-chain-nose-pliers",
+      "wirework-flush-cutters"
+    ],
+    "materials": [
+      "wirework-craft-wire"
+    ],
+    "steps": [
+      {
+        "es": "Elige mandril de diámetro conocido.",
+        "en": "Choose a mandrel with known diameter."
+      },
+      {
+        "es": "Forma el inicio con alicates de punta redonda.",
+        "en": "Form the start with round-nose pliers."
+      },
+      {
+        "es": "Enrolla con presión uniforme, sin pliegues bruscos.",
+        "en": "Wind evenly without sharp kinks."
+      },
+      {
+        "es": "Acompaña el alambre alrededor del centro sin forzarlo.",
+        "en": "Guide wire around the centre without forcing it."
+      },
+      {
+        "es": "Ajusta con herramientas protegidas e inspecciona simetría.",
+        "en": "Adjust with protected tools and inspect symmetry."
+      }
+    ],
+    "validation_note": {
+      "es": "Investigado; no probado físicamente por NAIRA.",
+      "en": "Researched; not physically tested by NAIRA."
+    },
+    "safety": {
+      "es": "Recoge recortes y evita extremos cortantes expuestos.",
+      "en": "Collect offcuts and avoid exposed sharp ends."
+    }
+  }
+}

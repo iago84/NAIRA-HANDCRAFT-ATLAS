@@ -1,0 +1,67 @@
+{
+  "id": "wirework-copper-wire",
+  "record_type": "material",
+  "title": {
+    "es": "Alambre de cobre",
+    "en": "Copper wire"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "rio-wire-guide",
+      "title": "Guide to Buying Jewelry Wire",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/guide-to-buying-jewelry-wire-from-rio-grande",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "rio-hardness",
+      "title": "Understanding Metal Hardness",
+      "creator": "Rio Grande",
+      "url": "https://prod.riogrande.com/knowledge-hub/articles/understanding-metal-hardness/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Metal base habitual; pureza y temple dependen del producto.",
+    "en": "Common base metal; purity and temper depend on product."
+  },
+  "material_category": "wire",
+  "content": {
+    "selection": {
+      "es": "Una referencia Rio Grande identifica CDA #110 al 99,9 %; no generalices esa pureza.",
+      "en": "One Rio Grande reference identifies CDA #110 at 99.9%; do not generalise this purity."
+    },
+    "storage": {
+      "es": "Almacena en seco y etiqueta metal, aleación y acabado.",
+      "en": "Store dry and label metal, alloy and finish."
+    },
+    "safety": {
+      "es": "Evita polvo de lijado y sigue la ficha de seguridad.",
+      "en": "Avoid sanding dust and follow safety data."
+    }
+  }
+}

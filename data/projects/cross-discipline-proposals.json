@@ -1,0 +1,1992 @@
+{
+  "generated_at": "2026-12-13",
+  "version": 3,
+  "disclaimer": "All 36 entries are unbuilt proposals. BOMs are candidate lists, not procurement specifications. No cost, dimensions, process validation, safety clearance or commercial readiness is claimed.",
+  "disciplines": {
+    "wirework": {
+      "material_candidates": [
+        "copper wire",
+        "brass wire",
+        "sterling silver wire",
+        "aluminium wire",
+        "craft wire",
+        "head pins"
+      ],
+      "tool_candidates": [
+        "round-nose pliers",
+        "chain-nose pliers",
+        "flat-nose pliers",
+        "flush cutters",
+        "nylon-jaw pliers",
+        "mandrels",
+        "jeweller's file"
+      ],
+      "technique_candidates": [
+        "simple loop",
+        "wrapped loop",
+        "jump-ring connection",
+        "spiral and coil",
+        "wrapped links",
+        "connector chain",
+        "pendant bail",
+        "basic frame wrap",
+        "finishing inspection"
+      ],
+      "projects": [
+        {
+          "id": "wirework-project-1",
+          "title": {
+            "es": "Cadena de lazos de práctica",
+            "en": "Practice loop chain"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Declared alloy/temper wire; round- and chain-nose pliers; flush cutters; ruler; eye protection.",
+          "quality_and_safety_checks": "Loop consistency, closed connections, sharp-end inspection.",
+          "validation_plan": "10 repeatable links; photograph and measurement sheet.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Proyecto inicial de coste bajo; el precio exacto depende del proveedor y materiales elegidos.",
+          "dimensions": "Definir durante el primer prototipo; no se declaran medidas sin tomar.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {},
+          "tools": "Round-nose pliers, chain-nose pliers, flush cutters, ruler and eye protection.",
+          "steps": {
+            "es": [
+              "Corta varios segmentos iguales del mismo alambre identificado.",
+              "Marca una longitud de referencia para cada lazo.",
+              "Forma lazos simples siguiendo el tutorial de la técnica.",
+              "Une los lazos y cierra cada conexión.",
+              "Comprueba uniformidad, extremos y uniones; registra medidas y fotografía."
+            ],
+            "en": [
+              "Cut equal lengths of the same identified wire.",
+              "Mark a reference length for each loop.",
+              "Form simple loops following the technique tutorial.",
+              "Connect the loops and close each join.",
+              "Check consistency, ends and joins; record measurements and photograph."
+            ]
+          },
+          "safety_notes": "Use declared alloy/temper; control cut ends and eye hazards. No skin-contact suitability claim without material documentation.",
+          "completion_check": "10 links with consistent loops, closed joins and no sharp ends."
+        },
+        {
+          "id": "wirework-project-2",
+          "title": {
+            "es": "Colgante de marco sencillo",
+            "en": "Framed pendant"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Documented wire; focal bead/stone; frame template; pliers; cutters; file.",
+          "quality_and_safety_checks": "Focal retention, edges, balance and connection integrity.",
+          "validation_plan": "One prototype and handling observations; no durability claim.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Colgante de marco sencillo como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Framed pendant as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Documented jewellery wire, focal bead or stone, round/chain-nose pliers, flush cutters, file and frame template.",
+          "steps": {
+            "es": [
+              "Elige un alambre identificado y una cuenta o piedra con tamaño compatible.",
+              "Dibuja una plantilla sencilla para el marco y decide dónde quedará el elemento central.",
+              "Forma el marco con ayuda de un mandril o plantilla, sin forzar el alambre.",
+              "Fija el elemento central mediante una técnica de envoltura o sujeción documentada.",
+              "Revisa simetría, retención, extremos y uniones; mide y fotografía."
+            ],
+            "en": [
+              "Choose identified wire and a bead or stone of compatible size.",
+              "Draw a simple frame template and plan the focal element position.",
+              "Shape the frame with a mandrel or template without forcing the wire.",
+              "Secure the focal element using a documented wrapping or setting technique.",
+              "Check symmetry, retention, ends and joins; measure and photograph."
+            ]
+          },
+          "safety_notes": "Confirm alloy and suitability for intended contact; protect eyes from cut ends; smooth every exposed end.",
+          "completion_check": "Focal element retained, frame balanced, no sharp edges or loose connections."
+        },
+        {
+          "id": "wirework-project-3",
+          "title": {
+            "es": "Pendientes de lazo simétrico",
+            "en": "Symmetrical loop earrings"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known skin-contact findings; matched wire; beads; pliers; file.",
+          "quality_and_safety_checks": "Pair symmetry, smooth contact surfaces, component declarations.",
+          "validation_plan": "Matched pair, dimensions and material traceability.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Pendientes de lazo simétrico como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Symmetrical loop earrings as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Matched ear wires from a traceable supplier, documented wire, beads, round/chain-nose pliers, cutters, file and ruler.",
+          "steps": {
+            "es": [
+              "Selecciona dos piezas iguales y componentes de composición conocida.",
+              "Corta dos segmentos iguales y marca las posiciones de los lazos.",
+              "Forma ambos pendientes alternando los lados para mantener la simetría.",
+              "Añade las cuentas y conecta los componentes sin dejar uniones abiertas.",
+              "Compara altura, peso y acabado; comprueba suavidad en las zonas de contacto."
+            ],
+            "en": [
+              "Select two matching focal pieces and components of known composition.",
+              "Cut two equal lengths and mark loop positions.",
+              "Form both earrings by alternating sides to maintain symmetry.",
+              "Add beads and connect components without leaving open joins.",
+              "Compare height, weight and finish; check smoothness at contact points."
+            ]
+          },
+          "safety_notes": "Use components with documented material composition for intended skin contact; inspect all contact points and sharp ends.",
+          "completion_check": "Pair is matched in length and weight; ear wires and connections are secure and smooth."
+        }
+      ]
+    },
+    "cold-porcelain": {
+      "material_candidates": [
+        "air-dry clay brands",
+        "white/coloured modelling mass",
+        "compatible pigments",
+        "armature wire",
+        "compatible adhesives",
+        "varnishes",
+        "release agents"
+      ],
+      "tool_candidates": [
+        "non-food rolling pin",
+        "acrylic roller",
+        "cutters",
+        "ball tools",
+        "silicone moulds",
+        "shaping tools",
+        "drying supports"
+      ],
+      "technique_candidates": [
+        "conditioning",
+        "tinting",
+        "rolling/thinning",
+        "petal shaping",
+        "joining",
+        "texturing",
+        "mould release",
+        "controlled drying",
+        "sealing",
+        "repair"
+      ],
+      "projects": [
+        {
+          "id": "cold-porcelain-project-1",
+          "title": {
+            "es": "Set de flores decorativas",
+            "en": "Decorative flower set"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "low",
+          "bill_of_materials_candidates": "Named air-dry clay; compatible pigments; non-food tools; drying support.",
+          "quality_and_safety_checks": "Brand-specific conditioning, shrinkage, drying, adhesion and varnish compatibility.",
+          "validation_plan": "Three flower forms with drying log; decorative use only.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Proyecto inicial de coste bajo; el precio exacto depende del proveedor y materiales elegidos.",
+          "dimensions": "Definir durante el primer prototipo; no se declaran medidas sin tomar.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {},
+          "tools": "Modelling tools, smooth work surface, small cutters and drying support.",
+          "steps": {
+            "es": [
+              "Elige arcilla de secado al aire identificada; no la confundas con porcelana fría tradicional.",
+              "Prepara superficie y herramientas no alimentarias.",
+              "Modela pétalos y centros en tres tamaños.",
+              "Deja secar según la ficha del fabricante, sin calor no autorizado.",
+              "Compara contracción, grietas y adhesión; fotografía."
+            ],
+            "en": [
+              "Choose identified air-dry clay; do not confuse it with traditional cold porcelain.",
+              "Prepare a surface and non-food tools.",
+              "Shape petals and centres in three sizes.",
+              "Dry according to manufacturer instructions; do not use unauthorised heat.",
+              "Compare shrinkage, cracks and adhesion; photograph."
+            ]
+          },
+          "safety_notes": "Follow exact product label/SDS; keep craft materials and tools away from food.",
+          "completion_check": "Three fully dried flower forms with notes on cracking and deformation."
+        },
+        {
+          "id": "cold-porcelain-project-2",
+          "title": {
+            "es": "Miniatura botánica en maceta",
+            "en": "Botanical miniature"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "low",
+          "bill_of_materials_candidates": "Clay; compatible armature; pot; pigments; brushes; approved adhesive.",
+          "quality_and_safety_checks": "Weight, balance, cracks and attachment after full drying.",
+          "validation_plan": "One miniature with mass/dimension log.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Miniatura botánica en maceta como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Botanical miniature as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Identified air-dry clay, small pot, modelling tools, compatible adhesive, pigments and soft brush.",
+          "steps": {
+            "es": [
+              "Elige una maceta pequeña y una arcilla de secado al aire identificada.",
+              "Modela hojas y pequeñas flores con grosores similares.",
+              "Deja secar las piezas según las instrucciones del fabricante.",
+              "Organiza la composición en la maceta antes de fijarla.",
+              "Adhiere con un producto compatible y comprueba equilibrio y grietas tras el secado."
+            ],
+            "en": [
+              "Choose a small pot and identified air-dry clay.",
+              "Shape leaves and small flowers with similar thickness.",
+              "Dry pieces according to manufacturer instructions.",
+              "Arrange the composition in the pot before fixing it.",
+              "Attach with a compatible product and check balance and cracks after drying."
+            ]
+          },
+          "safety_notes": "Follow product label/SDS; use a stable lightweight arrangement and keep non-food craft materials away from food surfaces.",
+          "completion_check": "Miniature remains attached and balanced after full drying; cracks and shrinkage recorded."
+        },
+        {
+          "id": "cold-porcelain-project-3",
+          "title": {
+            "es": "Placa texturizada",
+            "en": "Textured tile"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "low",
+          "bill_of_materials_candidates": "Clay; texture tools; flat support; pigments and compatible finish.",
+          "quality_and_safety_checks": "Thickness, warping, texture reproduction and finish adhesion.",
+          "validation_plan": "Three samples using different textures.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Placa texturizada como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Textured tile as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Identified modelling clay, texture stamps, rolling guide, flat board, pigments and compatible finish.",
+          "steps": {
+            "es": [
+              "Prepara tres porciones iguales de la misma arcilla identificada.",
+              "Extiende cada porción con un grosor uniforme usando guías.",
+              "Aplica tres texturas diferentes con sellos o materiales limpios.",
+              "Deja secar sobre una superficie plana siguiendo las instrucciones.",
+              "Compara deformación, nitidez y acabado; registra el tiempo real de secado."
+            ],
+            "en": [
+              "Prepare three equal portions of the same identified clay.",
+              "Roll each portion to an even thickness using guides.",
+              "Apply three different textures with clean stamps or materials.",
+              "Dry on a flat surface following product instructions.",
+              "Compare warping, texture clarity and finish; record actual drying time."
+            ]
+          },
+          "safety_notes": "Use non-food tools; follow product guidance for dust, pigments, drying and finish.",
+          "completion_check": "Three samples show repeatable texture with limited warping and documented drying."
+        }
+      ]
+    },
+    "masks": {
+      "material_candidates": [
+        "paper",
+        "cardboard",
+        "paper pulp",
+        "EVA foam",
+        "plaster bandage where suitable",
+        "adhesives",
+        "coatings",
+        "straps"
+      ],
+      "tool_candidates": [
+        "pattern templates",
+        "scissors",
+        "craft knife",
+        "shaping forms",
+        "hole punch",
+        "clamps",
+        "sanding tools"
+      ],
+      "technique_candidates": [
+        "patterning",
+        "forming",
+        "papier-mâché layering",
+        "EVA shaping",
+        "relief",
+        "coating",
+        "painting",
+        "strap attachment",
+        "fit checks"
+      ],
+      "projects": [
+        {
+          "id": "masks-project-1",
+          "title": {
+            "es": "Máscara decorativa de cartón",
+            "en": "Cardboard mask"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known paper/cardboard; adhesive with SDS; shaping support; strap; cutting tools; paint.",
+          "quality_and_safety_checks": "Visibility, breathing clearance, fit, edges and strap attachment.",
+          "validation_plan": "Display-only prototype; fit checks documented.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Proyecto inicial de coste bajo; el precio exacto depende del proveedor y materiales elegidos.",
+          "dimensions": "Definir durante el primer prototipo; no se declaran medidas sin tomar.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {},
+          "tools": "Pencil, ruler, cutting mat, scissors/craft knife, brushes and clamps.",
+          "steps": {
+            "es": [
+              "Dibuja una silueta simétrica sobre cartón limpio de origen conocido.",
+              "Recorta sobre una base de corte.",
+              "Añade volumen con piezas de cartón y adhesivo identificado.",
+              "Decora con pinturas compatibles y deja secar según instrucciones.",
+              "Revisa bordes y estabilidad; úsala como decoración mural."
+            ],
+            "en": [
+              "Draw a symmetrical outline on clean cardboard of known origin.",
+              "Cut on a cutting mat.",
+              "Add volume with cardboard pieces and an identified adhesive.",
+              "Decorate with compatible paints and dry as instructed.",
+              "Check edges and stability; use as wall decoration."
+            ]
+          },
+          "safety_notes": "Cut away from the body; follow adhesive/paint ventilation guidance. Not protective equipment or a wearable safety mask.",
+          "completion_check": "Stable wall display, smooth edges and documented materials."
+        },
+        {
+          "id": "masks-project-2",
+          "title": {
+            "es": "Máscara de papel maché",
+            "en": "Paper-mâché mask"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Paper; known paste; mould; release layer; paints and varnish.",
+          "quality_and_safety_checks": "Drying, mould release, warping, ventilation and finish.",
+          "validation_plan": "One mask and drying observations.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Máscara de papel maché como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Paper-mâché mask as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Paper strips, prepared paper-mâché paste or documented adhesive, reusable form, release layer, brushes and paints.",
+          "steps": {
+            "es": [
+              "Prepara un molde estable y protégelo con una capa de separación adecuada.",
+              "Corta papel en tiras y prepara la pasta siguiendo su etiqueta.",
+              "Coloca capas finas y uniformes sobre el molde sin cubrir zonas de respiración si se plantea uso facial.",
+              "Deja secar completamente según el producto y las condiciones ambientales.",
+              "Retira del molde, revisa deformaciones y suaviza bordes para exposición decorativa."
+            ],
+            "en": [
+              "Prepare a stable form and cover it with a suitable release layer.",
+              "Tear paper into strips and prepare paste according to its label.",
+              "Apply thin, even layers over the form; do not block breathing areas if facial wear is contemplated.",
+              "Allow to dry completely according to the product and ambient conditions.",
+              "Release from the form, check warping and smooth edges for decorative display."
+            ]
+          },
+          "safety_notes": "Use a non-toxic-for-this-use product only as labelled; maintain ventilation and hygiene. Display-only; do not obstruct breathing or vision.",
+          "completion_check": "Fully dry shell releases cleanly from form, holds shape and has smooth display edges."
+        },
+        {
+          "id": "masks-project-3",
+          "title": {
+            "es": "Máscara EVA de cosplay",
+            "en": "EVA cosplay mask"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "EVA with manufacturer data; pattern; cutting tools; compatible adhesive and coatings.",
+          "quality_and_safety_checks": "Heat controls, fumes, vision, breathability, fit and edge finish.",
+          "validation_plan": "Non-protective costume prototype; SDS recorded.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Máscara EVA de cosplay como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "EVA cosplay mask as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "EVA sheet with supplier data, printed pattern, scissors/craft knife, contact adhesive specified for EVA, paints and clamps.",
+          "steps": {
+            "es": [
+              "Selecciona una lámina EVA identificada y un patrón sencillo de máscara de cosplay.",
+              "Transfiere las piezas al material y córtalas en frío sobre una base de corte.",
+              "Prueba el ajuste en seco y comprueba que las aberturas no obstruyen visión ni respiración.",
+              "Une las piezas con un adhesivo compatible siguiendo su ficha y ventilación indicada.",
+              "Decora con pinturas compatibles y revisa bordes, fijaciones y comodidad sin atribuir protección."
+            ],
+            "en": [
+              "Choose identified EVA sheet and a simple cosplay mask pattern.",
+              "Transfer the pieces and cold-cut them on a cutting mat.",
+              "Dry-fit the parts and check openings do not obstruct vision or breathing.",
+              "Join pieces with compatible adhesive following its data and ventilation instructions.",
+              "Decorate with compatible paints and check edges, joins and comfort without claiming protection."
+            ]
+          },
+          "safety_notes": "Beginner version is cold-cut and assembled without heat forming. Follow adhesive SDS and ventilation; costume prop only, not protective equipment.",
+          "completion_check": "Edges are smooth, assembly holds, eye openings and breathing clearance remain unobstructed."
+        }
+      ]
+    },
+    "candles": {
+      "material_candidates": [
+        "paraffin wax",
+        "soy wax",
+        "beeswax",
+        "coconut wax blends",
+        "wick series",
+        "vessels",
+        "dyes",
+        "fragrance oils"
+      ],
+      "tool_candidates": [
+        "scale",
+        "thermometer",
+        "controlled wax melter",
+        "pouring pitcher",
+        "wick-centering tools",
+        "vessel inspection tools",
+        "fire controls"
+      ],
+      "technique_candidates": [
+        "wax preparation",
+        "wick selection",
+        "vessel compatibility",
+        "fragrance incorporation per supplier data",
+        "pouring",
+        "cooling",
+        "adhesion observation",
+        "full burn testing"
+      ],
+      "projects": [
+        {
+          "id": "candles-project-1",
+          "title": {
+            "es": "Muestrario de cera sin mecha",
+            "en": "Unwicked wax samples"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Supplier-identified waxes; labelled heat-safe vessels; thermometer; scale.",
+          "quality_and_safety_checks": "Appearance, adhesion and cooling only; no flame/burn claims.",
+          "validation_plan": "Small samples with supplier batch IDs.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Proyecto inicial de coste bajo; el precio exacto depende del proveedor y materiales elegidos.",
+          "dimensions": "Definir durante el primer prototipo; no se declaran medidas sin tomar.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {},
+          "tools": "Supplier-approved melting equipment, scale, heat-safe work area and labels.",
+          "steps": {
+            "es": [
+              "Selecciona ceras comerciales identificadas y revisa sus instrucciones.",
+              "Prepara y etiqueta recipientes de muestra compatibles.",
+              "Realiza muestras siguiendo la ficha exacta del proveedor y controlando el calor.",
+              "Deja enfriar según instrucciones.",
+              "Compara aspecto, contracción y adhesión; registra lote y observaciones."
+            ],
+            "en": [
+              "Select identified commercial waxes and review their instructions.",
+              "Prepare and label compatible sample containers.",
+              "Make samples following the exact supplier sheet with appropriate heat control.",
+              "Allow to cool as instructed.",
+              "Compare appearance, shrinkage and adhesion; record lot and observations."
+            ]
+          },
+          "safety_notes": "Hot wax can burn. Follow supplier temperatures, never leave heating unattended. No wick, flame or sale testing.",
+          "completion_check": "Labelled unwicked samples with supplier, SKU, lot and notes."
+        },
+        {
+          "id": "candles-project-2",
+          "title": {
+            "es": "Panel de compatibilidad de fragancias",
+            "en": "Fragrance compatibility panel"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Wax/fragrance samples with SDS and technical sheets; scale; sample vessels.",
+          "quality_and_safety_checks": "Exact identity, classification inputs, supplier recommended use and stability.",
+          "validation_plan": "Compatibility log only; not a formula or commercial safety approval.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Panel de compatibilidad de fragancias como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Fragrance compatibility panel as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Supplier technical sheets/SDS, fragrance and wax product identifiers, spreadsheet or notebook, labels and sample cards.",
+          "steps": {
+            "es": [
+              "Elige dos ceras y dos fragancias con referencias exactas de proveedor.",
+              "Reúne las fichas técnicas, SDS, información CLP e IFRA que correspondan a cada producto.",
+              "Crea una tabla con identidad, uso previsto, límites declarados y documentos disponibles.",
+              "Marca incompatibilidades o datos ausentes como pendientes, sin rellenarlos por suposición.",
+              "Redacta una lista de preguntas al proveedor antes de cualquier ensayo físico."
+            ],
+            "en": [
+              "Choose two waxes and two fragrances with exact supplier references.",
+              "Collect the relevant technical sheets, SDS, CLP and IFRA information for each product.",
+              "Create a table of identity, intended use, stated limits and available documents.",
+              "Mark incompatibilities or missing data as pending; do not fill gaps by assumption.",
+              "Prepare supplier questions before any physical trial."
+            ]
+          },
+          "safety_notes": "This is a documentation-only comparison. Do not mix, heat or burn materials; check exact supplier use limits and classification documents.",
+          "completion_check": "Matrix records exact wax/fragrance identities, documents, intended use and unresolved gaps; no compatibility approval inferred."
+        },
+        {
+          "id": "candles-project-3",
+          "title": {
+            "es": "Protocolo de prueba de vela",
+            "en": "Candle test protocol"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Exact wax, wick, vessel, additives if used, fire-safe test environment and log.",
+          "quality_and_safety_checks": "Full-life trials; vessel integrity/temperature; flame, soot and repeatability.",
+          "validation_plan": "Protocol only; must be physically executed by competent person.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Protocolo de prueba de vela como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Candle test protocol as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Exact candle system documents, test log template, scale, thermometer and suitable fire-safe test setup for later competent testing.",
+          "steps": {
+            "es": [
+              "Define qué combinación exacta de cera, mecha, recipiente y fragancia se pretende evaluar.",
+              "Reúne las instrucciones del fabricante y las normas de ensayo aplicables.",
+              "Diseña una hoja para registrar lote, medidas, tiempos, temperatura, llama, hollín y estado del recipiente.",
+              "Establece criterios de parada y un entorno de ensayo contra incendios antes de realizar pruebas.",
+              "No publiques resultados hasta completar pruebas repetidas y revisión competente."
+            ],
+            "en": [
+              "Define the exact wax, wick, vessel and fragrance combination intended for evaluation.",
+              "Collect manufacturer instructions and applicable test standards.",
+              "Design a log for lot, dimensions, times, temperature, flame, soot and vessel condition.",
+              "Set stop criteria and a fire-safe test environment before any trial.",
+              "Do not publish results until repeated tests and competent review are complete."
+            ]
+          },
+          "safety_notes": "Planning document only in this project brief. Actual burn testing requires exact wax/wick/vessel selection, fire controls and competent supervision; never leave a test unattended.",
+          "completion_check": "Protocol includes product IDs, test conditions, observations and stop criteria; no test result claimed."
+        }
+      ]
+    },
+    "soap": {
+      "material_candidates": [
+        "melt-and-pour bases",
+        "oils and fats",
+        "sodium/potassium hydroxide",
+        "colourants",
+        "fragrances",
+        "clays",
+        "packaging"
+      ],
+      "tool_candidates": [
+        "scale",
+        "dedicated heat-safe containers",
+        "thermometer",
+        "process-appropriate blender",
+        "moulds",
+        "chemical PPE",
+        "emergency eyewash/rinse"
+      ],
+      "technique_candidates": [
+        "base melting",
+        "moulding",
+        "trace observation",
+        "saponification study",
+        "curing",
+        "additive compatibility",
+        "batch records",
+        "stability/QC"
+      ],
+      "projects": [
+        {
+          "id": "soap-project-1",
+          "title": {
+            "es": "Jabón melt-and-pour de muestra",
+            "en": "Melt-and-pour sample"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Commercial pre-made soap base; supplier instructions; compatible additives; dedicated tools.",
+          "quality_and_safety_checks": "Follow base instructions; document batch/additive identity; no assumption of cosmetic compliance.",
+          "validation_plan": "Small learning batch; retail gate closed.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Proyecto inicial de coste bajo; el precio exacto depende del proveedor y materiales elegidos.",
+          "dimensions": "Definir durante el primer prototipo; no se declaran medidas sin tomar.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {},
+          "tools": "Dedicated heat-safe container, suitable heating appliance, spatula, mould and labels.",
+          "steps": {
+            "es": [
+              "Escoge una base melt-and-pour con etiqueta e instrucciones.",
+              "Prepara molde y utensilios dedicados, limpios y secos.",
+              "Corta y funde la base siguiendo exclusivamente el procedimiento del fabricante.",
+              "Vierte según sus indicaciones y deja enfriar completamente.",
+              "Desmolda y etiqueta con referencia de base y lote."
+            ],
+            "en": [
+              "Choose a melt-and-pour base with label and instructions.",
+              "Prepare a clean, dry mould and dedicated utensils.",
+              "Cut and melt the base strictly following manufacturer procedure.",
+              "Pour as instructed and allow to cool completely.",
+              "Unmould and label with base reference and lot."
+            ]
+          },
+          "safety_notes": "Avoid overheating and splashes; follow exact base instructions. No fragrance/additive or cosmetic-sale claim without documentation and assessment.",
+          "completion_check": "One labelled sample with base SKU, batch and process notes."
+        },
+        {
+          "id": "soap-project-2",
+          "title": {
+            "es": "Muestrario de aceites y bases",
+            "en": "Oil/base comparison board"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Supplier documentation; sealed samples; labels and data sheet.",
+          "quality_and_safety_checks": "Identity, storage, oxidation data, supplier purity and intended-use documents.",
+          "validation_plan": "Reference board only; no lye formula.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Muestrario de aceites y bases como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Oil/base comparison board as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Supplier labels, SDS/TDS, sealed ingredient samples, comparison table, labels and storage box.",
+          "steps": {
+            "es": [
+              "Selecciona tres aceites o bases comerciales con identidad y proveedor conocidos.",
+              "Recopila etiqueta, ficha técnica y SDS cuando corresponda.",
+              "Registra uso previsto, almacenamiento, lote y datos declarados por el proveedor.",
+              "Compara únicamente la documentación; no mezcles ingredientes ni calcules sosa.",
+              "Marca los documentos ausentes y prepara consultas al proveedor."
+            ],
+            "en": [
+              "Select three commercial oils or bases with known identity and supplier.",
+              "Collect labels, technical sheets and SDS where applicable.",
+              "Record intended use, storage, lot and supplier-declared data.",
+              "Compare documentation only; do not mix ingredients or calculate lye.",
+              "Flag missing documents and prepare supplier questions."
+            ]
+          },
+          "safety_notes": "Documentation and sealed-sample comparison only; do not combine ingredients or calculate lye recipes in this beginner project.",
+          "completion_check": "Comparison board has exact ingredient identity, supplier, intended use, storage and missing-document flags."
+        },
+        {
+          "id": "soap-project-3",
+          "title": {
+            "es": "Expediente de desarrollo cosmético",
+            "en": "Cosmetic development dossier"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Exact prototype formula; raw-material SDS/specifications; packaging data; qualified assessor.",
+          "quality_and_safety_checks": "Safety assessment, PIF, responsible person, labelling and CPNP applicability.",
+          "validation_plan": "Checklist only; no release before statutory obligations.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Expediente de desarrollo cosmético como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Cosmetic development dossier as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Dossier template, ingredient specifications/SDS, packaging details, applicable EU cosmetics guidance and qualified safety assessor.",
+          "steps": {
+            "es": [
+              "Define si el concepto será un cosmético, un producto de limpieza u otra categoría legal.",
+              "Registra la fórmula propuesta y la identidad exacta de cada ingrediente, sin improvisar cantidades.",
+              "Reúne especificaciones, SDS, datos de envase y documentación del proveedor.",
+              "Solicita evaluación de seguridad y revisión regulatoria por profesionales competentes cuando corresponda.",
+              "No fabriques para venta ni publiques claims hasta completar los requisitos aplicables."
+            ],
+            "en": [
+              "Define whether the concept is a cosmetic, cleaning product or another legal category.",
+              "Record the proposed formula and exact identity of each ingredient without improvising quantities.",
+              "Collect specifications, SDS, packaging data and supplier documentation.",
+              "Obtain safety assessment and regulatory review from competent professionals as applicable.",
+              "Do not manufacture for sale or publish claims until applicable requirements are met."
+            ]
+          },
+          "safety_notes": "Regulatory planning only. A cosmetic soap placed on the EU market requires applicable safety assessment, PIF, responsible person, compliant labelling and CPNP notification before market placement.",
+          "completion_check": "Dossier checklist identifies formula version, evidence gaps, assessor and regulatory tasks; no product approval implied."
+        }
+      ]
+    },
+    "perfumery": {
+      "material_candidates": [
+        "ethanol/solvents",
+        "fragrance materials",
+        "essential oils",
+        "fixatives",
+        "carriers",
+        "packaging"
+      ],
+      "tool_candidates": [
+        "precision scale",
+        "blotters",
+        "sealed bottles",
+        "pipettes",
+        "labels",
+        "ventilated workspace",
+        "fire controls"
+      ],
+      "technique_candidates": [
+        "olfactive classification",
+        "accord trials",
+        "weighing",
+        "dilution studies",
+        "maturation observation",
+        "filtration",
+        "compatibility",
+        "stability",
+        "labelling"
+      ],
+      "projects": [
+        {
+          "id": "perfumery-project-1",
+          "title": {
+            "es": "Kit olfativo de materias primas",
+            "en": "Raw material smelling set"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Identified blotters and closed labelled samples; SDS and allergen data.",
+          "quality_and_safety_checks": "Avoid skin application; record identity, lot, odour and storage.",
+          "validation_plan": "Non-skin-contact learning kit.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Proyecto inicial de coste bajo; el precio exacto depende del proveedor y materiales elegidos.",
+          "dimensions": "Definir durante el primer prototipo; no se declaran medidas sin tomar.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {},
+          "tools": "Blotter strips, labels, closed sample containers, notebook and disposable applicators.",
+          "steps": {
+            "es": [
+              "Selecciona pocas materias aromáticas identificadas y documentadas.",
+              "Prepara tiras olfativas y recipientes cerrados, etiquetados por referencia y lote.",
+              "Aplica muestras según instrucciones del proveedor, sin improvisar diluciones.",
+              "Anota impresión olfativa y fecha.",
+              "Guarda cerrado; no aplicar sobre piel ni comercializar."
+            ],
+            "en": [
+              "Select a few identified aromatic materials with documentation.",
+              "Prepare scent strips and closed containers labelled by reference and lot.",
+              "Apply samples as instructed; do not improvise dilutions.",
+              "Record scent impressions and date.",
+              "Store closed; do not apply to skin or sell."
+            ]
+          },
+          "safety_notes": "Review exact SDS/allergens; avoid direct inhalation and skin contact. No formula or cosmetic claim.",
+          "completion_check": "Traceable blotter notebook with material identity, lot and notes."
+        },
+        {
+          "id": "perfumery-project-2",
+          "title": {
+            "es": "Cuaderno de acordes en blotter",
+            "en": "Blotter accord notebook"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Documented materials; blotters; precision scale; supplier intended-use information.",
+          "quality_and_safety_checks": "Follow SDS; do not treat blotter trials as skin-safe formulas.",
+          "validation_plan": "Olfactory study record only.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Cuaderno de acordes en blotter como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Blotter accord notebook as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Supplier-identified blotter materials, blotter strips, labels, notebook, closed storage and disposable applicators.",
+          "steps": {
+            "es": [
+              "Selecciona tres materias aromáticas con documentación e identificación exactas.",
+              "Etiqueta una tira olfativa distinta para cada material y aplica cada muestra según su proveedor.",
+              "Evalúa las tiras por separado y registra notas olfativas en distintos momentos.",
+              "Si comparas una combinación conceptual, coloca las tiras juntas sin mezclar líquidos.",
+              "Guarda las muestras cerradas y documenta alérgenos y precauciones de cada materia."
+            ],
+            "en": [
+              "Select three aromatic materials with exact identity and documentation.",
+              "Label a separate blotter for each material and apply each sample as directed by its supplier.",
+              "Evaluate strips separately and record scent notes at different times.",
+              "To compare a conceptual combination, place strips together without mixing liquids.",
+              "Store samples closed and document allergens and precautions for each material."
+            ]
+          },
+          "safety_notes": "Study blotters only; no skin application, improvised dilution or bulk blending. Review exact SDS and allergen data and avoid direct inhalation.",
+          "completion_check": "Notebook records each separate material, sequence, observation and lot; no formula or skin-safety claim."
+        },
+        {
+          "id": "perfumery-project-3",
+          "title": {
+            "es": "Brief de perfume cosmético",
+            "en": "Cosmetic perfume brief"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Formula proposal; supplier records; intended category; packaging and assessor brief.",
+          "quality_and_safety_checks": "IFRA category/current standards; EU cosmetics; stability and safety assessment.",
+          "validation_plan": "Development brief only; no formula approval.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Brief de perfume cosmético como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Cosmetic perfume brief as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Creative brief template, target category, supplier document checklist, packaging concept and qualified cosmetic assessor contact.",
+          "steps": {
+            "es": [
+              "Describe el concepto aromático y la experiencia que se busca, sin fijar una fórmula.",
+              "Define la categoría de producto y el mercado de destino.",
+              "Enumera materias candidatas solo como referencias a investigar, no como receta.",
+              "Solicita SDS, alérgenos, IFRA vigente y especificaciones de cada proveedor.",
+              "Incluye evaluación de seguridad, estabilidad, etiquetado y obligaciones cosméticas antes de comercializar."
+            ],
+            "en": [
+              "Describe the scent concept and intended experience without specifying a formula.",
+              "Define the product category and target market.",
+              "List candidate materials only as research references, not as a recipe.",
+              "Request current SDS, allergen, IFRA and specification documents from each supplier.",
+              "Include safety assessment, stability, labelling and cosmetic obligations before commercialisation."
+            ]
+          },
+          "safety_notes": "Concept-only brief. IFRA category guidance does not replace EU cosmetics safety assessment or legal compliance; no formula or dosage is supplied.",
+          "completion_check": "Brief states target user experience, category, constraints, documentation gaps and required professional checks."
+        }
+      ]
+    },
+    "incense": {
+      "material_candidates": [
+        "traceable botanicals",
+        "resins",
+        "binders",
+        "combustible base",
+        "carriers",
+        "packaging"
+      ],
+      "tool_candidates": [
+        "precision scale",
+        "mortar and pestle",
+        "sieve",
+        "forming tools",
+        "drying racks",
+        "fire-resistant holder",
+        "ventilation"
+      ],
+      "technique_candidates": [
+        "material identification",
+        "milling",
+        "blending",
+        "forming",
+        "drying",
+        "storage",
+        "holder design",
+        "combustion observation",
+        "smoke review"
+      ],
+      "projects": [
+        {
+          "id": "incense-project-1",
+          "title": {
+            "es": "Muestrario botánico sin combustión",
+            "en": "Unburned botanical library"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Traceable dried botanicals/resins; sealed jars; labels; source/lot register.",
+          "quality_and_safety_checks": "Identity, contamination, moisture and allergens; do not inhale powders.",
+          "validation_plan": "Reference library without burning.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Proyecto inicial de coste bajo; el precio exacto depende del proveedor y materiales elegidos.",
+          "dimensions": "Definir durante el primer prototipo; no se declaran medidas sin tomar.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {},
+          "tools": "Small sealed jars, labels, notebook and clean dedicated tray.",
+          "steps": {
+            "es": [
+              "Selecciona botánicos secos de proveedores identificados.",
+              "Comprueba etiquetas, procedencia y documentación.",
+              "Coloca pequeñas muestras en recipientes cerrados y etiquetados.",
+              "Registra nombre, proveedor, lote y fecha.",
+              "Mantén la colección sin combustión ni claims terapéuticos."
+            ],
+            "en": [
+              "Select dried botanicals from identified suppliers.",
+              "Check labels, origin and documentation.",
+              "Place small samples in closed, labelled containers.",
+              "Record name, supplier, lot and date.",
+              "Keep the collection unburned and make no therapeutic claims."
+            ]
+          },
+          "safety_notes": "Avoid creating or inhaling dust; check allergens and supplier handling information. No burning or smoke testing.",
+          "completion_check": "Labelled reference set with traceable source details."
+        },
+        {
+          "id": "incense-project-2",
+          "title": {
+            "es": "Soporte estable para incienso",
+            "en": "Stable incense holder"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Heat-resistant base with manufacturer data; stable geometry and tools.",
+          "quality_and_safety_checks": "Tip stability, heat transfer and ash containment; claims require testing.",
+          "validation_plan": "Holder prototype after physical heat/stability testing.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Soporte estable para incienso como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Stable incense holder as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Commercial heat-resistant holder/base with manufacturer information, stable non-combustible support, ruler and unlit incense sticks for fit check.",
+          "steps": {
+            "es": [
+              "Selecciona un soporte comercial cuya información identifique materiales y uso previsto.",
+              "Diseña una base estable y no combustible alrededor del soporte, sin perforar ni modificar piezas críticas.",
+              "Comprueba el encaje con una varilla apagada y verifica que no se vuelca con un contacto ligero.",
+              "Revisa que la ceniza tendría una zona de recogida adecuada en un diseño futuro.",
+              "Etiqueta el prototipo como no probado para combustión hasta completar ensayos de calor y estabilidad."
+            ],
+            "en": [
+              "Choose a commercial holder whose information identifies materials and intended use.",
+              "Design a stable, non-combustible base around the holder without drilling or altering critical parts.",
+              "Check fit with an unlit stick and ensure it does not tip with light contact.",
+              "Check that a future design would provide suitable ash containment.",
+              "Label the prototype as not tested for burning until heat and stability tests are completed."
+            ]
+          },
+          "safety_notes": "This is a cold stability mock-up only. Do not burn incense until heat resistance, ash containment and stability have been assessed; burning smoke is not risk-free.",
+          "completion_check": "Unlit stick fits securely; base does not tip in a basic cold stability check; no heat-safety claim."
+        },
+        {
+          "id": "incense-project-3",
+          "title": {
+            "es": "Protocolo de evaluación de humo",
+            "en": "Smoke evaluation protocol"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Known composition; controlled space; suitable measurement method; assessor.",
+          "quality_and_safety_checks": "Combustion consistency, particulate exposure, ventilation and fire risk.",
+          "validation_plan": "Protocol only; no exposure-safe or therapeutic claims.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Protocolo de evaluación de humo como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Smoke evaluation protocol as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Protocol template, exact incense product identity/composition, ventilation and fire-control checklist, suitable measurement equipment and competent reviewer.",
+          "steps": {
+            "es": [
+              "Define qué producto y composición exacta se pretende evaluar.",
+              "Reúne la documentación del fabricante y antecedentes técnicos disponibles.",
+              "Especifica qué parámetros serían relevantes, como partículas, ventilación y estabilidad de combustión.",
+              "Identifica método de medición, entorno controlado y profesional competente antes de ensayar.",
+              "Registra límites del estudio y evita conclusiones sobre inocuidad o beneficios para la salud sin evidencia."
+            ],
+            "en": [
+              "Define the exact product and composition to be evaluated.",
+              "Collect manufacturer documentation and available technical background.",
+              "Specify relevant parameters such as particles, ventilation and combustion stability.",
+              "Identify measurement method, controlled environment and competent professional before testing.",
+              "Record study limitations and avoid safety or health-benefit conclusions without evidence."
+            ]
+          },
+          "safety_notes": "Planning only. Do not conduct informal smoke exposure tests or make health/therapeutic claims; combustion emissions require suitable methods and competent assessment.",
+          "completion_check": "Protocol lists composition, method, environmental conditions, measurements, limitations and reviewer; no safety threshold invented."
+        }
+      ]
+    },
+    "recycling": {
+      "material_candidates": [
+        "paper/cardboard",
+        "clean glass",
+        "known plastics",
+        "textiles",
+        "clean wood",
+        "metal"
+      ],
+      "tool_candidates": [
+        "gloves",
+        "eye protection",
+        "cutters",
+        "pliers",
+        "clamps",
+        "sanding/extraction tools",
+        "cleaning tools"
+      ],
+      "technique_candidates": [
+        "sorting",
+        "cleaning",
+        "deconstruction",
+        "cutting",
+        "joining",
+        "surface preparation",
+        "repair",
+        "mosaic",
+        "structural review",
+        "end-of-life review"
+      ],
+      "projects": [
+        {
+          "id": "recycling-project-1",
+          "title": {
+            "es": "Organizador de cartón recuperado",
+            "en": "Cardboard organiser"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Clean dry cardboard of known history; ruler; cutter; adhesive with SDS; finish.",
+          "quality_and_safety_checks": "Cleanliness, moisture, stability, sharp edges and adhesive compatibility.",
+          "validation_plan": "One organiser with provenance.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Proyecto inicial de coste bajo; el precio exacto depende del proveedor y materiales elegidos.",
+          "dimensions": "Definir durante el primer prototipo; no se declaran medidas sin tomar.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {},
+          "tools": "Ruler, pencil, cutting mat, scissors/craft knife, clamps and brush.",
+          "steps": {
+            "es": [
+              "Selecciona cartón limpio, seco y de origen conocido.",
+              "Dibuja plantilla para base y separadores.",
+              "Corta sobre base de corte y comprueba encajes en seco.",
+              "Une con adhesivo adecuado siguiendo su etiqueta.",
+              "Deja secar y comprueba estabilidad y bordes."
+            ],
+            "en": [
+              "Choose clean, dry cardboard with known origin.",
+              "Draw a template for base and dividers.",
+              "Cut on a mat and dry-fit the pieces.",
+              "Join with a suitable adhesive following its label.",
+              "Allow to dry and check stability and edges."
+            ]
+          },
+          "safety_notes": "Do not use contaminated or mouldy packaging. Cut away from the body and follow adhesive ventilation guidance.",
+          "completion_check": "Stable organiser for lightweight desk items with recorded dimensions."
+        },
+        {
+          "id": "recycling-project-2",
+          "title": {
+            "es": "Mosaico con fragmentos cerámicos",
+            "en": "Ceramic mosaic board"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known ceramic fragments; substrate; compatible adhesive/grout; eye/hand protection.",
+          "quality_and_safety_checks": "Sharp edges, dust, substrate strength, SDS and intended environment.",
+          "validation_plan": "Sample board after edge/bond inspection.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Mosaico con fragmentos cerámicos como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Ceramic mosaic board as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Pre-tumbled ceramic pieces with smooth edges, rigid board, compatible tile adhesive/grout, gloves, eye protection and spatula.",
+          "steps": {
+            "es": [
+              "Compra o selecciona fragmentos cerámicos ya cortados y con bordes suavizados; no los rompas en casa.",
+              "Prepara una base rígida adecuada al adhesivo elegido.",
+              "Distribuye las piezas en seco y deja juntas regulares.",
+              "Fija con adhesivo y rejuntado compatibles siguiendo las fichas de producto.",
+              "Limpia según instrucciones y revisa bordes, adherencia y estabilidad."
+            ],
+            "en": [
+              "Obtain ceramic pieces already cut and with smoothed edges; do not break them at home.",
+              "Prepare a rigid base suitable for the chosen adhesive.",
+              "Arrange pieces dry and leave regular gaps.",
+              "Fix and grout using compatible products according to their data sheets.",
+              "Clean as instructed and check edges, adhesion and stability."
+            ]
+          },
+          "safety_notes": "Do not break or crush ceramics. Avoid dry grout dust, follow product SDS and use only smooth pre-finished fragments.",
+          "completion_check": "Fragments are firmly bonded, edges are not exposed/sharp and substrate remains flat."
+        },
+        {
+          "id": "recycling-project-3",
+          "title": {
+            "es": "Lámpara decorativa de reutilización",
+            "en": "Upcycled lamp concept"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known-origin clean material; certified electrical components; competent electrical work.",
+          "quality_and_safety_checks": "Electrical safety, heat clearance, stability and fire risk.",
+          "validation_plan": "Concept only until assessed/built by competent person; no mains-wiring DIY.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Lámpara decorativa de reutilización como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Upcycled lamp concept as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Clean upcycled outer housing, commercially certified low-voltage LED kit, insulated connectors and enclosure designed for the kit.",
+          "steps": {
+            "es": [
+              "Selecciona un objeto recuperado limpio que pueda actuar solo como carcasa decorativa.",
+              "Compra un kit LED comercial de baja tensión con instrucciones y fuente de alimentación incluidas.",
+              "Diseña la ubicación del kit sin alterar cables, fuente ni componentes eléctricos.",
+              "Monta según las instrucciones del fabricante y mantén conexiones protegidas.",
+              "Comprueba estabilidad y temperatura en uso supervisado; no realices cableado de red."
+            ],
+            "en": [
+              "Choose a clean reclaimed object that will serve only as a decorative housing.",
+              "Buy a commercial low-voltage LED kit with instructions and included power supply.",
+              "Plan kit placement without altering cables, power supply or electrical components.",
+              "Assemble according to manufacturer instructions and keep connections protected.",
+              "Check stability and temperature during supervised use; do not perform mains wiring."
+            ]
+          },
+          "safety_notes": "Do not connect to mains or modify power supplies. Use a complete low-voltage kit as supplied; check heat, battery and electrical instructions.",
+          "completion_check": "Housing is stable, wiring enclosed, kit remains within maker limits and no exposed conductor or overheating is observed."
+        }
+      ]
+    },
+    "textile": {
+      "material_candidates": [
+        "woven/knit fabrics",
+        "cotton/linen/wool fibres",
+        "thread",
+        "interfacing",
+        "cord",
+        "dyes and finishes"
+      ],
+      "tool_candidates": [
+        "guarded sewing machine",
+        "needles",
+        "scissors",
+        "rotary cutter/mat",
+        "measuring tape",
+        "iron",
+        "crochet/knitting tools"
+      ],
+      "technique_candidates": [
+        "hand stitch",
+        "machine seam",
+        "hemming",
+        "crochet",
+        "knitting",
+        "macramé",
+        "embroidery",
+        "dyeing",
+        "pattern adaptation",
+        "repair"
+      ],
+      "projects": [
+        {
+          "id": "textile-project-1",
+          "title": {
+            "es": "Muestrario de puntadas",
+            "en": "Stitch sampler"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known fabric/thread; hand needle or guarded machine; scissors; ruler.",
+          "quality_and_safety_checks": "Stitch consistency, fabric/thread match and needle handling.",
+          "validation_plan": "Sampler grid and thread/fabric log.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Proyecto inicial de coste bajo; el precio exacto depende del proveedor y materiales elegidos.",
+          "dimensions": "Definir durante el primer prototipo; no se declaran medidas sin tomar.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {},
+          "tools": "Hand needles, embroidery scissors, hoop, ruler and fabric marker.",
+          "steps": {
+            "es": [
+              "Elige tela estable e hilo compatible e identifica sus referencias.",
+              "Marca una cuadrícula de práctica.",
+              "Practica puntada recta, atrás, festón y otras básicas.",
+              "Mantén tensión regular y remata por el reverso.",
+              "Etiqueta cada muestra y anota hilo, tela y observaciones."
+            ],
+            "en": [
+              "Choose stable fabric and compatible thread and record references.",
+              "Mark a practice grid.",
+              "Practise running, back, blanket and other basic stitches.",
+              "Keep even tension and secure ends on the reverse.",
+              "Label each sample and record thread, fabric and observations."
+            ]
+          },
+          "safety_notes": "Store needles safely and use suitable lighting; follow sewing-machine safety guidance if a machine is used.",
+          "completion_check": "Labelled sampler with neat, repeatable stitches."
+        },
+        {
+          "id": "textile-project-2",
+          "title": {
+            "es": "Bolsa reutilizable sencilla",
+            "en": "Reusable tote"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Fabric, thread, pattern, scissors, machine/needle and iron.",
+          "quality_and_safety_checks": "Seam strength, handle attachment, dimensions, wash and colour transfer.",
+          "validation_plan": "One bag; dimensions and wash test log.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Bolsa reutilizable sencilla como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Reusable tote as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Washable woven fabric, matching thread, tote pattern, scissors, pins/clips, sewing machine or hand needle and iron.",
+          "steps": {
+            "es": [
+              "Elige una tela lavable y un patrón sencillo de bolsa con medidas definidas por ti.",
+              "Corta cuerpo y asas respetando el margen de costura del patrón.",
+              "Prepara dobladillos y asas con alfileres o pinzas.",
+              "Cose las uniones con puntada adecuada y refuerza los puntos de carga.",
+              "Remata, plancha según la etiqueta de la tela y comprueba costuras y dimensiones."
+            ],
+            "en": [
+              "Choose washable fabric and a simple tote pattern with dimensions you define.",
+              "Cut body and handles following the pattern seam allowance.",
+              "Prepare hems and handles with pins or clips.",
+              "Sew joins with a suitable stitch and reinforce load points.",
+              "Finish, press according to fabric label and check seams and dimensions."
+            ]
+          },
+          "safety_notes": "Follow sewing machine and iron safety instructions; keep fingers clear of needle and unplug before changing machine needle.",
+          "completion_check": "Handles and seams are secure; bag dimensions and any wash-test observations recorded."
+        },
+        {
+          "id": "textile-project-3",
+          "title": {
+            "es": "Panel de macramé decorativo",
+            "en": "Macramé panel"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known cord/fibre; support rod; scissors; measuring tape.",
+          "quality_and_safety_checks": "Knot consistency, fibre shedding, load and hanging attachment.",
+          "validation_plan": "One panel with cord identity and dimensions.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Panel de macramé decorativo como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Macramé panel as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Cotton cord with known composition, dowel/rod, scissors, tape measure and wall-safe hanging hardware.",
+          "steps": {
+            "es": [
+              "Selecciona un cordón de composición conocida y una varilla ligera.",
+              "Corta pares de cordones con longitudes medidas y deja margen para flecos.",
+              "Fija los cordones a la varilla con nudos de montaje uniformes.",
+              "Construye un patrón sencillo repitiendo nudos cuadrados o medios nudos.",
+              "Ajusta los flecos, nivela el panel y registra medidas y material."
+            ],
+            "en": [
+              "Choose cord of known composition and a lightweight rod.",
+              "Cut pairs of cords to measured lengths, allowing extra for fringe.",
+              "Attach cords to the rod with consistent mounting knots.",
+              "Build a simple pattern by repeating square knots or half knots.",
+              "Trim fringe, level the panel and record dimensions and material."
+            ]
+          },
+          "safety_notes": "Keep cords away from children and pets; use a secure wall fixing and do not claim load-bearing function.",
+          "completion_check": "Knot pattern is consistent, panel hangs level and cord length/material are documented."
+        }
+      ]
+    },
+    "resins": {
+      "material_candidates": [
+        "exact epoxy systems",
+        "UV resin systems",
+        "hardeners",
+        "silicone moulds",
+        "pigments",
+        "fillers and inclusions",
+        "release agents"
+      ],
+      "tool_candidates": [
+        "dedicated scale",
+        "compatible mixing vessels",
+        "spatulas",
+        "moulds",
+        "splash goggles",
+        "product-compatible gloves",
+        "assessed extraction"
+      ],
+      "technique_candidates": [
+        "measure per technical data",
+        "mix",
+        "cast",
+        "layer",
+        "embed inclusion",
+        "manage bubbles per maker",
+        "cure",
+        "demould",
+        "finish/sand with controls"
+      ],
+      "projects": [
+        {
+          "id": "resins-project-1",
+          "title": {
+            "es": "Muestrario de curado del proveedor",
+            "en": "Supplier-specific cure samples"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Exact resin system; SDS/TDS; compatible moulds; scale; dedicated tools; specified PPE.",
+          "quality_and_safety_checks": "Ratios per product TDS; exposure, exotherm, ventilation, cure and waste per SDS.",
+          "validation_plan": "Samples only under product-specific controls; no generic PPE/cure claim.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Proyecto inicial de coste bajo; el precio exacto depende del proveedor y materiales elegidos.",
+          "dimensions": "Definir durante el primer prototipo; no se declaran medidas sin tomar.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {},
+          "tools": "Display base, tweezers, compatible adhesive, labels and protective work mat.",
+          "steps": {
+            "es": [
+              "Adquiere cabujones de resina acabados y completamente curados, con proveedor identificable.",
+              "Revisa instrucciones y descarta piezas pegajosas, dañadas o sin curado confirmado.",
+              "Elige una base de exposición y organiza las piezas en seco.",
+              "Fija con adhesivo compatible y documentado siguiendo su etiqueta.",
+              "Deja curar el adhesivo y revisa bordes y estabilidad."
+            ],
+            "en": [
+              "Obtain finished, fully cured resin cabochons from an identified supplier.",
+              "Review instructions and reject tacky, damaged or unconfirmed-cure pieces.",
+              "Choose a display base and arrange the pieces dry.",
+              "Attach with a compatible, documented adhesive following its label.",
+              "Allow adhesive to cure and check edges and stability."
+            ]
+          },
+          "safety_notes": "No mixing, pouring, sanding or heating resin in this beginner project. Avoid unknown/tacky pieces; follow adhesive SDS/label.",
+          "completion_check": "Stable decorative display made from finished, traceable components."
+        },
+        {
+          "id": "resins-project-2",
+          "title": {
+            "es": "Colgante encapsulado de prueba",
+            "en": "Encapsulated pendant study"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Identified resin; compatible mould; known dry inclusion; approved pigment.",
+          "quality_and_safety_checks": "Compatibility, exotherm, bubbles, cure, sanding dust and skin-contact finish.",
+          "validation_plan": "Non-wear study until cured/evaluated.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Colgante encapsulado de prueba como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Encapsulated pendant study as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Commercially finished and fully cured resin cabochon, pendant bezel, compatible jewellery adhesive, tweezers and labels.",
+          "steps": {
+            "es": [
+              "Selecciona un cabujón de resina comercial ya curado y un engaste compatible.",
+              "Comprueba que la pieza no está pegajosa, agrietada ni deformada.",
+              "Presenta el cabujón en el engaste y verifica el ajuste antes de pegar.",
+              "Fija con un adhesivo adecuado siguiendo su ficha técnica.",
+              "Deja curar el adhesivo y revisa retención, bordes y acabado antes de usarlo como accesorio."
+            ],
+            "en": [
+              "Choose a commercially finished, cured resin cabochon and compatible bezel.",
+              "Check the piece is not tacky, cracked or distorted.",
+              "Dry-fit the cabochon in the bezel and check fit before gluing.",
+              "Attach using a suitable adhesive following its technical sheet.",
+              "Allow the adhesive to cure and check retention, edges and finish before wearing as an accessory."
+            ]
+          },
+          "safety_notes": "No resin mixing, pouring, curing or sanding. Avoid uncured/tacky components; follow adhesive SDS and verify material suitability for intended wear.",
+          "completion_check": "Cured focal piece is secure in bezel; edges smooth and components traceable."
+        },
+        {
+          "id": "resins-project-3",
+          "title": {
+            "es": "Panel de lijado y acabado",
+            "en": "Sanding/finish panel"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "high",
+          "bill_of_materials_candidates": "Fully cured supplier-approved sample; approved wet/dry method; extraction and assessed PPE.",
+          "quality_and_safety_checks": "Dust, cure state, speed/heat and waste collection.",
+          "validation_plan": "Test panel only; do not sand uncured/unknown resin.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Panel de lijado y acabado como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Sanding/finish panel as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Commercially finished resin samples with known product identity, inspection light, labels and comparison sheet.",
+          "steps": {
+            "es": [
+              "Obtén tres muestras comerciales de resina ya curadas y con referencias conocidas.",
+              "Inspecciona cada superficie con luz lateral sin lijar ni pulir.",
+              "Registra brillo, burbujas visibles, marcas y uniformidad.",
+              "Compara las indicaciones de acabado del fabricante con el aspecto real.",
+              "Clasifica las muestras y anota qué pruebas profesionales serían necesarias para claims de durabilidad."
+            ],
+            "en": [
+              "Obtain three commercially cured resin samples with known references.",
+              "Inspect each surface under side lighting without sanding or polishing.",
+              "Record gloss, visible bubbles, marks and uniformity.",
+              "Compare manufacturer finish information with the actual appearance.",
+              "Classify the samples and note what professional tests would be needed for durability claims."
+            ]
+          },
+          "safety_notes": "No sanding or polishing in this beginner project. Do not handle tacky or unidentified resin; consult exact supplier SDS/TDS for any later finishing work.",
+          "completion_check": "Comparison sheet records surface finish, defects, product identity and supplier finish claims without modifying samples."
+        }
+      ]
+    },
+    "miniatures": {
+      "material_candidates": [
+        "styrene kits",
+        "resin/metal parts",
+        "modelling putty",
+        "primers",
+        "acrylic paints",
+        "pigments",
+        "terrain materials",
+        "adhesives"
+      ],
+      "tool_candidates": [
+        "flush cutters",
+        "hobby knife",
+        "files",
+        "sanding sticks",
+        "brushes",
+        "assessed airbrush setup",
+        "clamps",
+        "scale ruler"
+      ],
+      "technique_candidates": [
+        "assembly",
+        "seam filling",
+        "priming",
+        "base coating",
+        "layering",
+        "dry brushing",
+        "washes",
+        "weathering",
+        "terrain/sculpting",
+        "low-voltage lighting"
+      ],
+      "projects": [
+        {
+          "id": "miniatures-project-1",
+          "title": {
+            "es": "Diorama de escena sencilla",
+            "en": "Simple scene diorama"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known substrate; terrain materials; paints/adhesives with SDS; cutting tools.",
+          "quality_and_safety_checks": "Scale, adhesive/paint ventilation, dust and sharp tools.",
+          "validation_plan": "One display diorama with list.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Proyecto inicial de coste bajo; el precio exacto depende del proveedor y materiales elegidos.",
+          "dimensions": "Definir durante el primer prototipo; no se declaran medidas sin tomar.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {},
+          "tools": "Base, modelling knife, ruler, brushes, paints and suitable adhesive.",
+          "steps": {
+            "es": [
+              "Elige una escala sencilla y una base rígida.",
+              "Planifica la escena con un boceto.",
+              "Construye volúmenes con materiales de modelismo identificados.",
+              "Pinta y pega siguiendo las instrucciones de cada producto.",
+              "Deja secar, revisa estabilidad y fotografía."
+            ],
+            "en": [
+              "Choose a simple scale and rigid base.",
+              "Plan the scene with a sketch.",
+              "Build forms using identified modelling materials.",
+              "Paint and glue according to each product's instructions.",
+              "Allow to dry, check stability and photograph."
+            ]
+          },
+          "safety_notes": "Use cutting tools carefully; follow paint/adhesive ventilation and SDS guidance. Avoid inhaling dust.",
+          "completion_check": "Stable display scene with scale and material notes."
+        },
+        {
+          "id": "miniatures-project-2",
+          "title": {
+            "es": "Figura imprimada y pintada",
+            "en": "Primed and painted miniature"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Commercial miniature; primer; paints; brushes; ventilation; SDS.",
+          "quality_and_safety_checks": "Surface prep, primer compatibility, paint handling and small-parts risk.",
+          "validation_plan": "One figure with product/lot traceability.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Figura imprimada y pintada como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Primed and painted miniature as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Commercial miniature, water-based brush primer/paint with SDS, brushes, palette, water pot and ventilation.",
+          "steps": {
+            "es": [
+              "Elige una figura comercial y revisa el material y las instrucciones de preparación.",
+              "Limpia la superficie según las indicaciones del fabricante, sin usar disolventes no especificados.",
+              "Aplica imprimación al agua con pincel si el fabricante de la pintura lo permite.",
+              "Pinta por capas finas y deja secar entre colores.",
+              "Revisa cobertura, detalles y estabilidad; registra pinturas y referencias utilizadas."
+            ],
+            "en": [
+              "Choose a commercial figure and review its material and preparation instructions.",
+              "Clean the surface as directed by the maker; do not use unspecified solvents.",
+              "Apply water-based brush primer if permitted by the paint manufacturer.",
+              "Paint in thin layers and allow drying between colours.",
+              "Check coverage, details and stability; record paints and references used."
+            ]
+          },
+          "safety_notes": "Use brush application only; avoid aerosol/airbrush in this beginner brief. Follow paint labels, ventilation and hand hygiene; small parts are choking hazards.",
+          "completion_check": "Coverage is even, details remain visible and product/lot information recorded."
+        },
+        {
+          "id": "miniatures-project-3",
+          "title": {
+            "es": "Escena con iluminación LED de baja tensión",
+            "en": "Low-voltage LED scene"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Commercial low-voltage LED kit; insulated wiring; switch; enclosure; maker instructions.",
+          "quality_and_safety_checks": "Kit voltage/current limits; strain relief; heat and battery access.",
+          "validation_plan": "Prototype only; no mains wiring.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Escena con iluminación LED de baja tensión como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Low-voltage LED scene as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Commercial low-voltage LED kit, miniature scene base, insulated clips/connectors, craft tools and kit instructions.",
+          "steps": {
+            "es": [
+              "Selecciona un kit LED comercial de baja tensión con especificaciones claras.",
+              "Diseña la escena dejando espacio para cables, interruptor y acceso a la batería.",
+              "Haz una prueba del kit sin integrarlo, siguiendo sus instrucciones.",
+              "Integra los componentes sin cortar ni modificar la electrónica del fabricante.",
+              "Fija cables, comprueba acceso a interruptor y batería y supervisa temperatura en uso."
+            ],
+            "en": [
+              "Choose a commercial low-voltage LED kit with clear specifications.",
+              "Design the scene with room for wires, switch and battery access.",
+              "Test the kit before integration, following its instructions.",
+              "Integrate components without cutting or modifying manufacturer electronics.",
+              "Secure wires, check switch and battery access and monitor temperature during use."
+            ]
+          },
+          "safety_notes": "Use only a complete low-voltage kit as supplied; no mains wiring, soldering or battery modification. Follow voltage/current limits and battery safety instructions.",
+          "completion_check": "LEDs operate within kit specifications, wiring is secured and no abnormal heating occurs during supervised use."
+        }
+      ]
+    },
+    "decor": {
+      "material_candidates": [
+        "paper",
+        "wood",
+        "plaster",
+        "fabric",
+        "glass/ceramic",
+        "adhesives",
+        "paints",
+        "sealants",
+        "binding materials"
+      ],
+      "tool_candidates": [
+        "cutting mat",
+        "craft knife",
+        "scissors",
+        "brushes",
+        "rollers",
+        "clamps",
+        "dust-controlled sanding tools",
+        "binding tools"
+      ],
+      "technique_candidates": [
+        "decoupage",
+        "transfer",
+        "scrapbooking",
+        "bookbinding",
+        "mosaic",
+        "plaster relief",
+        "surface painting",
+        "sealing",
+        "furniture refresh",
+        "packaging"
+      ],
+      "projects": [
+        {
+          "id": "decor-project-1",
+          "title": {
+            "es": "Panel de decoupage",
+            "en": "Decoupage panel"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known substrate; paper; adhesive/sealer with SDS; brush and cutting tools.",
+          "quality_and_safety_checks": "Adhesive compatibility, warping, cure and ventilation.",
+          "validation_plan": "One panel with named products.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Proyecto inicial de coste bajo; el precio exacto depende del proveedor y materiales elegidos.",
+          "dimensions": "Definir durante el primer prototipo; no se declaran medidas sin tomar.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {},
+          "tools": "Brush, scissors, craft knife, cutting mat, smoothing tool and clean cloth.",
+          "steps": {
+            "es": [
+              "Selecciona un soporte limpio y papel con derechos de uso claros.",
+              "Prepara la superficie según el fabricante del adhesivo.",
+              "Recorta y presenta el diseño antes de pegar.",
+              "Aplica adhesivo y coloca el papel siguiendo la guía del producto.",
+              "Deja secar y aplica acabado solo si la ficha lo permite."
+            ],
+            "en": [
+              "Choose a clean substrate and paper with clear usage rights.",
+              "Prepare the surface as directed by adhesive manufacturer.",
+              "Cut and arrange the design before gluing.",
+              "Apply adhesive and place paper following product guidance.",
+              "Allow to dry and finish only if product data permits."
+            ]
+          },
+          "safety_notes": "Follow adhesive/sealer label and ventilation guidance. No waterproof, food-contact or heat-resistance claims without testing.",
+          "completion_check": "Evenly adhered panel with no lifting edges and documented materials."
+        },
+        {
+          "id": "decor-project-2",
+          "title": {
+            "es": "Cuaderno scrapbook",
+            "en": "Scrapbook notebook"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Paper; adhesives; tools; cover and binding components.",
+          "quality_and_safety_checks": "Adhesive longevity, sharp tools, pigment transfer and archival claims.",
+          "validation_plan": "Sample pages and inventory.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Cuaderno scrapbook como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Scrapbook notebook as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Blank notebook, archival-labelled paper where appropriate, scissors, ruler, paper-safe adhesive, cutting mat and binding clips.",
+          "steps": {
+            "es": [
+              "Elige un cuaderno base y define una paleta y tema visual.",
+              "Prepara recortes de papel cuyos derechos de uso estén claros.",
+              "Distribuye los elementos sin pegarlos y reserva espacios para escribir.",
+              "Fija los elementos con adhesivo adecuado para papel, evitando exceso de humedad.",
+              "Deja secar y comprueba apertura, escritura y resistencia de las páginas."
+            ],
+            "en": [
+              "Choose a base notebook and define a visual theme and palette.",
+              "Prepare paper cut-outs with clear usage rights.",
+              "Arrange elements without gluing and reserve writing space.",
+              "Attach pieces with paper-suitable adhesive, avoiding excess moisture.",
+              "Allow to dry and check opening, writing usability and page durability."
+            ]
+          },
+          "safety_notes": "Use adhesives as labelled and cut away from the body. Do not claim archival quality unless every relevant material is specified for it.",
+          "completion_check": "Pages turn freely, binding is secure and decorations do not obstruct writing."
+        },
+        {
+          "id": "decor-project-3",
+          "title": {
+            "es": "Bandeja de relieve decorativo",
+            "en": "Relief tray"
+          },
+          "status": "idea",
+          "evidence_level": "unverified",
+          "risk_level": "medium",
+          "bill_of_materials_candidates": "Known tray substrate; plaster/paste; paints; sealant; SDS-based PPE.",
+          "quality_and_safety_checks": "Weight, adhesion, edge durability; heat/water resistance only if tested.",
+          "validation_plan": "Decorative tray; no food-contact claim.",
+          "physical_validation": {
+            "status": "not_tested",
+            "required": true
+          },
+          "estimated_cost": "Low-cost planning category; actual cost depends on supplier and selected materials.",
+          "dimensions": "Set during first prototype; no dimensions claimed before measurement.",
+          "commercial_use": "not_cleared",
+          "skill_level": "beginner",
+          "estimated_cost_band": "low",
+          "deliverable": {
+            "es": "Bandeja de relieve decorativo como proyecto de iniciación; dimensiones a definir en prototipo.",
+            "en": "Relief tray as a beginner project; dimensions to be set during prototyping."
+          },
+          "tools": "Decorative tray substrate, ready-made lightweight relief elements or compatible craft paste, brush, paints and documented sealer.",
+          "steps": {
+            "es": [
+              "Selecciona una bandeja decorativa y comprueba que el soporte está limpio y estable.",
+              "Planifica el relieve con piezas ligeras prefabricadas o una pasta compatible.",
+              "Aplica el relieve siguiendo las instrucciones del material elegido.",
+              "Deja secar completamente antes de pintar o aplicar un acabado permitido.",
+              "Revisa adherencia, bordes y estabilidad; etiqueta como pieza decorativa no alimentaria."
+            ],
+            "en": [
+              "Choose a decorative tray and check the substrate is clean and stable.",
+              "Plan the relief using lightweight ready-made elements or compatible paste.",
+              "Apply the relief according to the chosen material instructions.",
+              "Allow to dry fully before painting or applying a permitted finish.",
+              "Check adhesion, edges and stability; label as decorative and not for food use."
+            ]
+          },
+          "safety_notes": "Decorative use only; no food contact, hot items or water exposure unless the complete finished system is specifically tested and rated.",
+          "completion_check": "Relief is firmly attached, edges are smooth and tray remains stable under light decorative use."
+        }
+      ]
+    }
+  }
+}

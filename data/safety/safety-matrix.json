@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-13",
+  "version": 2,
+  "disclaimer": "Preliminary editorial hazard map only. Not a complete risk assessment, legal opinion, or evidence of testing. Controls must be selected for exact product, materials, work setting and intended market.",
+  "jurisdiction": "EU/Spain baseline with international guidance clearly identified",
+  "disciplines": {
+    "wirework": {
+      "risk_level": "medium",
+      "hazards": "Burrs/sharp wire ends; eye injury from cut wire; repetitive hand strain; alloy/plating unknowns; potential skin-contact sensitivities.",
+      "preliminary_controls": "Eye protection for cutting; contain cut ends; deburr/inspect contact surfaces; select pliers for wire gauge; verify alloy/finish declarations.",
+      "regulatory_and_documentary_checks": "Supplier alloy/temper/finish declarations; applicable consumer-chemical restrictions; documented edge/finish inspection.",
+      "release_gate": "No wear-test or skin-safety claim without documented testing.",
+      "status": "preliminary_research_only",
+      "professional_review_required": true
+    },
+    "cold-porcelain": {
+      "risk_level": "low",
+      "hazards": "Unknown binder/pigment/varnish composition; sanding dust; irritants/allergens; food-contact or child-toy misuse; shrinkage/cracking.",
+      "preliminary_controls": "Use as labelled; avoid dust inhalation; keep away from food areas; check pigment/varnish SDS; label decorative-only use where appropriate.",
+      "regulatory_and_documentary_checks": "Supplier technical sheets and SDS for mass, pigment, adhesive and varnish; toy/food-contact requirements if intended use triggers them.",
+      "release_gate": "No universal recipe or food/toy safety claim; test per brand and climate.",
+      "status": "preliminary_research_only",
+      "professional_review_required": false
+    },
+    "masks": {
+      "risk_level": "medium",
+      "hazards": "Restricted vision/breathing; poor fit; sharp edges; thermoforming burns; cutting/adhesive/coating dust or fumes; skin contact.",
+      "preliminary_controls": "Keep eyes/nose/mouth clear; verify fit and unobstructed breathing; follow material heat/adhesive controls; manage dust/fumes per SDS; smooth edges and straps.",
+      "regulatory_and_documentary_checks": "Material-specific SDS; product safety requirements by intended use; never represent costume masks as respiratory protection.",
+      "release_gate": "Fit, vision and breathing checks per design; no PPE claims.",
+      "status": "preliminary_research_only",
+      "professional_review_required": true
+    },
+    "candles": {
+      "risk_level": "high",
+      "hazards": "Open flame, hot wax, vessel failure, wick instability, soot/emissions, fragrance sensitisation and hazardous mixture classification.",
+      "preliminary_controls": "Follow exact wax/fragrance SDS and technical data; controlled heat source; fire-safe test area; keep combustibles away; document wick/vessel/combustion trials; no assumed fragrance loads or wick sizes.",
+      "regulatory_and_documentary_checks": "Exact wax TDS/SDS where applicable, fragrance SDS/CLP and use limits, wick and vessel specifications, finished mixture classification, REACH/CLP, GPSR and applicable current editions of EN 15426/15493/15494.",
+      "release_gate": "Blocked for commercial safety/performance claims pending exact wax/fragrance/wick/vessel full-system repeatable burn tests, CLP mixture assessment, labels/instructions and applicable current EN test evidence. No generic wick/load/vessel claims. See docs/BATCH_07_SAFETY_DOSSIERS_TRANCHE_02.md.",
+      "status": "preliminary_research_only",
+      "professional_review_required": true
+    },
+    "soap": {
+      "risk_level": "high",
+      "hazards": "Sodium/potassium hydroxide corrosive burns and eye injury; heat/aerosol on dilution; fragrance/pigment sensitisation; stability and cosmetic risks.",
+      "preliminary_controls": "Prefer pre-made melt-and-pour for introductory demonstrations; alkali process requires training, exact SDS, suitable chemical PPE, dedicated ventilated area and emergency rinse/eyewash plan; never improvise ratios.",
+      "regulatory_and_documentary_checks": "Exact NaOH SDS/concentration, oils/additives/fragrance documents, formula and process record; EU Cosmetics Regulation 1223/2009, safety assessment, responsible person, PIF, labelling and CPNP where product is a cosmetic.",
+      "release_gate": "Blocked for cold/hot-process recipes pending exact formula and alkali process review, task-specific emergency controls and competent reviewer. Skin-use commercial claims blocked until responsible person, CPSR, PIF, compliant label and CPNP duties are verified. See docs/BATCH_07_SAFETY_DOSSIERS_TRANCHE_02.md.",
+      "status": "preliminary_research_only",
+      "professional_review_required": true
+    },
+    "perfumery": {
+      "risk_level": "high",
+      "hazards": "Skin sensitisation/allergy, eye exposure, flammable alcohol/solvents, inhalation, container incompatibility, phototoxicity or ingredient restrictions.",
+      "preliminary_controls": "Use supplier SDS and exact intended-use IFRA documentation; ventilate; keep ignition sources away from flammable liquids; protect eyes/skin; segregate and label raw materials; no universal dilution percentages.",
+      "regulatory_and_documentary_checks": "Exact ingredient SDS, CAS/INCI, supplier allergen declaration, IFRA certificate for intended category and current amendment, ethanol SDS, formula exposure assessment; Cosmetics Regulation 1223/2009 and Regulation 2023/1545 Annex III where skin-use.",
+      "release_gate": "Blocked for skin-use formulas/sale pending exact quantitative formula, category-specific IFRA information, allergen calculation, flammability assessment and qualified cosmetic safety assessment plus EU responsible-person/PIF/label/CPNP review. See docs/BATCH_07_SAFETY_DOSSIERS_TRANCHE_02.md.",
+      "status": "preliminary_research_only",
+      "professional_review_required": true
+    },
+    "incense": {
+      "risk_level": "high",
+      "hazards": "Combustion smoke and particulate inhalation; fire/hot ash; fragrance/botanical sensitisation; unknown composition/contaminants.",
+      "preliminary_controls": "Avoid inhaling smoke; use ventilated area and stable fire-resistant holder; keep away from children, pets and combustibles; document ingredient traceability; no therapeutic claims.",
+      "regulatory_and_documentary_checks": "Check chemical classification and labelling for composition/use; supplier SDS and local fire/consumer safety requirements; assess indoor-air exposure.",
+      "release_gate": "No health benefit or safety claims based solely on traditional use; burn tests and exposure review required.",
+      "status": "preliminary_research_only",
+      "professional_review_required": true
+    },
+    "recycling": {
+      "risk_level": "medium",
+      "hazards": "Contamination, mould, sharp edges, broken glass, unknown coatings/preservatives, dust, residues from former contents and unsafe structural reuse.",
+      "preliminary_controls": "Reject materials of unknown hazardous origin; clean and inspect; eye/hand protection for cutting; dust controls matched to material; avoid food-contact reuse unless suitability established.",
+      "regulatory_and_documentary_checks": "Waste/material origin and local waste rules; SDS for coatings/adhesives/paints; intended-use rules for structural or food-contact products.",
+      "release_gate": "Do not reuse unknown chemical containers for food, skin or heat.",
+      "status": "preliminary_research_only",
+      "professional_review_required": true
+    },
+    "textile": {
+      "risk_level": "medium",
+      "hazards": "Needle puncture, cutting injuries, machine entanglement, repetitive strain, dyes/finishes and iron heat.",
+      "preliminary_controls": "Needle guards where fitted; isolate power for needle changes/adjustments; good lighting/posture; safe scissor storage; review dye/finish SDS and ventilation; inspect guards/cables.",
+      "regulatory_and_documentary_checks": "Machine manual and risk assessment; HSE sewing-machine guidance as reference; chemical handling requirements for dyes/finishes.",
+      "release_gate": "Test seams, washfastness, colour transfer and load claims on exact materials/construction.",
+      "status": "preliminary_research_only",
+      "professional_review_required": true
+    },
+    "resins": {
+      "risk_level": "high",
+      "hazards": "Uncured epoxy skin contact and sensitisation; eye splash; inhalation with sprays/volatile components; exotherm; sanding dust; waste hazards.",
+      "preliminary_controls": "Use exact SDS/TDS; separate mixing area; compatible gloves/eye protection as SDS specifies; respiratory protection only per hazard assessment/product instructions; avoid skin contact and uncontrolled sanding dust.",
+      "regulatory_and_documentary_checks": "Exact market/SKU SDS for each component and TDS revision; document mix ratio, pot life, maximum pour depth, cure and waste instructions; REACH/CLP and workplace exposure duties; source sections/pages; named reviewer and residual-risk record.",
+      "release_gate": "Blocked: exact SKU/component A+B SDS and TDS, task-based exposure/control review by competent chemical-safety or occupational-hygiene reviewer, and project-specific cure/exotherm/dust evidence where relevant. No generic PPE, ratio or cure claims. See docs/BATCH_07_SAFETY_DOSSIERS_TRANCHE_02.md.",
+      "status": "preliminary_research_only",
+      "professional_review_required": true
+    },
+    "miniatures": {
+      "risk_level": "medium",
+      "hazards": "Solvent/adhesive vapours, paint aerosols, fine sanding dust, blades, hot tools and small parts.",
+      "preliminary_controls": "Use low-dust methods; ventilate per SDS; eye protection for cutting; blade control; no spraying without assessed controls; keep small parts away from children/pets.",
+      "regulatory_and_documentary_checks": "SDS for paints, adhesives, fillers and solvents; CLP labelling; age/intended-use requirements for finished products.",
+      "release_gate": "No child-safe/toy claims without applicable conformity assessment/testing.",
+      "status": "preliminary_research_only",
+      "professional_review_required": true
+    },
+    "decor": {
+      "risk_level": "medium",
+      "hazards": "Wood/plaster dust, sharp tools, hot glue, spray paints/adhesives, load-bearing fixtures and combustible decor.",
+      "preliminary_controls": "Select controls per material/SDS; eye protection for cutting/sanding; ventilate spray/adhesive work; verify anchors/load ratings; separate heat sources from combustible decor.",
+      "regulatory_and_documentary_checks": "SDS for paints, adhesives, sealants and fillers; product safety requirements depend on use and market.",
+      "release_gate": "No load-bearing, flame-retardant or food-contact claims without evidence.",
+      "status": "preliminary_research_only",
+      "professional_review_required": true
+    }
+  }
+}

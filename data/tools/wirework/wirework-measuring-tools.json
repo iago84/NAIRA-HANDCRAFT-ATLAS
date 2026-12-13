@@ -1,0 +1,54 @@
+{
+  "id": "wirework-measuring-tools",
+  "record_type": "tool",
+  "title": {
+    "es": "Regla y calibre",
+    "en": "Ruler and caliper"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "rio-wire-guide",
+      "title": "Guide to Buying Jewelry Wire",
+      "creator": "Rio Grande",
+      "url": "https://www.riogrande.com/knowledge-hub/articles/guide-to-buying-jewelry-wire-from-rio-grande",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Regla para longitudes y calibre para diámetros; no comprimas alambre blando.",
+    "en": "Ruler for lengths and caliper for diameters; do not compress soft wire."
+  },
+  "tool_category": "forming",
+  "content": {
+    "selection": {
+      "es": "Regla para longitudes y calibre para diámetros; no comprimas alambre blando.",
+      "en": "Ruler for lengths and caliper for diameters; do not compress soft wire."
+    },
+    "maintenance": {
+      "es": "Inspecciona alineación y superficies; limpia y almacena en seco.",
+      "en": "Inspect alignment and surfaces; clean and store dry."
+    },
+    "safety": {
+      "es": "Usa solo para la función y capacidad indicada por el fabricante.",
+      "en": "Use only for the function and capacity specified by the manufacturer."
+    }
+  }
+}

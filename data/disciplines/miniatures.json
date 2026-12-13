@@ -1,0 +1,89 @@
+{
+  "id": "discipline-miniatures",
+  "record_type": "discipline",
+  "title": {
+    "es": "Miniaturas y modelismo",
+    "en": "Miniatures and scale modelling"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "medium",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Piezas a escala, escenas, figuras y dioramas.",
+    "en": "Scale pieces, scenes, figures and dioramas."
+  },
+  "content": {
+    "subtopics": [
+      {
+        "es": "escalas",
+        "en": "escalas"
+      },
+      {
+        "es": "proporciones",
+        "en": "proporciones"
+      },
+      {
+        "es": "kits",
+        "en": "kits"
+      },
+      {
+        "es": "estructuras",
+        "en": "estructuras"
+      },
+      {
+        "es": "escultura",
+        "en": "escultura"
+      },
+      {
+        "es": "dioramas",
+        "en": "dioramas"
+      },
+      {
+        "es": "escenografía",
+        "en": "escenografía"
+      },
+      {
+        "es": "terreno",
+        "en": "terreno"
+      },
+      {
+        "es": "vegetación",
+        "en": "vegetación"
+      },
+      {
+        "es": "pintura",
+        "en": "pintura"
+      },
+      {
+        "es": "weathering",
+        "en": "weathering"
+      },
+      {
+        "es": "iluminación",
+        "en": "iluminación"
+      },
+      {
+        "es": "adhesivos",
+        "en": "adhesivos"
+      }
+    ],
+    "research_queue": {
+      "es": "Investigar materiales, herramientas, técnicas, proveedores, tutoriales ES/EN, seguridad, normativa y proyectos originales.",
+      "en": "Research materials, tools, techniques, suppliers, ES/EN tutorials, safety, regulation and original projects."
+    },
+    "validation_gates": {
+      "es": "No marcar técnicas como probadas sin prototipo documentado; productos cosméticos, químicos o de combustión requieren revisión especializada y legal antes de comercializarse.",
+      "en": "Do not mark techniques tested without documented prototypes; cosmetic, chemical or combustion products require specialist and legal review before sale."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "discipline-soap",
+  "record_type": "discipline",
+  "title": {
+    "es": "Jabones artesanales",
+    "en": "Handmade soap"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "high",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Jabones decorativos y procesos de fabricación con bases preparadas o álcalis.",
+    "en": "Decorative soaps and processes using prepared bases or alkalis."
+  },
+  "content": {
+    "subtopics": [
+      {
+        "es": "melt and pour",
+        "en": "melt and pour"
+      },
+      {
+        "es": "proceso en frío",
+        "en": "proceso en frío"
+      },
+      {
+        "es": "proceso en caliente",
+        "en": "proceso en caliente"
+      },
+      {
+        "es": "saponificación",
+        "en": "saponificación"
+      },
+      {
+        "es": "aceites",
+        "en": "aceites"
+      },
+      {
+        "es": "álcalis",
+        "en": "álcalis"
+      },
+      {
+        "es": "aditivos",
+        "en": "aditivos"
+      },
+      {
+        "es": "arcillas",
+        "en": "arcillas"
+      },
+      {
+        "es": "colorantes",
+        "en": "colorantes"
+      },
+      {
+        "es": "fragancias",
+        "en": "fragancias"
+      },
+      {
+        "es": "curado",
+        "en": "curado"
+      },
+      {
+        "es": "control de calidad",
+        "en": "control de calidad"
+      },
+      {
+        "es": "CPNP",
+        "en": "CPNP"
+      }
+    ],
+    "research_queue": {
+      "es": "Investigar materiales, herramientas, técnicas, proveedores, tutoriales ES/EN, seguridad, normativa y proyectos originales.",
+      "en": "Research materials, tools, techniques, suppliers, ES/EN tutorials, safety, regulation and original projects."
+    },
+    "validation_gates": {
+      "es": "No marcar técnicas como probadas sin prototipo documentado; productos cosméticos, químicos o de combustión requieren revisión especializada y legal antes de comercializarse.",
+      "en": "Do not mark techniques tested without documented prototypes; cosmetic, chemical or combustion products require specialist and legal review before sale."
+    }
+  }
+}

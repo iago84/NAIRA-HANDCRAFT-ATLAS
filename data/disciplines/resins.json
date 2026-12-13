@@ -1,0 +1,97 @@
+{
+  "id": "discipline-resins",
+  "record_type": "discipline",
+  "title": {
+    "es": "Resinas y fundición creativa",
+    "en": "Resins and creative casting"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "high",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Piezas con resinas, moldes, pigmentos y encapsulados.",
+    "en": "Objects made with resins, moulds, pigments and inclusions."
+  },
+  "content": {
+    "subtopics": [
+      {
+        "es": "epoxi",
+        "en": "epoxi"
+      },
+      {
+        "es": "UV",
+        "en": "UV"
+      },
+      {
+        "es": "siliconas",
+        "en": "siliconas"
+      },
+      {
+        "es": "moldes",
+        "en": "moldes"
+      },
+      {
+        "es": "pigmentos",
+        "en": "pigmentos"
+      },
+      {
+        "es": "cargas",
+        "en": "cargas"
+      },
+      {
+        "es": "encapsulado",
+        "en": "encapsulado"
+      },
+      {
+        "es": "capas",
+        "en": "capas"
+      },
+      {
+        "es": "burbujas",
+        "en": "burbujas"
+      },
+      {
+        "es": "mezcla",
+        "en": "mezcla"
+      },
+      {
+        "es": "curado",
+        "en": "curado"
+      },
+      {
+        "es": "lijado",
+        "en": "lijado"
+      },
+      {
+        "es": "SDS",
+        "en": "SDS"
+      },
+      {
+        "es": "sensibilización",
+        "en": "sensibilización"
+      },
+      {
+        "es": "residuos",
+        "en": "residuos"
+      }
+    ],
+    "research_queue": {
+      "es": "Investigar materiales, herramientas, técnicas, proveedores, tutoriales ES/EN, seguridad, normativa y proyectos originales.",
+      "en": "Research materials, tools, techniques, suppliers, ES/EN tutorials, safety, regulation and original projects."
+    },
+    "validation_gates": {
+      "es": "No marcar técnicas como probadas sin prototipo documentado; productos cosméticos, químicos o de combustión requieren revisión especializada y legal antes de comercializarse.",
+      "en": "Do not mark techniques tested without documented prototypes; cosmetic, chemical or combustion products require specialist and legal review before sale."
+    }
+  }
+}

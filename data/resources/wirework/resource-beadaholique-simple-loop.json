@@ -1,0 +1,49 @@
+{
+  "id": "resource-beadaholique-simple-loop",
+  "record_type": "resource",
+  "title": {
+    "es": "How to Create a Simple Wire Loop",
+    "en": "How to Create a Simple Wire Loop"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [
+    {
+      "id": "beadaholique-simple-loop-guide",
+      "title": "How to Create a Simple Wire Loop",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/blogs/techniques-guides/how-to-create-a-simple-wire-loop",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-12",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Guía escrita con fotografías y vídeo; útil para el primer ejercicio de lazo simple.",
+    "en": "Written guide with photos and video; useful for the first simple-loop exercise."
+  },
+  "resource_metadata": {
+    "creator": "Beadaholique",
+    "canonical_url": "https://beadaholique.com/blogs/techniques-guides/how-to-create-a-simple-wire-loop",
+    "language": "en",
+    "format": "article",
+    "skill_level": "beginner",
+    "embedding_status": "not_applicable",
+    "editorial_decision": "link_only",
+    "note": "Third-party resource. No reuse or redistribution permission inferred."
+  }
+}

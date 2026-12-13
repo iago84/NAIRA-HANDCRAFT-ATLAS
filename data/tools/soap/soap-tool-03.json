@@ -1,0 +1,80 @@
+{
+  "id": "soap-tool-03",
+  "record_type": "tool",
+  "title": {
+    "es": "Termómetro",
+    "en": "Thermometer"
+  },
+  "status": "research",
+  "evidence_level": "unverified",
+  "risk_level": "high",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "poisoncontrol-soapmaking",
+      "title": "Is it safe to make soap at home?",
+      "creator": "Poison Control",
+      "url": "https://www.poison.org/articles/is-it-safe-to-make-soap",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "eu-cosmetics-regulation-1223-2009",
+      "title": "Regulation (EC) No 1223/2009 on cosmetic products",
+      "creator": "European Union",
+      "url": "https://eur-lex.europa.eu/eli/reg/2009/1223/2024-04-04/eng",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Candidato de herramienta pendiente de verificación de variante, especificación y uso.",
+    "en": "tool candidate pending verification of variant, specification and use."
+  },
+  "content": {
+    "scope": {
+      "es": "Registro candidato para investigación técnica. Confirmar variante, composición, fabricante y uso previsto antes de recomendarlo.",
+      "en": "Candidate record for technical research. Confirm variant, composition, manufacturer and intended use before recommendation."
+    },
+    "selection": {
+      "es": "Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes.",
+      "en": "Verify manufacturer, reference/SKU, composition or specification, technical data sheet and SDS where applicable. Do not assume equivalence across brands or variants."
+    },
+    "application": {
+      "es": "La aplicación debe documentarse para la variante exacta. Este registro no constituye una instrucción validada ni una recomendación universal.",
+      "en": "Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation."
+    },
+    "safety": {
+      "es": "Evaluar riesgos de la tarea y del producto exacto. Consultar SDS/TDS y manual del fabricante; aplicar controles específicos.",
+      "en": "Assess hazards for the exact task and product. Consult SDS/TDS and manufacturer instructions; apply product-specific controls."
+    },
+    "research_status": "candidate_record_created_source_review_pending",
+    "verification_requirements": {
+      "es": "Registrar SKU y proveedor; extraer propiedades de la fuente primaria; verificar compatibilidades y límites; comprobar normativa/seguridad aplicable; revisión técnica bilingüe.",
+      "en": "Record SKU and supplier; extract properties from primary source; verify compatibility and limits; check applicable safety/regulatory requirements; bilingual technical review."
+    },
+    "not_claimed": {
+      "es": "No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización.",
+      "en": "Not claimed as tested, physically validated, safe for all uses, or commercially eligible."
+    }
+  },
+  "tool_category": "soap"
+}

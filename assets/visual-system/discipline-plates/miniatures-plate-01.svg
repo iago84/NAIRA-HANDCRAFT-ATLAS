@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="t d">
+<title id="t">Miniaturas / Miniatures — Diorama de escena sencilla</title><desc id="d">Diorama conceptual; escala, materiales y estabilidad pendientes de prototipo. Concept diorama; scale, materials and stability await prototyping.</desc>
+<rect width="1200" height="820" fill="#F7F4EE"/><rect x="42" y="42" width="1116" height="736" rx="24" fill="#FFFEFC" stroke="#D8D1C6" stroke-width="2"/>
+<rect x="42" y="42" width="14" height="736" rx="7" fill="#777C8A"/>
+<text x="88" y="100" font-family="Arial,sans-serif" font-size="18" letter-spacing="3" fill="#6D665E">NAIRA HANDCRAFT ATLAS · VISUAL PLATE 01</text>
+<text x="88" y="175" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#242321">Diorama de escena sencilla</text>
+<text x="90" y="215" font-family="Arial,sans-serif" font-size="23" fill="#6D665E">Simple scene diorama</text>
+<rect x="88" y="252" width="1024" height="390" rx="18" fill="#F1EEE8"/>
+<path d="M350 450 L600 330 L850 450 L600 520Z" fill="#AEB7A9" stroke="#626A61" stroke-width="7"/><path d="M420 430 V300 L520 250 L620 300 V390" fill="#D8C8A9" stroke="#777C8A" stroke-width="8"/><path d="M620 390 V270 L730 220 L820 270 V430" fill="#B8C5D0" stroke="#777C8A" stroke-width="8"/><path d="M470 330 H560 M680 310 H760" stroke="#777C8A" stroke-width="8"/>
+<rect x="88" y="674" width="340" height="48" rx="24" fill="#777C8A" opacity=".16"/>
+<text x="258" y="705" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#292724">CONCEPTO / NO PROBADO</text>
+<text x="455" y="692" font-family="Arial,sans-serif" font-size="16" fill="#38342F">Diorama conceptual; escala, materiales y estabilidad pendientes de prototipo.</text>
+<text x="455" y="718" font-family="Arial,sans-serif" font-size="15" fill="#6D665E">Concept diorama; scale, materials and stability await prototyping.</text>
+<path d="M88 744 H1112" stroke="#D8D1C6" stroke-width="2"/>
+<text x="88" y="765" font-family="Arial,sans-serif" font-size="13" fill="#6D665E">ES / EN · ORIGINAL VECTOR ART · NOT A TEST OR CERTIFICATION</text>
+<text x="1112" y="765" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#6D665E">PROJECT ID: miniatures-project-1</text></svg>

@@ -1,0 +1,93 @@
+{
+  "id": "discipline-masks",
+  "record_type": "discipline",
+  "title": {
+    "es": "Máscaras y decoración",
+    "en": "Masks and decorative masks"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "medium",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Máscaras artísticas, teatrales, festivas y decorativas.",
+    "en": "Artistic, theatrical, festive and decorative masks."
+  },
+  "content": {
+    "subtopics": [
+      {
+        "es": "papel maché",
+        "en": "papel maché"
+      },
+      {
+        "es": "cartón",
+        "en": "cartón"
+      },
+      {
+        "es": "pulpa",
+        "en": "pulpa"
+      },
+      {
+        "es": "EVA",
+        "en": "EVA"
+      },
+      {
+        "es": "termoconformado",
+        "en": "termoconformado"
+      },
+      {
+        "es": "máscaras venecianas",
+        "en": "máscaras venecianas"
+      },
+      {
+        "es": "cosplay",
+        "en": "cosplay"
+      },
+      {
+        "es": "moldes",
+        "en": "moldes"
+      },
+      {
+        "es": "relieves",
+        "en": "relieves"
+      },
+      {
+        "es": "pintura",
+        "en": "pintura"
+      },
+      {
+        "es": "correas",
+        "en": "correas"
+      },
+      {
+        "es": "ajuste",
+        "en": "ajuste"
+      },
+      {
+        "es": "visión",
+        "en": "visión"
+      },
+      {
+        "es": "respiración",
+        "en": "respiración"
+      }
+    ],
+    "research_queue": {
+      "es": "Investigar materiales, herramientas, técnicas, proveedores, tutoriales ES/EN, seguridad, normativa y proyectos originales.",
+      "en": "Research materials, tools, techniques, suppliers, ES/EN tutorials, safety, regulation and original projects."
+    },
+    "validation_gates": {
+      "es": "No marcar técnicas como probadas sin prototipo documentado; productos cosméticos, químicos o de combustión requieren revisión especializada y legal antes de comercializarse.",
+      "en": "Do not mark techniques tested without documented prototypes; cosmetic, chemical or combustion products require specialist and legal review before sale."
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "discipline-wirework",
+  "record_type": "discipline",
+  "title": {
+    "es": "Alambrismo y bisutería",
+    "en": "Wirework and jewellery"
+  },
+  "status": "idea",
+  "evidence_level": "unverified",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-12",
+  "updated_at": "2026-12-12",
+  "sources": [],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Joyería y objetos con alambre, cuentas y fornituras.",
+    "en": "Jewellery and objects made with wire, beads and findings."
+  },
+  "content": {
+    "subtopics": [
+      {
+        "es": "lazos",
+        "en": "lazos"
+      },
+      {
+        "es": "espirales",
+        "en": "espirales"
+      },
+      {
+        "es": "tejido de alambre",
+        "en": "tejido de alambre"
+      },
+      {
+        "es": "engastes",
+        "en": "engastes"
+      },
+      {
+        "es": "anillas",
+        "en": "anillas"
+      },
+      {
+        "es": "conectores",
+        "en": "conectores"
+      },
+      {
+        "es": "cierres",
+        "en": "cierres"
+      },
+      {
+        "es": "pendientes",
+        "en": "pendientes"
+      },
+      {
+        "es": "colgantes",
+        "en": "colgantes"
+      },
+      {
+        "es": "gargantillas",
+        "en": "gargantillas"
+      },
+      {
+        "es": "pulseras",
+        "en": "pulseras"
+      },
+      {
+        "es": "anillos",
+        "en": "anillos"
+      },
+      {
+        "es": "llaveros",
+        "en": "llaveros"
+      },
+      {
+        "es": "cuentas",
+        "en": "cuentas"
+      },
+      {
+        "es": "abalorios",
+        "en": "abalorios"
+      },
+      {
+        "es": "acabados",
+        "en": "acabados"
+      }
+    ],
+    "research_queue": {
+      "es": "Investigar materiales, herramientas, técnicas, proveedores, tutoriales ES/EN, seguridad, normativa y proyectos originales.",
+      "en": "Research materials, tools, techniques, suppliers, ES/EN tutorials, safety, regulation and original projects."
+    },
+    "validation_gates": {
+      "es": "No marcar técnicas como probadas sin prototipo documentado; productos cosméticos, químicos o de combustión requieren revisión especializada y legal antes de comercializarse.",
+      "en": "Do not mark techniques tested without documented prototypes; cosmetic, chemical or combustion products require specialist and legal review before sale."
+    }
+  }
+}

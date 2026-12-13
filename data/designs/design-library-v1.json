@@ -1,0 +1,2023 @@
+{
+  "generated_at": "2026-12-13",
+  "version": 1,
+  "disclaimer": "96 original NAIRA design briefs across 12 disciplines and 8 visual families. These are concepts, not finished patterns, prototypes, tested procedures or cleared commercial designs. Dimensions, BOM, safety and rights checks must be completed per project.",
+  "families": [
+    "geometric",
+    "organic",
+    "floral",
+    "fantasy",
+    "minimalist",
+    "gothic",
+    "oriental-inspired",
+    "contemporary"
+  ],
+  "disciplines": [
+    {
+      "id": "wirework",
+      "title": [
+        "Alambrismo y bisutería",
+        "Wirework and jewellery"
+      ]
+    },
+    {
+      "id": "cold-porcelain",
+      "title": [
+        "Porcelana fría y modelado",
+        "Cold porcelain and modelling"
+      ]
+    },
+    {
+      "id": "masks",
+      "title": [
+        "Máscaras y decoración",
+        "Masks and decorative art"
+      ]
+    },
+    {
+      "id": "candles",
+      "title": [
+        "Velas y wax melts",
+        "Candles and wax melts"
+      ]
+    },
+    {
+      "id": "soap",
+      "title": [
+        "Jabones artesanales",
+        "Handmade soap"
+      ]
+    },
+    {
+      "id": "perfumery",
+      "title": [
+        "Perfumería artesanal",
+        "Artisan perfumery"
+      ]
+    },
+    {
+      "id": "incense",
+      "title": [
+        "Inciensos y ambientación aromática",
+        "Incense and home fragrance"
+      ]
+    },
+    {
+      "id": "recycling",
+      "title": [
+        "Reciclaje y reutilización creativa",
+        "Creative upcycling and reuse"
+      ]
+    },
+    {
+      "id": "textile",
+      "title": [
+        "Textil, costura y fibras",
+        "Textiles, sewing and fibres"
+      ]
+    },
+    {
+      "id": "resins",
+      "title": [
+        "Resinas y fundición creativa",
+        "Resins and creative casting"
+      ]
+    },
+    {
+      "id": "miniatures",
+      "title": [
+        "Miniaturas y modelismo",
+        "Miniatures and scale modelling"
+      ]
+    },
+    {
+      "id": "decor",
+      "title": [
+        "Decoración y manualidades mixtas",
+        "Decor and mixed media"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "wirework-design-geometric",
+      "discipline": "wirework",
+      "title": {
+        "es": "Geometría modular",
+        "en": "Modular geometry"
+      },
+      "family": "geometric",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de alambrismo y bisutería basada en geometría modular. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original wirework and jewellery piece based on geometría modular. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "wirework-design-organic",
+      "discipline": "wirework",
+      "title": {
+        "es": "Botánica lineal",
+        "en": "Linear botanical"
+      },
+      "family": "organic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de alambrismo y bisutería basada en botánica lineal. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original wirework and jewellery piece based on botánica lineal. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "wirework-design-floral",
+      "discipline": "wirework",
+      "title": {
+        "es": "Flor de filigrana",
+        "en": "Filigree flower"
+      },
+      "family": "floral",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de alambrismo y bisutería basada en flor de filigrana. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original wirework and jewellery piece based on flor de filigrana. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "wirework-design-fantasy",
+      "discipline": "wirework",
+      "title": {
+        "es": "Talismán fantástico",
+        "en": "Fantasy talisman"
+      },
+      "family": "fantasy",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de alambrismo y bisutería basada en talismán fantástico. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original wirework and jewellery piece based on talismán fantástico. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "wirework-design-minimalist",
+      "discipline": "wirework",
+      "title": {
+        "es": "Minimalismo de una línea",
+        "en": "One-line minimalism"
+      },
+      "family": "minimalist",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de alambrismo y bisutería basada en minimalismo de una línea. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original wirework and jewellery piece based on minimalismo de una línea. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "wirework-design-gothic",
+      "discipline": "wirework",
+      "title": {
+        "es": "Gótico ornamental",
+        "en": "Ornamental gothic"
+      },
+      "family": "gothic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de alambrismo y bisutería basada en gótico ornamental. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original wirework and jewellery piece based on gótico ornamental. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "wirework-design-oriental-inspired",
+      "discipline": "wirework",
+      "title": {
+        "es": "Nudos y motivos orientales",
+        "en": "Knotted oriental-inspired motifs"
+      },
+      "family": "oriental-inspired",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de alambrismo y bisutería basada en nudos y motivos orientales. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original wirework and jewellery piece based on nudos y motivos orientales. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "wirework-design-contemporary",
+      "discipline": "wirework",
+      "title": {
+        "es": "Arquitectura contemporánea",
+        "en": "Contemporary architecture"
+      },
+      "family": "contemporary",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de alambrismo y bisutería basada en arquitectura contemporánea. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original wirework and jewellery piece based on arquitectura contemporánea. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "cold-porcelain-design-geometric",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Volúmenes geométricos",
+        "en": "Geometric volumes"
+      },
+      "family": "geometric",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de porcelana fría y modelado basada en volúmenes geométricos. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original cold porcelain and modelling piece based on volúmenes geométricos. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "cold-porcelain-design-organic",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Jardín orgánico",
+        "en": "Organic garden"
+      },
+      "family": "organic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de porcelana fría y modelado basada en jardín orgánico. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original cold porcelain and modelling piece based on jardín orgánico. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "cold-porcelain-design-floral",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Flores de estación",
+        "en": "Seasonal flowers"
+      },
+      "family": "floral",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de porcelana fría y modelado basada en flores de estación. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original cold porcelain and modelling piece based on flores de estación. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "cold-porcelain-design-fantasy",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Criaturas fantásticas",
+        "en": "Fantasy creatures"
+      },
+      "family": "fantasy",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de porcelana fría y modelado basada en criaturas fantásticas. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original cold porcelain and modelling piece based on criaturas fantásticas. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "cold-porcelain-design-minimalist",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Miniaturas minimalistas",
+        "en": "Minimalist miniatures"
+      },
+      "family": "minimalist",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de porcelana fría y modelado basada en miniaturas minimalistas. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original cold porcelain and modelling piece based on miniaturas minimalistas. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "cold-porcelain-design-gothic",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Relieves góticos",
+        "en": "Gothic reliefs"
+      },
+      "family": "gothic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de porcelana fría y modelado basada en relieves góticos. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original cold porcelain and modelling piece based on relieves góticos. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "cold-porcelain-design-oriental-inspired",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Motivos inspirados en ornamentación oriental",
+        "en": "Oriental-inspired ornamental motifs"
+      },
+      "family": "oriental-inspired",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de porcelana fría y modelado basada en motivos inspirados en ornamentación oriental. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original cold porcelain and modelling piece based on motivos inspirados en ornamentación oriental. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "cold-porcelain-design-contemporary",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Escultura contemporánea",
+        "en": "Contemporary sculpture"
+      },
+      "family": "contemporary",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de porcelana fría y modelado basada en escultura contemporánea. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original cold porcelain and modelling piece based on escultura contemporánea. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "masks-design-geometric",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara facetada",
+        "en": "Faceted mask"
+      },
+      "family": "geometric",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de máscaras y decoración basada en máscara facetada. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original masks and decorative art piece based on máscara facetada. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "masks-design-organic",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara biomórfica",
+        "en": "Biomorphic mask"
+      },
+      "family": "organic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de máscaras y decoración basada en máscara biomórfica. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original masks and decorative art piece based on máscara biomórfica. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "masks-design-floral",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara floral",
+        "en": "Floral mask"
+      },
+      "family": "floral",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de máscaras y decoración basada en máscara floral. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original masks and decorative art piece based on máscara floral. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "masks-design-fantasy",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara de criatura fantástica",
+        "en": "Fantasy creature mask"
+      },
+      "family": "fantasy",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de máscaras y decoración basada en máscara de criatura fantástica. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original masks and decorative art piece based on máscara de criatura fantástica. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "masks-design-minimalist",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara minimalista",
+        "en": "Minimalist mask"
+      },
+      "family": "minimalist",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de máscaras y decoración basada en máscara minimalista. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original masks and decorative art piece based on máscara minimalista. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "masks-design-gothic",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara gótica",
+        "en": "Gothic mask"
+      },
+      "family": "gothic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de máscaras y decoración basada en máscara gótica. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original masks and decorative art piece based on máscara gótica. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "masks-design-oriental-inspired",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara ornamental de inspiración oriental",
+        "en": "Oriental-inspired ornamental mask"
+      },
+      "family": "oriental-inspired",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de máscaras y decoración basada en máscara ornamental de inspiración oriental. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original masks and decorative art piece based on máscara ornamental de inspiración oriental. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "masks-design-contemporary",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara escénica contemporánea",
+        "en": "Contemporary stage mask"
+      },
+      "family": "contemporary",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de máscaras y decoración basada en máscara escénica contemporánea. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original masks and decorative art piece based on máscara escénica contemporánea. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "candles-design-geometric",
+      "discipline": "candles",
+      "title": {
+        "es": "Bloques geométricos sin combustión validada",
+        "en": "Geometric wax blocks (unwicked concept)"
+      },
+      "family": "geometric",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de velas y wax melts basada en bloques geométricos sin combustión validada. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original candles and wax melts piece based on bloques geométricos sin combustión validada. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "candles-design-organic",
+      "discipline": "candles",
+      "title": {
+        "es": "Texturas orgánicas de cera",
+        "en": "Organic wax textures"
+      },
+      "family": "organic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de velas y wax melts basada en texturas orgánicas de cera. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original candles and wax melts piece based on texturas orgánicas de cera. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "candles-design-floral",
+      "discipline": "candles",
+      "title": {
+        "es": "Relieves florales",
+        "en": "Floral reliefs"
+      },
+      "family": "floral",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de velas y wax melts basada en relieves florales. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original candles and wax melts piece based on relieves florales. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "candles-design-fantasy",
+      "discipline": "candles",
+      "title": {
+        "es": "Formas fantásticas decorativas",
+        "en": "Decorative fantasy forms"
+      },
+      "family": "fantasy",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de velas y wax melts basada en formas fantásticas decorativas. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original candles and wax melts piece based on formas fantásticas decorativas. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "candles-design-minimalist",
+      "discipline": "candles",
+      "title": {
+        "es": "Contenedor minimalista",
+        "en": "Minimalist container"
+      },
+      "family": "minimalist",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de velas y wax melts basada en contenedor minimalista. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original candles and wax melts piece based on contenedor minimalista. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "candles-design-gothic",
+      "discipline": "candles",
+      "title": {
+        "es": "Relieve gótico exterior",
+        "en": "Gothic exterior relief"
+      },
+      "family": "gothic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de velas y wax melts basada en relieve gótico exterior. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original candles and wax melts piece based on relieve gótico exterior. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "candles-design-oriental-inspired",
+      "discipline": "candles",
+      "title": {
+        "es": "Ornamento inspirado en patrones orientales",
+        "en": "Oriental-inspired ornamental pattern"
+      },
+      "family": "oriental-inspired",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de velas y wax melts basada en ornamento inspirado en patrones orientales. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original candles and wax melts piece based on ornamento inspirado en patrones orientales. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "candles-design-contemporary",
+      "discipline": "candles",
+      "title": {
+        "es": "Vela escultórica contemporánea",
+        "en": "Contemporary sculptural candle"
+      },
+      "family": "contemporary",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de velas y wax melts basada en vela escultórica contemporánea. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original candles and wax melts piece based on vela escultórica contemporánea. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "soap-design-geometric",
+      "discipline": "soap",
+      "title": {
+        "es": "Moldes geométricos conceptuales",
+        "en": "Conceptual geometric moulds"
+      },
+      "family": "geometric",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de jabones artesanales basada en moldes geométricos conceptuales. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original handmade soap piece based on moldes geométricos conceptuales. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "soap-design-organic",
+      "discipline": "soap",
+      "title": {
+        "es": "Paleta mineral/orgánica",
+        "en": "Organic/mineral palette"
+      },
+      "family": "organic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de jabones artesanales basada en paleta mineral/orgánica. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original handmade soap piece based on paleta mineral/orgánica. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "soap-design-floral",
+      "discipline": "soap",
+      "title": {
+        "es": "Capas florales decorativas",
+        "en": "Decorative floral layers"
+      },
+      "family": "floral",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de jabones artesanales basada en capas florales decorativas. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original handmade soap piece based on capas florales decorativas. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "soap-design-fantasy",
+      "discipline": "soap",
+      "title": {
+        "es": "Mármol fantástico",
+        "en": "Fantasy marble effect"
+      },
+      "family": "fantasy",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de jabones artesanales basada en mármol fantástico. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original handmade soap piece based on mármol fantástico. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "soap-design-minimalist",
+      "discipline": "soap",
+      "title": {
+        "es": "Bloques minimalistas",
+        "en": "Minimalist blocks"
+      },
+      "family": "minimalist",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de jabones artesanales basada en bloques minimalistas. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original handmade soap piece based on bloques minimalistas. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "soap-design-gothic",
+      "discipline": "soap",
+      "title": {
+        "es": "Relieve gótico",
+        "en": "Gothic relief"
+      },
+      "family": "gothic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de jabones artesanales basada en relieve gótico. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original handmade soap piece based on relieve gótico. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "soap-design-oriental-inspired",
+      "discipline": "soap",
+      "title": {
+        "es": "Patrón ornamental oriental",
+        "en": "Oriental-inspired ornamental pattern"
+      },
+      "family": "oriental-inspired",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de jabones artesanales basada en patrón ornamental oriental. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original handmade soap piece based on patrón ornamental oriental. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "soap-design-contemporary",
+      "discipline": "soap",
+      "title": {
+        "es": "Diseño contemporáneo por capas",
+        "en": "Contemporary layered design"
+      },
+      "family": "contemporary",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de jabones artesanales basada en diseño contemporáneo por capas. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original handmade soap piece based on diseño contemporáneo por capas. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "perfumery-design-geometric",
+      "discipline": "perfumery",
+      "title": {
+        "es": "Arquitectura geométrica de frasco",
+        "en": "Geometric bottle architecture"
+      },
+      "family": "geometric",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de perfumería artesanal basada en arquitectura geométrica de frasco. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original artisan perfumery piece based on arquitectura geométrica de frasco. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "perfumery-design-organic",
+      "discipline": "perfumery",
+      "title": {
+        "es": "Narrativa olfativa orgánica",
+        "en": "Organic olfactory narrative"
+      },
+      "family": "organic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de perfumería artesanal basada en narrativa olfativa orgánica. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original artisan perfumery piece based on narrativa olfativa orgánica. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "perfumery-design-floral",
+      "discipline": "perfumery",
+      "title": {
+        "es": "Colección botánica",
+        "en": "Botanical collection"
+      },
+      "family": "floral",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de perfumería artesanal basada en colección botánica. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original artisan perfumery piece based on colección botánica. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "perfumery-design-fantasy",
+      "discipline": "perfumery",
+      "title": {
+        "es": "Acorde conceptual fantástico",
+        "en": "Conceptual fantasy accord"
+      },
+      "family": "fantasy",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de perfumería artesanal basada en acorde conceptual fantástico. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original artisan perfumery piece based on acorde conceptual fantástico. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "perfumery-design-minimalist",
+      "discipline": "perfumery",
+      "title": {
+        "es": "Etiqueta minimalista",
+        "en": "Minimalist label"
+      },
+      "family": "minimalist",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de perfumería artesanal basada en etiqueta minimalista. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original artisan perfumery piece based on etiqueta minimalista. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "perfumery-design-gothic",
+      "discipline": "perfumery",
+      "title": {
+        "es": "Colección nocturna gótica",
+        "en": "Gothic nocturne collection"
+      },
+      "family": "gothic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de perfumería artesanal basada en colección nocturna gótica. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original artisan perfumery piece based on colección nocturna gótica. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "perfumery-design-oriental-inspired",
+      "discipline": "perfumery",
+      "title": {
+        "es": "Colección inspirada en jardines orientales",
+        "en": "Oriental-inspired garden collection"
+      },
+      "family": "oriental-inspired",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de perfumería artesanal basada en colección inspirada en jardines orientales. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original artisan perfumery piece based on colección inspirada en jardines orientales. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "perfumery-design-contemporary",
+      "discipline": "perfumery",
+      "title": {
+        "es": "Línea contemporánea",
+        "en": "Contemporary line"
+      },
+      "family": "contemporary",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de perfumería artesanal basada en línea contemporánea. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original artisan perfumery piece based on línea contemporánea. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "incense-design-geometric",
+      "discipline": "incense",
+      "title": {
+        "es": "Soporte geométrico no combustible",
+        "en": "Non-combustion geometric holder"
+      },
+      "family": "geometric",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de inciensos y ambientación aromática basada en soporte geométrico no combustible. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original incense and home fragrance piece based on soporte geométrico no combustible. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "incense-design-organic",
+      "discipline": "incense",
+      "title": {
+        "es": "Formas orgánicas de soporte",
+        "en": "Organic holder forms"
+      },
+      "family": "organic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de inciensos y ambientación aromática basada en formas orgánicas de soporte. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original incense and home fragrance piece based on formas orgánicas de soporte. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "incense-design-floral",
+      "discipline": "incense",
+      "title": {
+        "es": "Quemador floral con prueba térmica pendiente",
+        "en": "Floral holder (thermal testing pending)"
+      },
+      "family": "floral",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de inciensos y ambientación aromática basada en quemador floral con prueba térmica pendiente. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original incense and home fragrance piece based on quemador floral con prueba térmica pendiente. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "incense-design-fantasy",
+      "discipline": "incense",
+      "title": {
+        "es": "Porta-incienso fantástico",
+        "en": "Fantasy incense holder"
+      },
+      "family": "fantasy",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de inciensos y ambientación aromática basada en porta-incienso fantástico. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original incense and home fragrance piece based on porta-incienso fantástico. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "incense-design-minimalist",
+      "discipline": "incense",
+      "title": {
+        "es": "Soporte minimalista",
+        "en": "Minimalist holder"
+      },
+      "family": "minimalist",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de inciensos y ambientación aromática basada en soporte minimalista. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original incense and home fragrance piece based on soporte minimalista. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "incense-design-gothic",
+      "discipline": "incense",
+      "title": {
+        "es": "Quemador gótico con prueba térmica pendiente",
+        "en": "Gothic burner (thermal testing pending)"
+      },
+      "family": "gothic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de inciensos y ambientación aromática basada en quemador gótico con prueba térmica pendiente. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original incense and home fragrance piece based on quemador gótico con prueba térmica pendiente. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "incense-design-oriental-inspired",
+      "discipline": "incense",
+      "title": {
+        "es": "Quemador ornamental oriental",
+        "en": "Oriental-inspired ornamental burner"
+      },
+      "family": "oriental-inspired",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de inciensos y ambientación aromática basada en quemador ornamental oriental. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original incense and home fragrance piece based on quemador ornamental oriental. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "incense-design-contemporary",
+      "discipline": "incense",
+      "title": {
+        "es": "Objeto aromático contemporáneo",
+        "en": "Contemporary aromatic object"
+      },
+      "family": "contemporary",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de inciensos y ambientación aromática basada en objeto aromático contemporáneo. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original incense and home fragrance piece based on objeto aromático contemporáneo. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "recycling-design-geometric",
+      "discipline": "recycling",
+      "title": {
+        "es": "Mosaico geométrico",
+        "en": "Geometric mosaic"
+      },
+      "family": "geometric",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de reciclaje y reutilización creativa basada en mosaico geométrico. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original creative upcycling and reuse piece based on mosaico geométrico. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "recycling-design-organic",
+      "discipline": "recycling",
+      "title": {
+        "es": "Escultura orgánica recuperada",
+        "en": "Recovered organic sculpture"
+      },
+      "family": "organic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de reciclaje y reutilización creativa basada en escultura orgánica recuperada. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original creative upcycling and reuse piece based on escultura orgánica recuperada. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "recycling-design-floral",
+      "discipline": "recycling",
+      "title": {
+        "es": "Flores de materiales recuperados",
+        "en": "Flowers from reclaimed materials"
+      },
+      "family": "floral",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de reciclaje y reutilización creativa basada en flores de materiales recuperados. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original creative upcycling and reuse piece based on flores de materiales recuperados. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "recycling-design-fantasy",
+      "discipline": "recycling",
+      "title": {
+        "es": "Criatura ensamblada",
+        "en": "Assembled creature"
+      },
+      "family": "fantasy",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de reciclaje y reutilización creativa basada en criatura ensamblada. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original creative upcycling and reuse piece based on criatura ensamblada. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "recycling-design-minimalist",
+      "discipline": "recycling",
+      "title": {
+        "es": "Objeto minimalista de reutilización",
+        "en": "Minimalist reuse object"
+      },
+      "family": "minimalist",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de reciclaje y reutilización creativa basada en objeto minimalista de reutilización. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original creative upcycling and reuse piece based on objeto minimalista de reutilización. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "recycling-design-gothic",
+      "discipline": "recycling",
+      "title": {
+        "es": "Relieve gótico reciclado",
+        "en": "Recycled gothic relief"
+      },
+      "family": "gothic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de reciclaje y reutilización creativa basada en relieve gótico reciclado. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original creative upcycling and reuse piece based on relieve gótico reciclado. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "recycling-design-oriental-inspired",
+      "discipline": "recycling",
+      "title": {
+        "es": "Panel ornamental modular",
+        "en": "Modular ornamental panel"
+      },
+      "family": "oriental-inspired",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de reciclaje y reutilización creativa basada en panel ornamental modular. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original creative upcycling and reuse piece based on panel ornamental modular. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "recycling-design-contemporary",
+      "discipline": "recycling",
+      "title": {
+        "es": "Mobiliario/objeto contemporáneo no estructural",
+        "en": "Non-structural contemporary object/furnishing"
+      },
+      "family": "contemporary",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de reciclaje y reutilización creativa basada en mobiliario/objeto contemporáneo no estructural. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original creative upcycling and reuse piece based on mobiliario/objeto contemporáneo no estructural. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "textile-design-geometric",
+      "discipline": "textile",
+      "title": {
+        "es": "Patchwork geométrico",
+        "en": "Geometric patchwork"
+      },
+      "family": "geometric",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de textil, costura y fibras basada en patchwork geométrico. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original textiles, sewing and fibres piece based on patchwork geométrico. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "textile-design-organic",
+      "discipline": "textile",
+      "title": {
+        "es": "Bordado botánico",
+        "en": "Botanical embroidery"
+      },
+      "family": "organic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de textil, costura y fibras basada en bordado botánico. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original textiles, sewing and fibres piece based on bordado botánico. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "textile-design-floral",
+      "discipline": "textile",
+      "title": {
+        "es": "Aplicación floral",
+        "en": "Floral appliqué"
+      },
+      "family": "floral",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de textil, costura y fibras basada en aplicación floral. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original textiles, sewing and fibres piece based on aplicación floral. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "textile-design-fantasy",
+      "discipline": "textile",
+      "title": {
+        "es": "Amigurumi/figura fantástica",
+        "en": "Amigurumi/fantasy figure"
+      },
+      "family": "fantasy",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de textil, costura y fibras basada en amigurumi/figura fantástica. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original textiles, sewing and fibres piece based on amigurumi/figura fantástica. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "textile-design-minimalist",
+      "discipline": "textile",
+      "title": {
+        "es": "Accesorio minimalista",
+        "en": "Minimalist accessory"
+      },
+      "family": "minimalist",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de textil, costura y fibras basada en accesorio minimalista. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original textiles, sewing and fibres piece based on accesorio minimalista. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "textile-design-gothic",
+      "discipline": "textile",
+      "title": {
+        "es": "Textil gótico",
+        "en": "Gothic textile"
+      },
+      "family": "gothic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de textil, costura y fibras basada en textil gótico. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original textiles, sewing and fibres piece based on textil gótico. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "textile-design-oriental-inspired",
+      "discipline": "textile",
+      "title": {
+        "es": "Bordado ornamental oriental",
+        "en": "Oriental-inspired ornamental embroidery"
+      },
+      "family": "oriental-inspired",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de textil, costura y fibras basada en bordado ornamental oriental. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original textiles, sewing and fibres piece based on bordado ornamental oriental. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "textile-design-contemporary",
+      "discipline": "textile",
+      "title": {
+        "es": "Accesorio contemporáneo modular",
+        "en": "Contemporary modular accessory"
+      },
+      "family": "contemporary",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de textil, costura y fibras basada en accesorio contemporáneo modular. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original textiles, sewing and fibres piece based on accesorio contemporáneo modular. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "resins-design-geometric",
+      "discipline": "resins",
+      "title": {
+        "es": "Inclusión geométrica conceptual",
+        "en": "Conceptual geometric inclusion"
+      },
+      "family": "geometric",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de resinas y fundición creativa basada en inclusión geométrica conceptual. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original resins and creative casting piece based on inclusión geométrica conceptual. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "resins-design-organic",
+      "discipline": "resins",
+      "title": {
+        "es": "Encapsulado botánico decorativo",
+        "en": "Decorative botanical encapsulation"
+      },
+      "family": "organic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de resinas y fundición creativa basada en encapsulado botánico decorativo. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original resins and creative casting piece based on encapsulado botánico decorativo. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "resins-design-floral",
+      "discipline": "resins",
+      "title": {
+        "es": "Relieve floral en molde",
+        "en": "Floral mould relief"
+      },
+      "family": "floral",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de resinas y fundición creativa basada en relieve floral en molde. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original resins and creative casting piece based on relieve floral en molde. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "resins-design-fantasy",
+      "discipline": "resins",
+      "title": {
+        "es": "Objeto fantástico encapsulado",
+        "en": "Encapsulated fantasy object"
+      },
+      "family": "fantasy",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de resinas y fundición creativa basada en objeto fantástico encapsulado. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original resins and creative casting piece based on objeto fantástico encapsulado. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "resins-design-minimalist",
+      "discipline": "resins",
+      "title": {
+        "es": "Pieza minimalista de muestra",
+        "en": "Minimalist sample piece"
+      },
+      "family": "minimalist",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de resinas y fundición creativa basada en pieza minimalista de muestra. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original resins and creative casting piece based on pieza minimalista de muestra. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "resins-design-gothic",
+      "discipline": "resins",
+      "title": {
+        "es": "Relieve gótico",
+        "en": "Gothic relief"
+      },
+      "family": "gothic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de resinas y fundición creativa basada en relieve gótico. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original resins and creative casting piece based on relieve gótico. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "resins-design-oriental-inspired",
+      "discipline": "resins",
+      "title": {
+        "es": "Patrón ornamental oriental",
+        "en": "Oriental-inspired ornamental pattern"
+      },
+      "family": "oriental-inspired",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de resinas y fundición creativa basada en patrón ornamental oriental. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original resins and creative casting piece based on patrón ornamental oriental. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "resins-design-contemporary",
+      "discipline": "resins",
+      "title": {
+        "es": "Panel contemporáneo de resina",
+        "en": "Contemporary resin panel"
+      },
+      "family": "contemporary",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de resinas y fundición creativa basada en panel contemporáneo de resina. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original resins and creative casting piece based on panel contemporáneo de resina. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "miniatures-design-geometric",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Diorama geométrico",
+        "en": "Geometric diorama"
+      },
+      "family": "geometric",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de miniaturas y modelismo basada en diorama geométrico. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original miniatures and scale modelling piece based on diorama geométrico. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "miniatures-design-organic",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Paisaje orgánico",
+        "en": "Organic landscape"
+      },
+      "family": "organic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de miniaturas y modelismo basada en paisaje orgánico. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original miniatures and scale modelling piece based on paisaje orgánico. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "miniatures-design-floral",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Jardín en miniatura",
+        "en": "Miniature garden"
+      },
+      "family": "floral",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de miniaturas y modelismo basada en jardín en miniatura. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original miniatures and scale modelling piece based on jardín en miniatura. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "miniatures-design-fantasy",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Escena fantástica",
+        "en": "Fantasy scene"
+      },
+      "family": "fantasy",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de miniaturas y modelismo basada en escena fantástica. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original miniatures and scale modelling piece based on escena fantástica. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "miniatures-design-minimalist",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Escena minimalista",
+        "en": "Minimalist scene"
+      },
+      "family": "minimalist",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de miniaturas y modelismo basada en escena minimalista. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original miniatures and scale modelling piece based on escena minimalista. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "miniatures-design-gothic",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Arquitectura gótica en escala",
+        "en": "Scale gothic architecture"
+      },
+      "family": "gothic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de miniaturas y modelismo basada en arquitectura gótica en escala. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original miniatures and scale modelling piece based on arquitectura gótica en escala. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "miniatures-design-oriental-inspired",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Patio ornamental oriental",
+        "en": "Oriental-inspired ornamental courtyard"
+      },
+      "family": "oriental-inspired",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de miniaturas y modelismo basada en patio ornamental oriental. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original miniatures and scale modelling piece based on patio ornamental oriental. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "miniatures-design-contemporary",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Interior contemporáneo a escala",
+        "en": "Contemporary scale interior"
+      },
+      "family": "contemporary",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de miniaturas y modelismo basada en interior contemporáneo a escala. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original miniatures and scale modelling piece based on interior contemporáneo a escala. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "decor-design-geometric",
+      "discipline": "decor",
+      "title": {
+        "es": "Composición geométrica mural",
+        "en": "Geometric wall composition"
+      },
+      "family": "geometric",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de decoración y manualidades mixtas basada en composición geométrica mural. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original decor and mixed media piece based on composición geométrica mural. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "decor-design-organic",
+      "discipline": "decor",
+      "title": {
+        "es": "Composición orgánica natural",
+        "en": "Natural organic composition"
+      },
+      "family": "organic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de decoración y manualidades mixtas basada en composición orgánica natural. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original decor and mixed media piece based on composición orgánica natural. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "decor-design-floral",
+      "discipline": "decor",
+      "title": {
+        "es": "Guirnalda floral",
+        "en": "Floral garland"
+      },
+      "family": "floral",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de decoración y manualidades mixtas basada en guirnalda floral. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original decor and mixed media piece based on guirnalda floral. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "decor-design-fantasy",
+      "discipline": "decor",
+      "title": {
+        "es": "Objeto fantástico decorativo",
+        "en": "Fantasy decorative object"
+      },
+      "family": "fantasy",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de decoración y manualidades mixtas basada en objeto fantástico decorativo. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original decor and mixed media piece based on objeto fantástico decorativo. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "decor-design-minimalist",
+      "discipline": "decor",
+      "title": {
+        "es": "Composición minimalista",
+        "en": "Minimalist composition"
+      },
+      "family": "minimalist",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de decoración y manualidades mixtas basada en composición minimalista. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original decor and mixed media piece based on composición minimalista. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "decor-design-gothic",
+      "discipline": "decor",
+      "title": {
+        "es": "Decoración gótica",
+        "en": "Gothic decoration"
+      },
+      "family": "gothic",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de decoración y manualidades mixtas basada en decoración gótica. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original decor and mixed media piece based on decoración gótica. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "advanced",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "decor-design-oriental-inspired",
+      "discipline": "decor",
+      "title": {
+        "es": "Panel ornamental oriental",
+        "en": "Oriental-inspired ornamental panel"
+      },
+      "family": "oriental-inspired",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de decoración y manualidades mixtas basada en panel ornamental oriental. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original decor and mixed media piece based on panel ornamental oriental. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "decor-design-contemporary",
+      "discipline": "decor",
+      "title": {
+        "es": "Centro contemporáneo modular",
+        "en": "Contemporary modular centrepiece"
+      },
+      "family": "contemporary",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "NAIRA concept brief; not copied from a third-party pattern. Conduct similarity and rights review before publication.",
+      "design_brief": {
+        "es": "Desarrollar una pieza original de decoración y manualidades mixtas basada en centro contemporáneo modular. Definir silueta, proporciones, repetición, uniones y acabado mediante bocetos propios.",
+        "en": "Develop an original decor and mixed media piece based on centro contemporáneo modular. Define silhouette, proportions, repetition, joins and finish through original sketches."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "discipline_and_product_specific_review_required"
+    }
+  ]
+}
