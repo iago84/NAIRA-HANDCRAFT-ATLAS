@@ -12,7 +12,7 @@ DISCIPLINES = {
 
 def text_value(value: Any) -> str:
     if isinstance(value, dict):
-        return " ".join(str(v) for v in value.values() if isinstance(v, (str, int, float)))
+        return " ".join(text_value(v) for v in value.values())
     if isinstance(value, list):
         return " ".join(text_value(item) for item in value)
     if isinstance(value, (str, int, float)):
