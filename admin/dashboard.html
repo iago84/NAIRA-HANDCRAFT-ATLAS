@@ -141,8 +141,8 @@ main{padding:24px 6%;max-width:1600px;margin:0 auto}
 
 <script>
 const ADMIN_PASSWORD_HASH = "5e884898da28047151d0e52f8d85c210"; // sha256 de "password" (solo ejemplo, cámbialo)
-const REGISTRY_URL="data/curation-registry.json";
-const SOURCES_URL="data/resources/shared-sources.json";
+const REGISTRY_URL="../data/curation-registry.json";
+const SOURCES_URL="../data/resources/shared-sources.json";
 let registry=null, sourcesById={}, sourcesByDiscipline={};
 let currentUser=null;
 const DISCIPLINES=["wirework","cold-porcelain","masks","candles","soap","perfumery","incense","recycling","textile","resins","miniatures","decor"];
@@ -294,7 +294,7 @@ function exportRegistry(){registry.generated_at=new Date().toISOString().slice(0
 function exportDiscipline(discipline){const d=registry.disciplines.find(x=>x.discipline===discipline);const blob=new Blob([JSON.stringify(d,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=`curation-${discipline}.json`;a.click();URL.revokeObjectURL(url);}
 
 function showToast(msg){const t=el("toast");t.textContent=msg;t.style.display="block";setTimeout(()=>t.style.display="none",2500);}
-function esc(s){return String(s??="").replace(/[&<>"']/g,c=>({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function esc(s){if(s==null)return"";return String(s).replace(/[&<>"']/g,c=>({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 
 load();
 </script></body></html>
