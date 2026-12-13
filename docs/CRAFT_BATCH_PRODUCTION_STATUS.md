@@ -133,3 +133,8 @@ GitHub Actions run #83 on commit `2a53e9e14db12e46d1f783504d682b5f43da765c` comp
 ## Batch 10 — prototype validation, Tranche 01 — 2026-12-13
 
 Prepared 18 practical prototype protocols across wirework, cold porcelain/identified air-dry modelling clay, decorative masks, recycling, textile and miniatures. Added the machine-readable register at `data/prototype-validation/batch-10-tranche-01.json`, its dedicated JSON Schema, and CI aggregate validation/test coverage. Each protocol carries the existing bilingual steps, material-selection requirements, a proposed-but-unmeasured dimension envelope, photo checklist, observation log, acceptance criteria, repeatability plan and proportionate safety limits. All 18 remain `planned_not_built`; exact products, actual measurements, photos and physical/repeatability evidence are still absent. The recycling lamp and miniature LED concepts are unpowered mock-ups only. No test, safety approval or commercial clearance is claimed. See `docs/BATCH_10_PROTOTYPE_VALIDATION_TRANCHE_01.md`.
+
+
+### Batch 10 Tranche 01 — CI verification
+
+GitHub Actions run #84 (`49096667721`) on commit `285b02e27113eecbb2b51ad8d7deda7de590c7a3` completed successfully. Validator tests, wirework page build, Atlas validation (including the new prototype-validation aggregate schema) and commercial product readiness all passed. The result confirms the tested commit only; the later documentation-only record of this result needs its own run before the newest documentation head is described as CI-green. See `docs/BATCH_10_PROTOTYPE_VALIDATION_TRANCHE_01.md`.
