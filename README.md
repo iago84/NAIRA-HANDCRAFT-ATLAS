@@ -100,3 +100,8 @@ The next visual layer is available in the [construction-diagram gallery](assets/
 ## Cross-discipline construction views
 
 The [construction-diagram gallery](assets/visual-system/construction-diagrams/) now includes a project-view plate for all twelve disciplines, alongside tool anatomy, low-risk technique sequences and a reusable PDF manual plate. High-risk plates are documentation-only or finished-component display concepts. The aggregate data validator now applies dedicated schemas to the design library, visual system and evidence manifest; see [Tranche 04](docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_04.md).
+
+
+## Batch 10 — current operating mode
+
+Batch 10 is currently documentary and virtual only. Physical fabrication, workshop tests, purchases and prototype photography are not required. The 18 project briefs are being reviewed for structure, material/tool coherence, dimension rationale, conceptual visual mapping and supplier-evidenced cost inputs. Concept visuals are not proof of construction; unknown prices remain unpriced; no physical validation or commercial clearance is implied. See `docs/BATCH_10_PROTOTYPE_VALIDATION_TRANCHE_01.md`.
