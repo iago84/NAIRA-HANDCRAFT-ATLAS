@@ -104,7 +104,7 @@
       "discipline": "wirework",
       "title": {
         "es": "Geometría modular",
-        "en": "Geometría modular"
+        "en": "Modular geometry"
       },
       "family": "geometric",
       "status": "concept",
@@ -124,7 +124,7 @@
       "discipline": "wirework",
       "title": {
         "es": "Botánica lineal",
-        "en": "Botánica lineal"
+        "en": "Linear botanical"
       },
       "family": "organic",
       "status": "concept",
@@ -144,7 +144,7 @@
       "discipline": "wirework",
       "title": {
         "es": "Flor de filigrana",
-        "en": "Flor de filigrana"
+        "en": "Filigree flower"
       },
       "family": "floral",
       "status": "concept",
@@ -164,7 +164,7 @@
       "discipline": "wirework",
       "title": {
         "es": "Talismán fantástico",
-        "en": "Talismán fantástico"
+        "en": "Fantasy talisman"
       },
       "family": "fantasy",
       "status": "concept",
@@ -184,7 +184,7 @@
       "discipline": "wirework",
       "title": {
         "es": "Minimalismo de una línea",
-        "en": "Minimalismo de una línea"
+        "en": "One-line minimalism"
       },
       "family": "minimalist",
       "status": "concept",
@@ -204,7 +204,7 @@
       "discipline": "wirework",
       "title": {
         "es": "Gótico ornamental",
-        "en": "Gótico ornamental"
+        "en": "Ornamental gothic"
       },
       "family": "gothic",
       "status": "concept",
@@ -224,7 +224,7 @@
       "discipline": "wirework",
       "title": {
         "es": "Nudos y motivos orientales",
-        "en": "Nudos y motivos orientales"
+        "en": "Knotted oriental-inspired motifs"
       },
       "family": "oriental-inspired",
       "status": "concept",
@@ -244,7 +244,7 @@
       "discipline": "wirework",
       "title": {
         "es": "Arquitectura contemporánea",
-        "en": "Arquitectura contemporánea"
+        "en": "Contemporary architecture"
       },
       "family": "contemporary",
       "status": "concept",
@@ -264,7 +264,7 @@
       "discipline": "cold-porcelain",
       "title": {
         "es": "Volúmenes geométricos",
-        "en": "Volúmenes geométricos"
+        "en": "Geometric volumes"
       },
       "family": "geometric",
       "status": "concept",
@@ -284,7 +284,7 @@
       "discipline": "cold-porcelain",
       "title": {
         "es": "Jardín orgánico",
-        "en": "Jardín orgánico"
+        "en": "Organic garden"
       },
       "family": "organic",
       "status": "concept",
@@ -304,7 +304,7 @@
       "discipline": "cold-porcelain",
       "title": {
         "es": "Flores de estación",
-        "en": "Flores de estación"
+        "en": "Seasonal flowers"
       },
       "family": "floral",
       "status": "concept",
@@ -324,7 +324,7 @@
       "discipline": "cold-porcelain",
       "title": {
         "es": "Criaturas fantásticas",
-        "en": "Criaturas fantásticas"
+        "en": "Fantasy creatures"
       },
       "family": "fantasy",
       "status": "concept",
@@ -344,7 +344,7 @@
       "discipline": "cold-porcelain",
       "title": {
         "es": "Miniaturas minimalistas",
-        "en": "Miniaturas minimalistas"
+        "en": "Minimalist miniatures"
       },
       "family": "minimalist",
       "status": "concept",
@@ -364,7 +364,7 @@
       "discipline": "cold-porcelain",
       "title": {
         "es": "Relieves góticos",
-        "en": "Relieves góticos"
+        "en": "Gothic reliefs"
       },
       "family": "gothic",
       "status": "concept",
@@ -384,7 +384,7 @@
       "discipline": "cold-porcelain",
       "title": {
         "es": "Motivos inspirados en ornamentación oriental",
-        "en": "Motivos inspirados en ornamentación oriental"
+        "en": "Oriental-inspired ornamental motifs"
       },
       "family": "oriental-inspired",
       "status": "concept",
@@ -404,7 +404,7 @@
       "discipline": "cold-porcelain",
       "title": {
         "es": "Escultura contemporánea",
-        "en": "Escultura contemporánea"
+        "en": "Contemporary sculpture"
       },
       "family": "contemporary",
       "status": "concept",
@@ -424,7 +424,7 @@
       "discipline": "masks",
       "title": {
         "es": "Máscara facetada",
-        "en": "Máscara facetada"
+        "en": "Faceted mask"
       },
       "family": "geometric",
       "status": "concept",
@@ -444,7 +444,7 @@
       "discipline": "masks",
       "title": {
         "es": "Máscara biomórfica",
-        "en": "Máscara biomórfica"
+        "en": "Biomorphic mask"
       },
       "family": "organic",
       "status": "concept",
@@ -464,7 +464,7 @@
       "discipline": "masks",
       "title": {
         "es": "Máscara floral",
-        "en": "Máscara floral"
+        "en": "Floral mask"
       },
       "family": "floral",
       "status": "concept",
@@ -484,7 +484,7 @@
       "discipline": "masks",
       "title": {
         "es": "Máscara de criatura fantástica",
-        "en": "Máscara de criatura fantástica"
+        "en": "Fantasy creature mask"
       },
       "family": "fantasy",
       "status": "concept",
@@ -504,7 +504,7 @@
       "discipline": "masks",
       "title": {
         "es": "Máscara minimalista",
-        "en": "Máscara minimalista"
+        "en": "Minimalist mask"
       },
       "family": "minimalist",
       "status": "concept",
@@ -524,7 +524,7 @@
       "discipline": "masks",
       "title": {
         "es": "Máscara gótica",
-        "en": "Máscara gótica"
+        "en": "Gothic mask"
       },
       "family": "gothic",
       "status": "concept",
@@ -544,7 +544,7 @@
       "discipline": "masks",
       "title": {
         "es": "Máscara ornamental de inspiración oriental",
-        "en": "Máscara ornamental de inspiración oriental"
+        "en": "Oriental-inspired ornamental mask"
       },
       "family": "oriental-inspired",
       "status": "concept",
@@ -564,7 +564,7 @@
       "discipline": "masks",
       "title": {
         "es": "Máscara escénica contemporánea",
-        "en": "Máscara escénica contemporánea"
+        "en": "Contemporary stage mask"
       },
       "family": "contemporary",
       "status": "concept",
@@ -584,7 +584,7 @@
       "discipline": "candles",
       "title": {
         "es": "Bloques geométricos sin combustión validada",
-        "en": "Bloques geométricos sin combustión validada"
+        "en": "Geometric wax blocks (unwicked concept)"
       },
       "family": "geometric",
       "status": "concept",
@@ -604,7 +604,7 @@
       "discipline": "candles",
       "title": {
         "es": "Texturas orgánicas de cera",
-        "en": "Texturas orgánicas de cera"
+        "en": "Organic wax textures"
       },
       "family": "organic",
       "status": "concept",
@@ -624,7 +624,7 @@
       "discipline": "candles",
       "title": {
         "es": "Relieves florales",
-        "en": "Relieves florales"
+        "en": "Floral reliefs"
       },
       "family": "floral",
       "status": "concept",
@@ -644,7 +644,7 @@
       "discipline": "candles",
       "title": {
         "es": "Formas fantásticas decorativas",
-        "en": "Formas fantásticas decorativas"
+        "en": "Decorative fantasy forms"
       },
       "family": "fantasy",
       "status": "concept",
@@ -664,7 +664,7 @@
       "discipline": "candles",
       "title": {
         "es": "Contenedor minimalista",
-        "en": "Contenedor minimalista"
+        "en": "Minimalist container"
       },
       "family": "minimalist",
       "status": "concept",
@@ -684,7 +684,7 @@
       "discipline": "candles",
       "title": {
         "es": "Relieve gótico exterior",
-        "en": "Relieve gótico exterior"
+        "en": "Gothic exterior relief"
       },
       "family": "gothic",
       "status": "concept",
@@ -704,7 +704,7 @@
       "discipline": "candles",
       "title": {
         "es": "Ornamento inspirado en patrones orientales",
-        "en": "Ornamento inspirado en patrones orientales"
+        "en": "Oriental-inspired ornamental pattern"
       },
       "family": "oriental-inspired",
       "status": "concept",
@@ -724,7 +724,7 @@
       "discipline": "candles",
       "title": {
         "es": "Vela escultórica contemporánea",
-        "en": "Vela escultórica contemporánea"
+        "en": "Contemporary sculptural candle"
       },
       "family": "contemporary",
       "status": "concept",
@@ -744,7 +744,7 @@
       "discipline": "soap",
       "title": {
         "es": "Moldes geométricos conceptuales",
-        "en": "Moldes geométricos conceptuales"
+        "en": "Conceptual geometric moulds"
       },
       "family": "geometric",
       "status": "concept",
@@ -764,7 +764,7 @@
       "discipline": "soap",
       "title": {
         "es": "Paleta mineral/orgánica",
-        "en": "Paleta mineral/orgánica"
+        "en": "Organic/mineral palette"
       },
       "family": "organic",
       "status": "concept",
@@ -784,7 +784,7 @@
       "discipline": "soap",
       "title": {
         "es": "Capas florales decorativas",
-        "en": "Capas florales decorativas"
+        "en": "Decorative floral layers"
       },
       "family": "floral",
       "status": "concept",
@@ -804,7 +804,7 @@
       "discipline": "soap",
       "title": {
         "es": "Mármol fantástico",
-        "en": "Mármol fantástico"
+        "en": "Fantasy marble effect"
       },
       "family": "fantasy",
       "status": "concept",
@@ -824,7 +824,7 @@
       "discipline": "soap",
       "title": {
         "es": "Bloques minimalistas",
-        "en": "Bloques minimalistas"
+        "en": "Minimalist blocks"
       },
       "family": "minimalist",
       "status": "concept",
@@ -844,7 +844,7 @@
       "discipline": "soap",
       "title": {
         "es": "Relieve gótico",
-        "en": "Relieve gótico"
+        "en": "Gothic relief"
       },
       "family": "gothic",
       "status": "concept",
@@ -864,7 +864,7 @@
       "discipline": "soap",
       "title": {
         "es": "Patrón ornamental oriental",
-        "en": "Patrón ornamental oriental"
+        "en": "Oriental-inspired ornamental pattern"
       },
       "family": "oriental-inspired",
       "status": "concept",
@@ -884,7 +884,7 @@
       "discipline": "soap",
       "title": {
         "es": "Diseño contemporáneo por capas",
-        "en": "Diseño contemporáneo por capas"
+        "en": "Contemporary layered design"
       },
       "family": "contemporary",
       "status": "concept",
@@ -904,7 +904,7 @@
       "discipline": "perfumery",
       "title": {
         "es": "Arquitectura geométrica de frasco",
-        "en": "Arquitectura geométrica de frasco"
+        "en": "Geometric bottle architecture"
       },
       "family": "geometric",
       "status": "concept",
@@ -924,7 +924,7 @@
       "discipline": "perfumery",
       "title": {
         "es": "Narrativa olfativa orgánica",
-        "en": "Narrativa olfativa orgánica"
+        "en": "Organic olfactory narrative"
       },
       "family": "organic",
       "status": "concept",
@@ -944,7 +944,7 @@
       "discipline": "perfumery",
       "title": {
         "es": "Colección botánica",
-        "en": "Colección botánica"
+        "en": "Botanical collection"
       },
       "family": "floral",
       "status": "concept",
@@ -964,7 +964,7 @@
       "discipline": "perfumery",
       "title": {
         "es": "Acorde conceptual fantástico",
-        "en": "Acorde conceptual fantástico"
+        "en": "Conceptual fantasy accord"
       },
       "family": "fantasy",
       "status": "concept",
@@ -984,7 +984,7 @@
       "discipline": "perfumery",
       "title": {
         "es": "Etiqueta minimalista",
-        "en": "Etiqueta minimalista"
+        "en": "Minimalist label"
       },
       "family": "minimalist",
       "status": "concept",
@@ -1004,7 +1004,7 @@
       "discipline": "perfumery",
       "title": {
         "es": "Colección nocturna gótica",
-        "en": "Colección nocturna gótica"
+        "en": "Gothic nocturne collection"
       },
       "family": "gothic",
       "status": "concept",
@@ -1024,7 +1024,7 @@
       "discipline": "perfumery",
       "title": {
         "es": "Colección inspirada en jardines orientales",
-        "en": "Colección inspirada en jardines orientales"
+        "en": "Oriental-inspired garden collection"
       },
       "family": "oriental-inspired",
       "status": "concept",
@@ -1044,7 +1044,7 @@
       "discipline": "perfumery",
       "title": {
         "es": "Línea contemporánea",
-        "en": "Línea contemporánea"
+        "en": "Contemporary line"
       },
       "family": "contemporary",
       "status": "concept",
@@ -1064,7 +1064,7 @@
       "discipline": "incense",
       "title": {
         "es": "Soporte geométrico no combustible",
-        "en": "Soporte geométrico no combustible"
+        "en": "Non-combustion geometric holder"
       },
       "family": "geometric",
       "status": "concept",
@@ -1084,7 +1084,7 @@
       "discipline": "incense",
       "title": {
         "es": "Formas orgánicas de soporte",
-        "en": "Formas orgánicas de soporte"
+        "en": "Organic holder forms"
       },
       "family": "organic",
       "status": "concept",
@@ -1104,7 +1104,7 @@
       "discipline": "incense",
       "title": {
         "es": "Quemador floral con prueba térmica pendiente",
-        "en": "Quemador floral con prueba térmica pendiente"
+        "en": "Floral holder (thermal testing pending)"
       },
       "family": "floral",
       "status": "concept",
@@ -1124,7 +1124,7 @@
       "discipline": "incense",
       "title": {
         "es": "Porta-incienso fantástico",
-        "en": "Porta-incienso fantástico"
+        "en": "Fantasy incense holder"
       },
       "family": "fantasy",
       "status": "concept",
@@ -1144,7 +1144,7 @@
       "discipline": "incense",
       "title": {
         "es": "Soporte minimalista",
-        "en": "Soporte minimalista"
+        "en": "Minimalist holder"
       },
       "family": "minimalist",
       "status": "concept",
@@ -1164,7 +1164,7 @@
       "discipline": "incense",
       "title": {
         "es": "Quemador gótico con prueba térmica pendiente",
-        "en": "Quemador gótico con prueba térmica pendiente"
+        "en": "Gothic burner (thermal testing pending)"
       },
       "family": "gothic",
       "status": "concept",
@@ -1184,7 +1184,7 @@
       "discipline": "incense",
       "title": {
         "es": "Quemador ornamental oriental",
-        "en": "Quemador ornamental oriental"
+        "en": "Oriental-inspired ornamental burner"
       },
       "family": "oriental-inspired",
       "status": "concept",
@@ -1204,7 +1204,7 @@
       "discipline": "incense",
       "title": {
         "es": "Objeto aromático contemporáneo",
-        "en": "Objeto aromático contemporáneo"
+        "en": "Contemporary aromatic object"
       },
       "family": "contemporary",
       "status": "concept",
@@ -1224,7 +1224,7 @@
       "discipline": "recycling",
       "title": {
         "es": "Mosaico geométrico",
-        "en": "Mosaico geométrico"
+        "en": "Geometric mosaic"
       },
       "family": "geometric",
       "status": "concept",
@@ -1244,7 +1244,7 @@
       "discipline": "recycling",
       "title": {
         "es": "Escultura orgánica recuperada",
-        "en": "Escultura orgánica recuperada"
+        "en": "Recovered organic sculpture"
       },
       "family": "organic",
       "status": "concept",
@@ -1264,7 +1264,7 @@
       "discipline": "recycling",
       "title": {
         "es": "Flores de materiales recuperados",
-        "en": "Flores de materiales recuperados"
+        "en": "Flowers from reclaimed materials"
       },
       "family": "floral",
       "status": "concept",
@@ -1284,7 +1284,7 @@
       "discipline": "recycling",
       "title": {
         "es": "Criatura ensamblada",
-        "en": "Criatura ensamblada"
+        "en": "Assembled creature"
       },
       "family": "fantasy",
       "status": "concept",
@@ -1304,7 +1304,7 @@
       "discipline": "recycling",
       "title": {
         "es": "Objeto minimalista de reutilización",
-        "en": "Objeto minimalista de reutilización"
+        "en": "Minimalist reuse object"
       },
       "family": "minimalist",
       "status": "concept",
@@ -1324,7 +1324,7 @@
       "discipline": "recycling",
       "title": {
         "es": "Relieve gótico reciclado",
-        "en": "Relieve gótico reciclado"
+        "en": "Recycled gothic relief"
       },
       "family": "gothic",
       "status": "concept",
@@ -1344,7 +1344,7 @@
       "discipline": "recycling",
       "title": {
         "es": "Panel ornamental modular",
-        "en": "Panel ornamental modular"
+        "en": "Modular ornamental panel"
       },
       "family": "oriental-inspired",
       "status": "concept",
@@ -1364,7 +1364,7 @@
       "discipline": "recycling",
       "title": {
         "es": "Mobiliario/objeto contemporáneo no estructural",
-        "en": "Mobiliario/objeto contemporáneo no estructural"
+        "en": "Non-structural contemporary object/furnishing"
       },
       "family": "contemporary",
       "status": "concept",
@@ -1384,7 +1384,7 @@
       "discipline": "textile",
       "title": {
         "es": "Patchwork geométrico",
-        "en": "Patchwork geométrico"
+        "en": "Geometric patchwork"
       },
       "family": "geometric",
       "status": "concept",
@@ -1404,7 +1404,7 @@
       "discipline": "textile",
       "title": {
         "es": "Bordado botánico",
-        "en": "Bordado botánico"
+        "en": "Botanical embroidery"
       },
       "family": "organic",
       "status": "concept",
@@ -1424,7 +1424,7 @@
       "discipline": "textile",
       "title": {
         "es": "Aplicación floral",
-        "en": "Aplicación floral"
+        "en": "Floral appliqué"
       },
       "family": "floral",
       "status": "concept",
@@ -1444,7 +1444,7 @@
       "discipline": "textile",
       "title": {
         "es": "Amigurumi/figura fantástica",
-        "en": "Amigurumi/figura fantástica"
+        "en": "Amigurumi/fantasy figure"
       },
       "family": "fantasy",
       "status": "concept",
@@ -1464,7 +1464,7 @@
       "discipline": "textile",
       "title": {
         "es": "Accesorio minimalista",
-        "en": "Accesorio minimalista"
+        "en": "Minimalist accessory"
       },
       "family": "minimalist",
       "status": "concept",
@@ -1484,7 +1484,7 @@
       "discipline": "textile",
       "title": {
         "es": "Textil gótico",
-        "en": "Textil gótico"
+        "en": "Gothic textile"
       },
       "family": "gothic",
       "status": "concept",
@@ -1504,7 +1504,7 @@
       "discipline": "textile",
       "title": {
         "es": "Bordado ornamental oriental",
-        "en": "Bordado ornamental oriental"
+        "en": "Oriental-inspired ornamental embroidery"
       },
       "family": "oriental-inspired",
       "status": "concept",
@@ -1524,7 +1524,7 @@
       "discipline": "textile",
       "title": {
         "es": "Accesorio contemporáneo modular",
-        "en": "Accesorio contemporáneo modular"
+        "en": "Contemporary modular accessory"
       },
       "family": "contemporary",
       "status": "concept",
@@ -1544,7 +1544,7 @@
       "discipline": "resins",
       "title": {
         "es": "Inclusión geométrica conceptual",
-        "en": "Inclusión geométrica conceptual"
+        "en": "Conceptual geometric inclusion"
       },
       "family": "geometric",
       "status": "concept",
@@ -1564,7 +1564,7 @@
       "discipline": "resins",
       "title": {
         "es": "Encapsulado botánico decorativo",
-        "en": "Encapsulado botánico decorativo"
+        "en": "Decorative botanical encapsulation"
       },
       "family": "organic",
       "status": "concept",
@@ -1584,7 +1584,7 @@
       "discipline": "resins",
       "title": {
         "es": "Relieve floral en molde",
-        "en": "Relieve floral en molde"
+        "en": "Floral mould relief"
       },
       "family": "floral",
       "status": "concept",
@@ -1604,7 +1604,7 @@
       "discipline": "resins",
       "title": {
         "es": "Objeto fantástico encapsulado",
-        "en": "Objeto fantástico encapsulado"
+        "en": "Encapsulated fantasy object"
       },
       "family": "fantasy",
       "status": "concept",
@@ -1624,7 +1624,7 @@
       "discipline": "resins",
       "title": {
         "es": "Pieza minimalista de muestra",
-        "en": "Pieza minimalista de muestra"
+        "en": "Minimalist sample piece"
       },
       "family": "minimalist",
       "status": "concept",
@@ -1644,7 +1644,7 @@
       "discipline": "resins",
       "title": {
         "es": "Relieve gótico",
-        "en": "Relieve gótico"
+        "en": "Gothic relief"
       },
       "family": "gothic",
       "status": "concept",
@@ -1664,7 +1664,7 @@
       "discipline": "resins",
       "title": {
         "es": "Patrón ornamental oriental",
-        "en": "Patrón ornamental oriental"
+        "en": "Oriental-inspired ornamental pattern"
       },
       "family": "oriental-inspired",
       "status": "concept",
@@ -1684,7 +1684,7 @@
       "discipline": "resins",
       "title": {
         "es": "Panel contemporáneo de resina",
-        "en": "Panel contemporáneo de resina"
+        "en": "Contemporary resin panel"
       },
       "family": "contemporary",
       "status": "concept",
@@ -1704,7 +1704,7 @@
       "discipline": "miniatures",
       "title": {
         "es": "Diorama geométrico",
-        "en": "Diorama geométrico"
+        "en": "Geometric diorama"
       },
       "family": "geometric",
       "status": "concept",
@@ -1724,7 +1724,7 @@
       "discipline": "miniatures",
       "title": {
         "es": "Paisaje orgánico",
-        "en": "Paisaje orgánico"
+        "en": "Organic landscape"
       },
       "family": "organic",
       "status": "concept",
@@ -1744,7 +1744,7 @@
       "discipline": "miniatures",
       "title": {
         "es": "Jardín en miniatura",
-        "en": "Jardín en miniatura"
+        "en": "Miniature garden"
       },
       "family": "floral",
       "status": "concept",
@@ -1764,7 +1764,7 @@
       "discipline": "miniatures",
       "title": {
         "es": "Escena fantástica",
-        "en": "Escena fantástica"
+        "en": "Fantasy scene"
       },
       "family": "fantasy",
       "status": "concept",
@@ -1784,7 +1784,7 @@
       "discipline": "miniatures",
       "title": {
         "es": "Escena minimalista",
-        "en": "Escena minimalista"
+        "en": "Minimalist scene"
       },
       "family": "minimalist",
       "status": "concept",
@@ -1804,7 +1804,7 @@
       "discipline": "miniatures",
       "title": {
         "es": "Arquitectura gótica en escala",
-        "en": "Arquitectura gótica en escala"
+        "en": "Scale gothic architecture"
       },
       "family": "gothic",
       "status": "concept",
@@ -1824,7 +1824,7 @@
       "discipline": "miniatures",
       "title": {
         "es": "Patio ornamental oriental",
-        "en": "Patio ornamental oriental"
+        "en": "Oriental-inspired ornamental courtyard"
       },
       "family": "oriental-inspired",
       "status": "concept",
@@ -1844,7 +1844,7 @@
       "discipline": "miniatures",
       "title": {
         "es": "Interior contemporáneo a escala",
-        "en": "Interior contemporáneo a escala"
+        "en": "Contemporary scale interior"
       },
       "family": "contemporary",
       "status": "concept",
@@ -1864,7 +1864,7 @@
       "discipline": "decor",
       "title": {
         "es": "Composición geométrica mural",
-        "en": "Composición geométrica mural"
+        "en": "Geometric wall composition"
       },
       "family": "geometric",
       "status": "concept",
@@ -1884,7 +1884,7 @@
       "discipline": "decor",
       "title": {
         "es": "Composición orgánica natural",
-        "en": "Composición orgánica natural"
+        "en": "Natural organic composition"
       },
       "family": "organic",
       "status": "concept",
@@ -1904,7 +1904,7 @@
       "discipline": "decor",
       "title": {
         "es": "Guirnalda floral",
-        "en": "Guirnalda floral"
+        "en": "Floral garland"
       },
       "family": "floral",
       "status": "concept",
@@ -1924,7 +1924,7 @@
       "discipline": "decor",
       "title": {
         "es": "Objeto fantástico decorativo",
-        "en": "Objeto fantástico decorativo"
+        "en": "Fantasy decorative object"
       },
       "family": "fantasy",
       "status": "concept",
@@ -1944,7 +1944,7 @@
       "discipline": "decor",
       "title": {
         "es": "Composición minimalista",
-        "en": "Composición minimalista"
+        "en": "Minimalist composition"
       },
       "family": "minimalist",
       "status": "concept",
@@ -1964,7 +1964,7 @@
       "discipline": "decor",
       "title": {
         "es": "Decoración gótica",
-        "en": "Decoración gótica"
+        "en": "Gothic decoration"
       },
       "family": "gothic",
       "status": "concept",
@@ -1984,7 +1984,7 @@
       "discipline": "decor",
       "title": {
         "es": "Panel ornamental oriental",
-        "en": "Panel ornamental oriental"
+        "en": "Oriental-inspired ornamental panel"
       },
       "family": "oriental-inspired",
       "status": "concept",
@@ -2004,7 +2004,7 @@
       "discipline": "decor",
       "title": {
         "es": "Centro contemporáneo modular",
-        "en": "Centro contemporáneo modular"
+        "en": "Contemporary modular centrepiece"
       },
       "family": "contemporary",
       "status": "concept",
