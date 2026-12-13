@@ -62,3 +62,8 @@ This is a pre-existing validation-contract/integration issue, not caused by the 
 ## Release status
 
 Tranche 03 assets are committed to the working branch only. PR #1 remains open, draft and unmerged. `main` was not modified. No commercial PDF, tested procedure, expert approval or product clearance is being claimed.
+
+
+## Post-commit CI result
+
+After this tranche was committed, GitHub Actions run #76 on head `4050080d05fd2311619b7a953037022b26bf137b` also completed with **failure**. Validator unit tests and the wirework page build passed; the Atlas record validation step failed again on the same three aggregate documents (`design-library-v1.json`, `visual-system-v1.json`, `evidence-manifest.json`). The commercial readiness step was skipped. The new SVG files are not the reported failure source. CI is therefore not green, and the PR remains unmerged.
