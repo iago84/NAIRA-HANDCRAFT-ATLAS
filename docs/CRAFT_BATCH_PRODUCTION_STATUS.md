@@ -23,3 +23,8 @@ Added seven manufacturer/source records covering masks (Worbla Finest Art), ince
 ## Batches 05–12 — creative library and production gates — 2026-12-13
 
 Added 96 original design concept briefs (8 visual families × 12 disciplines) in `data/designs/design-library-v1.json` and the design operating guide in `docs/ORIGINAL_DESIGN_LIBRARY_V1.md`. Added the complete remaining-batch execution package in `docs/BATCH_05_12_COMPLETION_PACKAGE.md`. The existing 36 project proposals remain unbuilt and untested. Batches 05–12 now have explicit deliverables, standards, priorities and release gates; evidence-dependent work (60 individually curated tutorials, qualified safety/legal review, physical prototypes/tests, original photography, independent review and commercial clearance) is still open and is not represented as completed.
+
+
+## Batch 06 — tutorial curation tranche 01 — 2026-12-13
+
+Added nine source-register records covering cold porcelain modelling, masks, incense, recycling and mixed decoration. Together with the initial candidates, the pass now identifies useful resources across most disciplines, but the five-individual-tutorial-per-discipline target is not met. Discovery indexes and safety guides are not counted as making tutorials. Miniatures still has no qualifying tutorial in this tranche. No rights permissions, physical tests or commercial approvals were inferred. Full discipline-by-discipline assessment: `docs/BATCH_06_TUTORIAL_CURATION_TRANCHE_01.md`.
