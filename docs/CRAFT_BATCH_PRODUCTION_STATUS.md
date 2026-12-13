@@ -71,3 +71,21 @@ Evidence and limitations:
 - No physical tests, qualified human approvals, currentness confirmations, finished-product assessments or commercial clearances are claimed.
 - The source register records links and limitations; the repository does not yet retain the original binary SDS/TDS files or checksums.
 - Exact supplier/market/SKU matching, current document revisions, human review and task/product testing remain open. No safety gate has been closed.
+
+
+## Batch 07 — product evidence closure Tranche 02 — 2026-12-13
+
+Added `docs/BATCH_07_PRODUCT_EVIDENCE_TRANCHE_02.md` and `data/evidence-manifest.json`. Updated soap, candle, perfumery and epoxy material records. Shared source register now contains 104 unique entries.
+
+New and corrected evidence:
+- **Soap:** located direct Stephenson CRYSTAL ST SDS v12 dated 24/07/2025, article WCR0089. It identifies Personal Care/Cosmetic use and states the mixture is not CLP-classified as dangerous. This supersedes the older Cosy Owl/Stephenson rev. 9 (2020) reference for WCR0089, subject to distributor article and market matching. Quimipur NaOH pearls SDS v2 (09/04/2024) remains exact CAS 1310-73-2, H290/H314; it is not a soap process instruction.
+- **Epoxy:** ResinPro official document library rechecked; Part A, Part B and TDS remain listed. Accessible Part B SDS still compiled 20/06/2018 and states industrial-only use; no updated A/B SDS or written scope clarification found. TDS remains rev. 04/08/2023. Gate remains open.
+- **Perfumery:** Cosy Owl Lemon & Lavender index confirms SDS, 5/10/15% CLP, IFRA and allergen document links for exact code TCDL-CFRA-BOWL-NLAL. Individual SDS/allergen PDFs remain unextracted. IFRA 52nd Amendment consultation closed; IFRA update says formal notification expected January 2027, so as of 13/12/2026 it is not yet formally notified. Naturcera's official portal also lists per-fragrance SDS/IFRA/allergen files.
+- **Candles:** corrected KeraSoy 4130 TDS identification to v5.0, prepared 28/02/2017 and revised 26/08/2020 (reseller-hosted copy), not v1.0/2017. Naturcera exact SKU NC-CER-017-001KG and official TDS/SDS portal identified; PDFs/revisions remain unextracted. CandleScience guidance confirms wick charts are estimates and complete burn testing is required.
+
+Archive limitation:
+- Created `data/evidence-manifest.json` with 10 document records, exact source URLs, dates/versions where known, review status and explicit `binary_archived=false`, `sha256=null`.
+- Direct binary downloads failed in the working environment. No original supplier PDF is claimed as stored in the repository and no checksum has been fabricated.
+- No supplier emails or requests were sent; supplier clarifications remain actions to perform.
+
+All four priority dossiers remain open. No safety gate, physical test, professional approval, CPSR, legal opinion or commercial eligibility has been granted. See `docs/BATCH_07_PRODUCT_EVIDENCE_TRANCHE_02.md`.
