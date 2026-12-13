@@ -1,0 +1,93 @@
+{
+  "id": "soap-melt-pour-layered-design",
+  "record_type": "technique",
+  "title": {
+    "es": "Diseño de capas en jabón melt-and-pour",
+    "en": "Layered melt-and-pour soap design"
+  },
+  "status": "research",
+  "evidence_level": "researched",
+  "risk_level": "high",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "cosyowl-melt-pour-soap-guide-es",
+      "title": "Guía del jabón fundente",
+      "creator": "Cosy Owl",
+      "url": "https://cosyowl.com/es/guias/como-hacer-jabon-de-fusion-en-casa",
+      "resource_type": "article",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Planificación visual de capas, colores e inclusiones usando una base comercial ya saponificada.",
+    "en": "Visual planning of layers, colours and inclusions using a commercially pre-saponified base."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar el alcance y las limitaciones de la técnica.",
+      "en": "Identify the technique's scope and limitations."
+    },
+    {
+      "es": "Reconocer qué documentación falta antes de convertirla en una guía publicable.",
+      "en": "Recognise which evidence is missing before turning it into a publishable guide."
+    }
+  ],
+  "content": {
+    "scope": {
+      "es": "Se limita al diseño documental con base melt-and-pour identificada; no cubre saponificación en frío ni una fórmula cosmética nueva.",
+      "en": "Limited to documentary design using an identified melt-and-pour base; it does not cover cold-process saponification or a new cosmetic formula."
+    },
+    "prerequisites": {
+      "es": "Revisar la ficha del material y las herramientas exactas antes de redactar instrucciones de ejecución.",
+      "en": "Review the exact material and tool documentation before writing execution instructions."
+    },
+    "application": {
+      "es": "Diseño visual de barras decorativas con base preparada; no se declara apto para piel ni para venta.",
+      "en": "Visual design of decorative bars using a prepared base; no skin suitability or sale approval is claimed."
+    },
+    "steps": [
+      {
+        "es": "Selecciona una base comercial exacta y registra INCI, proveedor y documentación vigente.",
+        "en": "Select an exact commercial base and record its INCI, supplier and current documentation."
+      },
+      {
+        "es": "Define el orden de capas, la paleta cromática y las inclusiones como un esquema visual, no como una fórmula.",
+        "en": "Define layer order, colour palette and inclusions as a visual plan, not a formula."
+      },
+      {
+        "es": "Comprueba que cada pigmento, fragancia e inclusión está documentado para el uso previsto.",
+        "en": "Check that each pigment, fragrance and inclusion is documented for the intended use."
+      },
+      {
+        "es": "Registra las instrucciones del fabricante sobre proceso, compatibilidad y límites de aditivos; no extrapoles porcentajes de tutoriales.",
+        "en": "Record manufacturer instructions for process, compatibility and additive limits; do not generalise tutorial percentages."
+      },
+      {
+        "es": "Mantén pendientes la evaluación de seguridad, etiquetado y obligaciones cosméticas antes de cualquier comercialización.",
+        "en": "Keep safety assessment, labelling and cosmetic obligations pending before any commercialisation."
+      }
+    ],
+    "safety": {
+      "es": "No añadir sosa ni formular desde cero. El uso cosmético y la venta en la UE exigen revisión regulatoria y de seguridad; Poison Control advierte de los riesgos de la sosa cáustica.",
+      "en": "Do not add lye or formulate from scratch. Cosmetic use and EU sale require regulatory and safety review; Poison Control warns about caustic lye hazards."
+    },
+    "editorial_boundary": {
+      "es": "Contenido investigado y documental. No se afirma prueba física, revisión experta ni autorización comercial.",
+      "en": "Researched documentary content. No physical test, expert review or commercial clearance is claimed."
+    }
+  }
+}

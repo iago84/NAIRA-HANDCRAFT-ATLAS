@@ -40,4 +40,13 @@ class ContentValidatorTests(unittest.TestCase):
   bad={"schema_version":"1.0.0","updated":"2026-12-13","status":"design_direction","evidence_level":"concept_only","disciplines":[],"global_rules":[]}
   self.assertTrue(validate_record(bad,schema))
 
+ def test_editorial_product_map_has_twelve_blocked_bilingual_outlines(self):
+  data=json.loads((ROOT/"data/products/editorial-product-map.json").read_text(encoding="utf-8"))
+  self.assertEqual(len(data["products"]),12)
+  self.assertEqual(len({p["discipline"] for p in data["products"]}),12)
+  self.assertTrue(all(p["status"]=="outline_only" for p in data["products"]))
+  self.assertTrue(all(p["commercial_readiness"]=="blocked_pending_review" for p in data["products"]))
+  self.assertTrue(all(p["price"] is None for p in data["products"]))
+  self.assertTrue(all(len(p["outline"])>=5 for p in data["products"]))
+
 if __name__=="__main__": unittest.main()

@@ -1,0 +1,93 @@
+{
+  "id": "incense-process-flow-documentation",
+  "record_type": "technique",
+  "title": {
+    "es": "Documentación del flujo de fabricación de incienso",
+    "en": "Incense manufacturing flow documentation"
+  },
+  "status": "research",
+  "evidence_level": "researched",
+  "risk_level": "high",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "nippon-kodo-incense-process",
+      "title": "How incense is made",
+      "creator": "Nippon Kodo",
+      "url": "https://www.nipponkodo.com/global/culture/made.html",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Mapa del proceso industrial de materias primas, mezcla, conformado y secado sin preparar ni quemar mezclas.",
+    "en": "A process map of raw materials, mixing, forming and drying without preparing or burning mixtures."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar el alcance y las limitaciones de la técnica.",
+      "en": "Identify the technique's scope and limitations."
+    },
+    {
+      "es": "Reconocer qué documentación falta antes de convertirla en una guía publicable.",
+      "en": "Recognise which evidence is missing before turning it into a publishable guide."
+    }
+  ],
+  "content": {
+    "scope": {
+      "es": "Describe a nivel documental el flujo del fabricante; no es una receta doméstica ni una validación de materias botánicas.",
+      "en": "Documents the manufacturer's process at a high level; it is not a home recipe or validation of botanical materials."
+    },
+    "prerequisites": {
+      "es": "Revisar la ficha del material y las herramientas exactas antes de redactar instrucciones de ejecución.",
+      "en": "Review the exact material and tool documentation before writing execution instructions."
+    },
+    "application": {
+      "es": "Investigación del proceso y clasificación de materias primas; no constituye una fórmula de fabricación.",
+      "en": "Process research and raw-material classification; not a manufacturing formula."
+    },
+    "steps": [
+      {
+        "es": "Registra las materias primas y la función que el fabricante declara para cada grupo.",
+        "en": "Record the raw materials and the function the manufacturer assigns to each group."
+      },
+      {
+        "es": "Distingue aglutinantes, maderas, resinas y componentes aromáticos sin proponer proporciones.",
+        "en": "Distinguish binders, woods, resins and aromatic components without proposing ratios."
+      },
+      {
+        "es": "Representa el conformado como una etapa separada: varilla, cono o espiral.",
+        "en": "Represent forming as a separate stage: stick, cone or coil."
+      },
+      {
+        "es": "Documenta el secado controlado y los criterios de almacenamiento descritos por la fuente.",
+        "en": "Document controlled drying and storage criteria described by the source."
+      },
+      {
+        "es": "Añade un gate independiente para humo, ventilación, exposición respiratoria y claims antes de cualquier guía de combustión.",
+        "en": "Add a separate gate for smoke, ventilation, respiratory exposure and claims before any combustion guide."
+      }
+    ],
+    "safety": {
+      "es": "No mezclar, fabricar ni quemar incienso en esta fase. El humo y la exposición respiratoria requieren evaluación específica.",
+      "en": "Do not mix, manufacture or burn incense in this phase. Smoke and respiratory exposure require specific assessment."
+    },
+    "editorial_boundary": {
+      "es": "Contenido investigado y documental. No se afirma prueba física, revisión experta ni autorización comercial.",
+      "en": "Researched documentary content. No physical test, expert review or commercial clearance is claimed."
+    }
+  }
+}

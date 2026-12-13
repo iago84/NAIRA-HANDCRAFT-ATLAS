@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-13",
-  "version": 3,
+  "version": 4,
   "rights_default": "link_only",
   "records": [
     {
@@ -1925,6 +1925,168 @@
       },
       "relevance": "Exact product document or current supplier documentation route reviewed for Batch 07.",
       "limitations": "Educational test protocol from supplier; not EN conformity assessment or third-party certification."
+    },
+    {
+      "id": "beadaholique-wire-wrapped-bail",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "How to Create a Wire Wrapped Bail",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/products/how-to-create-a-wire-wrapped-bail",
+      "resource_type": "video",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Demonstrates a decorative wrapped bail built from stacked wire loops for hanging a pendant.",
+      "limitations": "A product/tutorial page, not a universal wire gauge or skin-contact material specification."
+    },
+    {
+      "id": "staedtler-fimoair-flower-medallion-es",
+      "discipline_scope": [
+        "cold-porcelain"
+      ],
+      "title": "FIMOair — Colgante con flores",
+      "creator": "STAEDTLER",
+      "url": "https://www.staedtler.com/es/es/descubrir/fimoair-basic-colgante-con-flores/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer tutorial for pressing dried flowers into the specific FIMOair air-drying modelling clay and forming medallions.",
+      "limitations": "FIMOair is an identified commercial air-drying clay, not a universal cold-porcelain recipe."
+    },
+    {
+      "id": "worbla-sheet-instructions-official",
+      "discipline_scope": [
+        "masks"
+      ],
+      "title": "Worbla Sheet Instructions",
+      "creator": "Worbla Thermoplastics",
+      "url": "https://www.worbla.com/?page_id=12447",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer instructions for sheet thermoplastics, activation, forming and sculpting.",
+      "limitations": "Exact Worbla variant and task-specific heat controls must be confirmed; not a protective mask specification."
+    },
+    {
+      "id": "cosyowl-melt-pour-soap-guide-es",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Guía del jabón fundente",
+      "creator": "Cosy Owl",
+      "url": "https://cosyowl.com/es/guias/como-hacer-jabon-de-fusion-en-casa",
+      "resource_type": "article",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish supplier tutorial for a pre-saponified melt-and-pour soap base.",
+      "limitations": "Does not establish cosmetic product compliance or suitability of every fragrance/additive."
+    },
+    {
+      "id": "perfumer-flavorist-blotter-fixation",
+      "discipline_scope": [
+        "perfumery"
+      ],
+      "title": "Demonstrating perfume fixation",
+      "creator": "Perfumer & Flavorist",
+      "url": "https://www.perfumerflavorist.com/fragrance/fine-fragrance/article/21861645/demonstrating-perfume-fixation",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Technical article describing blotter-based observation and analysis of fragrance evaporation over time.",
+      "limitations": "Research methodology, not a consumer perfume formulation or skin-safety guide; full article access may be restricted."
+    },
+    {
+      "id": "harvard-project-zero-cardboard-construction",
+      "discipline_scope": [
+        "recycling"
+      ],
+      "title": "Cardboard Construction",
+      "creator": "Harvard Project Zero",
+      "url": "https://pz.harvard.edu/resources/cardboard-construction",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Educational activity using recycled cardboard, shapes, clips, tape and glue to explore three-dimensional construction.",
+      "limitations": "Educational resource, not a structural load rating or engineering specification."
+    },
+    {
+      "id": "rocksea-running-stitch-tutorial",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Running Stitch Family",
+      "creator": "Sarah's Hand Embroidery Tutorials",
+      "url": "https://www.embroidery.rocksea.org/stitch/running-stitch/",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Step-by-step reference for the running stitch and related embroidery variations.",
+      "limitations": "Needle handling and fabric/thread choice remain task-dependent."
+    },
+    {
+      "id": "epoxy-europe-safety-guidance",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Safety — Epoxy Europe",
+      "creator": "Epoxy Europe",
+      "url": "https://www.epoxy-europe.eu/safety/",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Industry safety guidance for epoxy systems, including uncured component hazards and handling controls.",
+      "limitations": "Does not replace exact resin/hardener SDS, TDS, exposure assessment or local legal requirements."
+    },
+    {
+      "id": "games-workshop-drybrushing-guide-de",
+      "discipline_scope": [
+        "miniatures"
+      ],
+      "title": "Anleitung: Dry-Farben auftragen",
+      "creator": "Games Workshop",
+      "url": "https://trade.games-workshop.com/assets/2022/08/GER_A5_PAINT_BOOKLET.pdf",
+      "resource_type": "other",
+      "language": "unknown",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer painting guide showing drybrush loading, removing excess paint and brushing raised model details.",
+      "limitations": "Source PDF is German-language; check current paint and brush instructions and avoid implying universal compatibility."
     }
   ]
 }

@@ -1,0 +1,93 @@
+{
+  "id": "textile-running-stitch",
+  "record_type": "technique",
+  "title": {
+    "es": "Puntada de hilván o running stitch",
+    "en": "Running stitch"
+  },
+  "status": "research",
+  "evidence_level": "researched",
+  "risk_level": "medium",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "rocksea-running-stitch-tutorial",
+      "title": "Running Stitch Family",
+      "creator": "Sarah's Hand Embroidery Tutorials",
+      "url": "https://www.embroidery.rocksea.org/stitch/running-stitch/",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Puntada lineal básica formada por entradas y salidas regulares de la aguja a través del tejido.",
+    "en": "A basic linear stitch made by passing the needle in and out of fabric at regular intervals."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar el alcance y las limitaciones de la técnica.",
+      "en": "Identify the technique's scope and limitations."
+    },
+    {
+      "es": "Reconocer qué documentación falta antes de convertirla en una guía publicable.",
+      "en": "Recognise which evidence is missing before turning it into a publishable guide."
+    }
+  ],
+  "content": {
+    "scope": {
+      "es": "Técnica básica de costura y bordado; la longitud y separación de puntadas dependen del tejido, hilo y objetivo.",
+      "en": "A basic sewing and embroidery stitch; stitch length and spacing depend on fabric, thread and purpose."
+    },
+    "prerequisites": {
+      "es": "Revisar la ficha del material y las herramientas exactas antes de redactar instrucciones de ejecución.",
+      "en": "Review the exact material and tool documentation before writing execution instructions."
+    },
+    "application": {
+      "es": "Hilvanes temporales, contornos bordados, líneas decorativas y algunas técnicas tradicionales de relleno.",
+      "en": "Temporary basting, embroidered outlines, decorative lines and some traditional filling techniques."
+    },
+    "steps": [
+      {
+        "es": "Prepara el tejido y marca una línea guía con separación regular.",
+        "en": "Prepare the fabric and mark a guide line with regular spacing."
+      },
+      {
+        "es": "Enhebra una aguja adecuada al grosor del hilo y del tejido.",
+        "en": "Thread a needle suited to the thread and fabric thickness."
+      },
+      {
+        "es": "Saca la aguja por el reverso en el punto inicial y vuelve a introducirla unos milímetros más adelante.",
+        "en": "Bring the needle up from the reverse at the starting point and insert it a short distance ahead."
+      },
+      {
+        "es": "Continúa alternando entradas y salidas, manteniendo una longitud visual coherente.",
+        "en": "Continue alternating up and down movements, keeping stitch length visually consistent."
+      },
+      {
+        "es": "Asegura el hilo en el reverso y revisa tensión, regularidad y posibles frunces.",
+        "en": "Secure the thread on the reverse and inspect tension, consistency and puckering."
+      }
+    ],
+    "safety": {
+      "es": "Manipular agujas con cuidado, guardarlas en un alfiletero y mantener tijeras cerradas cuando no se usen.",
+      "en": "Handle needles carefully, store them in a pincushion and keep scissors closed when not in use."
+    },
+    "editorial_boundary": {
+      "es": "Contenido investigado y documental. No se afirma prueba física, revisión experta ni autorización comercial.",
+      "en": "Researched documentary content. No physical test, expert review or commercial clearance is claimed."
+    }
+  }
+}

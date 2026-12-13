@@ -162,3 +162,22 @@ GitHub Actions run #84 (`49096667721`) on commit `285b02e27113eecbb2b51ad8d7deda
 ## Batch 10 — documentary and virtual validation, Tranche 01 — 2026-12-13
 
 **Operating decision:** physical fabrication, workshop testing, purchasing and prototype photography are out of scope in the current phase. The 18 protocols have been reframed as documentary/virtual review records. Their existing bilingual steps and core fields were checked for structural completeness (18/18 have five ES and five EN steps, materials, tools, acceptance criteria and safety notes). Exact product compatibility, dimension rationale, project-level visual matching, human visual review and supplier-based costs remain pending. Costs are not invented; the dataset now contains a dated-quote worksheet method. No physical testing, repeatability or commercial clearance is claimed. See `docs/BATCH_10_PROTOTYPE_VALIDATION_TRANCHE_01.md` and `data/prototype-validation/batch-10-tranche-01.json`.
+
+
+## Cross-discipline public pages — first tranche
+
+A generator now builds one bilingual static page for each of the twelve disciplines from canonical JSON records. The pages expose material, tool, technique, original design and project sections with evidence/status/risk labels and HTTPS-only source links. Homepage discipline dialogs link to the corresponding full page. This is a public navigation/content foundation; it does not mean all twelve libraries meet the final research, tutorial, review or commercial-release targets. The generated `disciplines/` directory is a build artifact, not a source of truth.
+
+
+## Batch 04 and Batch 05 — cross-discipline expansion tranche
+
+Added 12 additional bilingual technique records, one per discipline, with five-step editorial outlines, source links, safety boundaries and explicit research-stage status. High-risk disciplines (candles, soap, perfumery, incense and resins) are restricted to documentary planning; no combustion, formulation, skin application or uncured-resin handling is instructed. Added 48 original concept briefs across four new visual families — Art Deco, Kawaii, Steampunk and Celestial — bringing the design library to 144 concepts (12 per discipline across 12 families). All new concepts remain `concept_only/unverified/pending`; all new techniques remain `research/researched/pending`. See the individual technique records, `data/designs/design-library-v1.json` and the shared source register.
+
+
+## Batch 11 — editorial preflight, Tranche 01
+
+Completed an internal structural/editorial preflight of the 12 newly added technique records and 48 additional original design concepts. The report lists each source and its safety/evidence boundary. This is not an independent expert, legal, safety or rights approval. Remaining Batch 11 work includes human technical review, product-specific safety review, rights/similarity review, accessibility and full bilingual copy-edit. See `docs/BATCH_11_EDITORIAL_REVIEW_TRANCHE_01.md`.
+
+## Batch 12 — product map, Tranche 01
+
+Created 12 bilingual product outlines in `data/products/editorial-product-map.json`, one per discipline, with audience, promise, format, five-section outline, asset plan and evidence/safety/rights gates. Added a dedicated aggregate schema and validator mapping. All products remain `outline_only/blocked_pending_review`; price is null and no sale-ready PDFs are claimed. See `docs/BATCH_12_PRODUCT_MAP_TRANCHE_01.md`.

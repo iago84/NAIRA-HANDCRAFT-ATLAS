@@ -1,0 +1,93 @@
+{
+  "id": "decor-decoupage-layering",
+  "record_type": "technique",
+  "title": {
+    "es": "Decoupage por capas y sellado",
+    "en": "Layered decoupage and sealing"
+  },
+  "status": "research",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "mod-podge-decoupage-beginner",
+      "title": "How to Decoupage: Learn to Mod Podge Like an Expert",
+      "creator": "Mod Podge Rocks",
+      "url": "https://modpodgerocksblog.com/how-to-decoupage-with-mod-podge/",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Aplicación de papel o tejido sobre una superficie mediante adhesivo compatible y capas de acabado.",
+    "en": "Application of paper or fabric to a surface using a compatible adhesive and finishing coats."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar el alcance y las limitaciones de la técnica.",
+      "en": "Identify the technique's scope and limitations."
+    },
+    {
+      "es": "Reconocer qué documentación falta antes de convertirla en una guía publicable.",
+      "en": "Recognise which evidence is missing before turning it into a publishable guide."
+    }
+  ],
+  "content": {
+    "scope": {
+      "es": "Guía de planificación y referencia para productos concretos; la resistencia al agua, calor o desgaste depende del sellador y sustrato exactos.",
+      "en": "Planning and reference guide for specific products; water, heat and wear resistance depend on the exact sealer and substrate."
+    },
+    "prerequisites": {
+      "es": "Revisar la ficha del material y las herramientas exactas antes de redactar instrucciones de ejecución.",
+      "en": "Review the exact material and tool documentation before writing execution instructions."
+    },
+    "application": {
+      "es": "Personalización de cajas, paneles, bandejas y superficies decorativas; no se presume aptitud alimentaria ni impermeabilidad.",
+      "en": "Customising boxes, panels, trays and decorative surfaces; food-contact suitability and waterproofing are not assumed."
+    },
+    "steps": [
+      {
+        "es": "Identifica el sustrato y comprueba que está limpio, seco y compatible con el adhesivo.",
+        "en": "Identify the substrate and check that it is clean, dry and compatible with the adhesive."
+      },
+      {
+        "es": "Mide y prepara las piezas de papel o tejido antes de aplicar el adhesivo.",
+        "en": "Measure and prepare the paper or fabric pieces before applying adhesive."
+      },
+      {
+        "es": "Planifica el orden de capas, solapes y orientación del motivo.",
+        "en": "Plan layer order, overlaps and motif orientation."
+      },
+      {
+        "es": "Consulta las instrucciones del adhesivo exacto para aplicación, secado y número de capas.",
+        "en": "Consult the exact adhesive instructions for application, drying and number of coats."
+      },
+      {
+        "es": "Registra el sellador final y limita los claims de durabilidad a lo que declare el fabricante.",
+        "en": "Record the final sealer and limit durability claims to what the manufacturer states."
+      }
+    ],
+    "safety": {
+      "es": "Usar ventilación adecuada según el producto, evitar contacto ocular y no lijar acabados sin revisar su composición y controles.",
+      "en": "Use ventilation appropriate to the product, avoid eye contact and do not sand finishes without checking composition and controls."
+    },
+    "editorial_boundary": {
+      "es": "Contenido investigado y documental. No se afirma prueba física, revisión experta ni autorización comercial.",
+      "en": "Researched documentary content. No physical test, expert review or commercial clearance is claimed."
+    }
+  }
+}

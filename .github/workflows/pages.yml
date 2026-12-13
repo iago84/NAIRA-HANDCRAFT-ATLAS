@@ -22,6 +22,8 @@ jobs:
           python-version: "3.12"
       - name: Generate wirework encyclopedia page
         run: python scripts/build_wirework_page.py
+      - name: Generate twelve discipline pages
+        run: python scripts/build_discipline_pages.py
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:

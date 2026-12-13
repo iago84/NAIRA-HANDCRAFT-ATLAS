@@ -1,0 +1,753 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2026-12-13",
+  "title": "NAIRA HANDCRAFT ATLAS — Editorial product map v1",
+  "status": "outline_only",
+  "disclaimer": "Twelve bilingual product outlines for planning only. They are not finished manuals, approved patterns, legally reviewed products or sale-ready PDFs. Prices are intentionally null until cost and release work is complete.",
+  "products": [
+    {
+      "id": "wirework-editorial-product-outline-v1",
+      "discipline": "wirework",
+      "title": {
+        "es": "Guía de iniciación al alambrismo",
+        "en": "Wirework beginner guide"
+      },
+      "format": "PDF guide + practice workbook",
+      "audience": {
+        "es": "Principiantes en bisutería artesanal",
+        "en": "Principiantes en bisutería artesanal"
+      },
+      "promise": {
+        "es": "Begin with wire types, hand tools, basic loops and a small set of original jewellery concepts.",
+        "en": "Begin with wire types, hand tools, basic loops and a small set of original jewellery concepts."
+      },
+      "status": "outline_only",
+      "outline": [
+        {
+          "es": "Identificación de alambres y calibres",
+          "en": "Materials and product families"
+        },
+        {
+          "es": "Herramientas y límites",
+          "en": "Tools and manufacturer limits"
+        },
+        {
+          "es": "Lazo simple, lazo envuelto y asa decorativa",
+          "en": "Techniques and documented procedures"
+        },
+        {
+          "es": "Conectores, acabados e inspección",
+          "en": "Project planning and worksheets"
+        },
+        {
+          "es": "Tres proyectos de práctica y hojas de registro",
+          "en": "Safety, rights and release requirements"
+        }
+      ],
+      "asset_plan": [
+        "Original bilingual diagrams",
+        "Source-attributed reference links",
+        "Accessible layout and glossary",
+        "Project planning or observation worksheets"
+      ],
+      "evidence_gates": [
+        "Verificar aleación, calibre, compatibilidad de componentes y derechos de patrones/recursos.",
+        "Claim-level source review and bilingual editorial review",
+        "Rights review for every third-party visual and tutorial"
+      ],
+      "safety_boundary": {
+        "es": "El alcance del manual se limita a contenido documentado. No se afirma fabricación, prueba física, certificación ni aprobación experta.",
+        "en": "The manual scope is limited to documented content. No fabrication, physical testing, certification or expert approval is claimed."
+      },
+      "rights_boundary": {
+        "es": "Usar texto y diagramas originales de NAIRA; enlazar recursos externos y no copiar patrones, fotografías o vídeos sin permiso.",
+        "en": "Use original NAIRA text and diagrams; link to external resources and do not copy patterns, photos or videos without permission."
+      },
+      "commercial_readiness": "blocked_pending_review",
+      "price": null,
+      "related_techniques": []
+    },
+    {
+      "id": "cold-porcelain-editorial-product-outline-v1",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Flores y relieves botánicos en pasta de secado al aire",
+        "en": "Botanical flowers and reliefs in air-drying clay"
+      },
+      "format": "Illustrated PDF guide",
+      "audience": {
+        "es": "Principiantes en modelado decorativo",
+        "en": "Principiantes en modelado decorativo"
+      },
+      "promise": {
+        "es": "Learn to distinguish clay families and document product-specific botanical modelling techniques.",
+        "en": "Learn to distinguish clay families and document product-specific botanical modelling techniques."
+      },
+      "status": "outline_only",
+      "outline": [
+        {
+          "es": "Diferencias entre porcelana fría y arcillas comerciales",
+          "en": "Materials and product families"
+        },
+        {
+          "es": "Acondicionamiento y conservación según fabricante",
+          "en": "Tools and manufacturer limits"
+        },
+        {
+          "es": "Impresión botánica y formas florales",
+          "en": "Techniques and documented procedures"
+        },
+        {
+          "es": "Secado, contracción y acabados",
+          "en": "Project planning and worksheets"
+        },
+        {
+          "es": "Proyectos decorativos y hoja de control de producto",
+          "en": "Safety, rights and release requirements"
+        }
+      ],
+      "asset_plan": [
+        "Original bilingual diagrams",
+        "Source-attributed reference links",
+        "Accessible layout and glossary",
+        "Project planning or observation worksheets"
+      ],
+      "evidence_gates": [
+        "Distinguir producto comercial de porcelana fría tradicional; validar secado y seguridad del SKU exacto.",
+        "Claim-level source review and bilingual editorial review",
+        "Rights review for every third-party visual and tutorial"
+      ],
+      "safety_boundary": {
+        "es": "El alcance del manual se limita a contenido documentado. No se afirma fabricación, prueba física, certificación ni aprobación experta.",
+        "en": "The manual scope is limited to documented content. No fabrication, physical testing, certification or expert approval is claimed."
+      },
+      "rights_boundary": {
+        "es": "Usar texto y diagramas originales de NAIRA; enlazar recursos externos y no copiar patrones, fotografías o vídeos sin permiso.",
+        "en": "Use original NAIRA text and diagrams; link to external resources and do not copy patterns, photos or videos without permission."
+      },
+      "commercial_readiness": "blocked_pending_review",
+      "price": null,
+      "related_techniques": []
+    },
+    {
+      "id": "masks-editorial-product-outline-v1",
+      "discipline": "masks",
+      "title": {
+        "es": "Cuaderno de diseño de máscaras decorativas",
+        "en": "Decorative mask design workbook"
+      },
+      "format": "Design workbook + pattern sheets",
+      "audience": {
+        "es": "Creadores de decoración y cosplay",
+        "en": "Creadores de decoración y cosplay"
+      },
+      "promise": {
+        "es": "Plan original mask designs, patterns and finishing while clearly separating decorative use from protective equipment.",
+        "en": "Plan original mask designs, patterns and finishing while clearly separating decorative use from protective equipment."
+      },
+      "status": "outline_only",
+      "outline": [
+        {
+          "es": "Anatomía visual y brief de diseño",
+          "en": "Materials and product families"
+        },
+        {
+          "es": "Materiales: cartón, papel maché y termoplásticos",
+          "en": "Tools and manufacturer limits"
+        },
+        {
+          "es": "Patrones, simetría y composición",
+          "en": "Techniques and documented procedures"
+        },
+        {
+          "es": "Acabados y montaje decorativo",
+          "en": "Project planning and worksheets"
+        },
+        {
+          "es": "Visión, respiración, ajuste y límites de uso",
+          "en": "Safety, rights and release requirements"
+        }
+      ],
+      "asset_plan": [
+        "Original bilingual diagrams",
+        "Source-attributed reference links",
+        "Accessible layout and glossary",
+        "Project planning or observation worksheets"
+      ],
+      "evidence_gates": [
+        "No declarar PPE; revisar visión, respiración, ajuste y riesgos de calor/corte.",
+        "Claim-level source review and bilingual editorial review",
+        "Rights review for every third-party visual and tutorial"
+      ],
+      "safety_boundary": {
+        "es": "El alcance del manual se limita a contenido documentado. No se afirma fabricación, prueba física, certificación ni aprobación experta.",
+        "en": "The manual scope is limited to documented content. No fabrication, physical testing, certification or expert approval is claimed."
+      },
+      "rights_boundary": {
+        "es": "Usar texto y diagramas originales de NAIRA; enlazar recursos externos y no copiar patrones, fotografías o vídeos sin permiso.",
+        "en": "Use original NAIRA text and diagrams; link to external resources and do not copy patterns, photos or videos without permission."
+      },
+      "commercial_readiness": "blocked_pending_review",
+      "price": null,
+      "related_techniques": []
+    },
+    {
+      "id": "candles-editorial-product-outline-v1",
+      "discipline": "candles",
+      "title": {
+        "es": "Cuaderno técnico de desarrollo de velas",
+        "en": "Candle development technical workbook"
+      },
+      "format": "Research workbook + test log templates",
+      "audience": {
+        "es": "Creadores que investigan sistemas de vela",
+        "en": "Creadores que investigan sistemas de vela"
+      },
+      "promise": {
+        "es": "Organise wax, vessel, wick and fragrance evidence before any qualified burn testing.",
+        "en": "Organise wax, vessel, wick and fragrance evidence before any qualified burn testing."
+      },
+      "status": "outline_only",
+      "outline": [
+        {
+          "es": "Familias de ceras y documentación de producto",
+          "en": "Materials and product families"
+        },
+        {
+          "es": "Recipientes y compatibilidad",
+          "en": "Tools and manufacturer limits"
+        },
+        {
+          "es": "Selección documental de mecha",
+          "en": "Techniques and documented procedures"
+        },
+        {
+          "es": "Matriz de ensayo y registro de resultados",
+          "en": "Project planning and worksheets"
+        },
+        {
+          "es": "CLP/REACH, etiquetado y gates de seguridad",
+          "en": "Safety, rights and release requirements"
+        }
+      ],
+      "asset_plan": [
+        "Original bilingual diagrams",
+        "Source-attributed reference links",
+        "Accessible layout and glossary",
+        "Project planning or observation worksheets"
+      ],
+      "evidence_gates": [
+        "Bloqueado hasta documentos exactos, ensayo de ciclo completo, revisión de recipiente/mecha y CLP/REACH.",
+        "Claim-level source review and bilingual editorial review",
+        "Rights review for every third-party visual and tutorial"
+      ],
+      "safety_boundary": {
+        "es": "El alcance del manual se limita a contenido documentado. No se afirma fabricación, prueba física, certificación ni aprobación experta.",
+        "en": "The manual scope is limited to documented content. No fabrication, physical testing, certification or expert approval is claimed."
+      },
+      "rights_boundary": {
+        "es": "Usar texto y diagramas originales de NAIRA; enlazar recursos externos y no copiar patrones, fotografías o vídeos sin permiso.",
+        "en": "Use original NAIRA text and diagrams; link to external resources and do not copy patterns, photos or videos without permission."
+      },
+      "commercial_readiness": "blocked_pending_review",
+      "price": null,
+      "related_techniques": []
+    },
+    {
+      "id": "soap-editorial-product-outline-v1",
+      "discipline": "soap",
+      "title": {
+        "es": "Diseño visual de jabones melt-and-pour",
+        "en": "Melt-and-pour soap design guide"
+      },
+      "format": "Illustrated PDF guide + planning sheets",
+      "audience": {
+        "es": "Creadores principiantes de jabón decorativo",
+        "en": "Creadores principiantes de jabón decorativo"
+      },
+      "promise": {
+        "es": "Plan visual soap concepts with identified pre-made bases while keeping cosmetic compliance separate.",
+        "en": "Plan visual soap concepts with identified pre-made bases while keeping cosmetic compliance separate."
+      },
+      "status": "outline_only",
+      "outline": [
+        {
+          "es": "Bases pre-saponificadas y documentación",
+          "en": "Materials and product families"
+        },
+        {
+          "es": "Capas, relieves y composiciones",
+          "en": "Tools and manufacturer limits"
+        },
+        {
+          "es": "Pigmentos, fragancias e inclusiones: verificación",
+          "en": "Techniques and documented procedures"
+        },
+        {
+          "es": "Control documental y etiquetado",
+          "en": "Project planning and worksheets"
+        },
+        {
+          "es": "Límites cosméticos y requisitos UE",
+          "en": "Safety, rights and release requirements"
+        }
+      ],
+      "asset_plan": [
+        "Original bilingual diagrams",
+        "Source-attributed reference links",
+        "Accessible layout and glossary",
+        "Project planning or observation worksheets"
+      ],
+      "evidence_gates": [
+        "Bloqueado hasta evaluación de seguridad, persona responsable, PIF, etiquetado y CPNP cuando corresponda.",
+        "Claim-level source review and bilingual editorial review",
+        "Rights review for every third-party visual and tutorial"
+      ],
+      "safety_boundary": {
+        "es": "El alcance del manual se limita a contenido documentado. No se afirma fabricación, prueba física, certificación ni aprobación experta.",
+        "en": "The manual scope is limited to documented content. No fabrication, physical testing, certification or expert approval is claimed."
+      },
+      "rights_boundary": {
+        "es": "Usar texto y diagramas originales de NAIRA; enlazar recursos externos y no copiar patrones, fotografías o vídeos sin permiso.",
+        "en": "Use original NAIRA text and diagrams; link to external resources and do not copy patterns, photos or videos without permission."
+      },
+      "commercial_readiness": "blocked_pending_review",
+      "price": null,
+      "related_techniques": []
+    },
+    {
+      "id": "perfumery-editorial-product-outline-v1",
+      "discipline": "perfumery",
+      "title": {
+        "es": "Diario de evaluación olfativa",
+        "en": "Fragrance evaluation journal"
+      },
+      "format": "Printable journal + reference guide",
+      "audience": {
+        "es": "Estudiantes de perfumería y aficionados",
+        "en": "Estudiantes de perfumería y aficionados"
+      },
+      "promise": {
+        "es": "Build a structured, non-skin-contact record for fragrance families and blotter observations.",
+        "en": "Build a structured, non-skin-contact record for fragrance families and blotter observations."
+      },
+      "status": "outline_only",
+      "outline": [
+        {
+          "es": "Familias olfativas y vocabulario",
+          "en": "Materials and product families"
+        },
+        {
+          "es": "Identidad y documentación de materias primas",
+          "en": "Tools and manufacturer limits"
+        },
+        {
+          "es": "Evaluación comparativa en blotter",
+          "en": "Techniques and documented procedures"
+        },
+        {
+          "es": "Registro temporal y consistencia descriptiva",
+          "en": "Project planning and worksheets"
+        },
+        {
+          "es": "IFRA, alérgenos y marco cosmético UE",
+          "en": "Safety, rights and release requirements"
+        }
+      ],
+      "asset_plan": [
+        "Original bilingual diagrams",
+        "Source-attributed reference links",
+        "Accessible layout and glossary",
+        "Project planning or observation worksheets"
+      ],
+      "evidence_gates": [
+        "Bloqueado hasta SDS, IFRA aplicable, alérgenos y requisitos cosméticos de UE.",
+        "Claim-level source review and bilingual editorial review",
+        "Rights review for every third-party visual and tutorial"
+      ],
+      "safety_boundary": {
+        "es": "El alcance del manual se limita a contenido documentado. No se afirma fabricación, prueba física, certificación ni aprobación experta.",
+        "en": "The manual scope is limited to documented content. No fabrication, physical testing, certification or expert approval is claimed."
+      },
+      "rights_boundary": {
+        "es": "Usar texto y diagramas originales de NAIRA; enlazar recursos externos y no copiar patrones, fotografías o vídeos sin permiso.",
+        "en": "Use original NAIRA text and diagrams; link to external resources and do not copy patterns, photos or videos without permission."
+      },
+      "commercial_readiness": "blocked_pending_review",
+      "price": null,
+      "related_techniques": []
+    },
+    {
+      "id": "incense-editorial-product-outline-v1",
+      "discipline": "incense",
+      "title": {
+        "es": "Atlas de materias primas y procesos del incienso",
+        "en": "Incense raw materials and process atlas"
+      },
+      "format": "Illustrated research atlas",
+      "audience": {
+        "es": "Investigadores de ambientación aromática",
+        "en": "Investigadores de ambientación aromática"
+      },
+      "promise": {
+        "es": "Understand raw-material categories and industrial process stages without providing unverified home formulas.",
+        "en": "Understand raw-material categories and industrial process stages without providing unverified home formulas."
+      },
+      "status": "outline_only",
+      "outline": [
+        {
+          "es": "Maderas, resinas y botánicos",
+          "en": "Materials and product families"
+        },
+        {
+          "es": "Aglutinantes y formatos: mapa documental",
+          "en": "Tools and manufacturer limits"
+        },
+        {
+          "es": "Conformado y secado a nivel de proceso",
+          "en": "Techniques and documented procedures"
+        },
+        {
+          "es": "Soportes y presentación",
+          "en": "Project planning and worksheets"
+        },
+        {
+          "es": "Humo, ventilación y exposición respiratoria",
+          "en": "Safety, rights and release requirements"
+        }
+      ],
+      "asset_plan": [
+        "Original bilingual diagrams",
+        "Source-attributed reference links",
+        "Accessible layout and glossary",
+        "Project planning or observation worksheets"
+      ],
+      "evidence_gates": [
+        "Bloqueado para instrucciones de combustión hasta evaluar humo, ventilación y exposición.",
+        "Claim-level source review and bilingual editorial review",
+        "Rights review for every third-party visual and tutorial"
+      ],
+      "safety_boundary": {
+        "es": "El alcance del manual se limita a contenido documentado. No se afirma fabricación, prueba física, certificación ni aprobación experta.",
+        "en": "The manual scope is limited to documented content. No fabrication, physical testing, certification or expert approval is claimed."
+      },
+      "rights_boundary": {
+        "es": "Usar texto y diagramas originales de NAIRA; enlazar recursos externos y no copiar patrones, fotografías o vídeos sin permiso.",
+        "en": "Use original NAIRA text and diagrams; link to external resources and do not copy patterns, photos or videos without permission."
+      },
+      "commercial_readiness": "blocked_pending_review",
+      "price": null,
+      "related_techniques": []
+    },
+    {
+      "id": "recycling-editorial-product-outline-v1",
+      "discipline": "recycling",
+      "title": {
+        "es": "Manual de construcción modular con cartón recuperado",
+        "en": "Reclaimed cardboard modular construction guide"
+      },
+      "format": "PDF guide + project sheets",
+      "audience": {
+        "es": "Principiantes en upcycling",
+        "en": "Principiantes en upcycling"
+      },
+      "promise": {
+        "es": "Design lightweight organisers and sculptural forms using reclaimed cardboard and documented joining concepts.",
+        "en": "Design lightweight organisers and sculptural forms using reclaimed cardboard and documented joining concepts."
+      },
+      "status": "outline_only",
+      "outline": [
+        {
+          "es": "Clasificación y limpieza del cartón",
+          "en": "Materials and product families"
+        },
+        {
+          "es": "Módulos, formas y uniones",
+          "en": "Tools and manufacturer limits"
+        },
+        {
+          "es": "Composición y estabilidad conceptual",
+          "en": "Techniques and documented procedures"
+        },
+        {
+          "es": "Tres proyectos de baja carga",
+          "en": "Project planning and worksheets"
+        },
+        {
+          "es": "Límites de resistencia, bordes y reutilización segura",
+          "en": "Safety, rights and release requirements"
+        }
+      ],
+      "asset_plan": [
+        "Original bilingual diagrams",
+        "Source-attributed reference links",
+        "Accessible layout and glossary",
+        "Project planning or observation worksheets"
+      ],
+      "evidence_gates": [
+        "Verificar procedencia, contaminación, bordes y límites de carga.",
+        "Claim-level source review and bilingual editorial review",
+        "Rights review for every third-party visual and tutorial"
+      ],
+      "safety_boundary": {
+        "es": "El alcance del manual se limita a contenido documentado. No se afirma fabricación, prueba física, certificación ni aprobación experta.",
+        "en": "The manual scope is limited to documented content. No fabrication, physical testing, certification or expert approval is claimed."
+      },
+      "rights_boundary": {
+        "es": "Usar texto y diagramas originales de NAIRA; enlazar recursos externos y no copiar patrones, fotografías o vídeos sin permiso.",
+        "en": "Use original NAIRA text and diagrams; link to external resources and do not copy patterns, photos or videos without permission."
+      },
+      "commercial_readiness": "blocked_pending_review",
+      "price": null,
+      "related_techniques": []
+    },
+    {
+      "id": "textile-editorial-product-outline-v1",
+      "discipline": "textile",
+      "title": {
+        "es": "Puntadas esenciales y reparación textil",
+        "en": "Essential stitches and textile mending"
+      },
+      "format": "Illustrated PDF guide + stitch sampler sheets",
+      "audience": {
+        "es": "Principiantes en costura manual",
+        "en": "Principiantes en costura manual"
+      },
+      "promise": {
+        "es": "Learn foundational hand stitches and plan small repair and embroidery projects.",
+        "en": "Learn foundational hand stitches and plan small repair and embroidery projects."
+      },
+      "status": "outline_only",
+      "outline": [
+        {
+          "es": "Tejidos, hilos, agujas y herramientas",
+          "en": "Materials and product families"
+        },
+        {
+          "es": "Running stitch, backstitch and finishing",
+          "en": "Tools and manufacturer limits"
+        },
+        {
+          "es": "Tensión, remates y bordes",
+          "en": "Techniques and documented procedures"
+        },
+        {
+          "es": "Muestrario de puntadas y reparación",
+          "en": "Project planning and worksheets"
+        },
+        {
+          "es": "Seguridad con agujas y herramientas",
+          "en": "Safety, rights and release requirements"
+        }
+      ],
+      "asset_plan": [
+        "Original bilingual diagrams",
+        "Source-attributed reference links",
+        "Accessible layout and glossary",
+        "Project planning or observation worksheets"
+      ],
+      "evidence_gates": [
+        "Revisar seguridad de herramientas, materiales y resistencia antes de claims de durabilidad.",
+        "Claim-level source review and bilingual editorial review",
+        "Rights review for every third-party visual and tutorial"
+      ],
+      "safety_boundary": {
+        "es": "El alcance del manual se limita a contenido documentado. No se afirma fabricación, prueba física, certificación ni aprobación experta.",
+        "en": "The manual scope is limited to documented content. No fabrication, physical testing, certification or expert approval is claimed."
+      },
+      "rights_boundary": {
+        "es": "Usar texto y diagramas originales de NAIRA; enlazar recursos externos y no copiar patrones, fotografías o vídeos sin permiso.",
+        "en": "Use original NAIRA text and diagrams; link to external resources and do not copy patterns, photos or videos without permission."
+      },
+      "commercial_readiness": "blocked_pending_review",
+      "price": null,
+      "related_techniques": []
+    },
+    {
+      "id": "resins-editorial-product-outline-v1",
+      "discipline": "resins",
+      "title": {
+        "es": "Guía documental de selección y seguridad de resinas",
+        "en": "Resin selection and safety documentation guide"
+      },
+      "format": "Technical research workbook",
+      "audience": {
+        "es": "Creadores que investigan resina artística",
+        "en": "Creadores que investigan resina artística"
+      },
+      "promise": {
+        "es": "Compare exact resin systems through SDS/TDS and safety gates without teaching unverified mixing or curing procedures.",
+        "en": "Compare exact resin systems through SDS/TDS and safety gates without teaching unverified mixing or curing procedures."
+      },
+      "status": "outline_only",
+      "outline": [
+        {
+          "es": "Familias de resinas y aplicaciones",
+          "en": "Materials and product families"
+        },
+        {
+          "es": "Lectura de SDS y TDS de componentes A/B",
+          "en": "Tools and manufacturer limits"
+        },
+        {
+          "es": "Compatibilidad, curado y límites declarados",
+          "en": "Techniques and documented procedures"
+        },
+        {
+          "es": "Muestras comerciales ya curadas",
+          "en": "Project planning and worksheets"
+        },
+        {
+          "es": "Sensibilización, EPI y residuos",
+          "en": "Safety, rights and release requirements"
+        }
+      ],
+      "asset_plan": [
+        "Original bilingual diagrams",
+        "Source-attributed reference links",
+        "Accessible layout and glossary",
+        "Project planning or observation worksheets"
+      ],
+      "evidence_gates": [
+        "Bloqueado hasta SDS/TDS exactas, evaluación de exposición, EPI y gestión de residuos.",
+        "Claim-level source review and bilingual editorial review",
+        "Rights review for every third-party visual and tutorial"
+      ],
+      "safety_boundary": {
+        "es": "El alcance del manual se limita a contenido documentado. No se afirma fabricación, prueba física, certificación ni aprobación experta.",
+        "en": "The manual scope is limited to documented content. No fabrication, physical testing, certification or expert approval is claimed."
+      },
+      "rights_boundary": {
+        "es": "Usar texto y diagramas originales de NAIRA; enlazar recursos externos y no copiar patrones, fotografías o vídeos sin permiso.",
+        "en": "Use original NAIRA text and diagrams; link to external resources and do not copy patterns, photos or videos without permission."
+      },
+      "commercial_readiness": "blocked_pending_review",
+      "price": null,
+      "related_techniques": []
+    },
+    {
+      "id": "miniatures-editorial-product-outline-v1",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Dioramas y pintura de miniaturas para principiantes",
+        "en": "Beginner miniatures and diorama guide"
+      },
+      "format": "Illustrated PDF guide + planning sheets",
+      "audience": {
+        "es": "Aficionados al modelismo",
+        "en": "Aficionados al modelismo"
+      },
+      "promise": {
+        "es": "Plan a small diorama and learn source-backed painting concepts such as dry brushing.",
+        "en": "Plan a small diorama and learn source-backed painting concepts such as dry brushing."
+      },
+      "status": "outline_only",
+      "outline": [
+        {
+          "es": "Escalas, composición y narrativa",
+          "en": "Materials and product families"
+        },
+        {
+          "es": "Estructuras y materiales de escenografía",
+          "en": "Tools and manufacturer limits"
+        },
+        {
+          "es": "Pintura base, capas y pincel seco",
+          "en": "Techniques and documented procedures"
+        },
+        {
+          "es": "Paisaje, textura y presentación",
+          "en": "Project planning and worksheets"
+        },
+        {
+          "es": "Adhesivos, pinturas y ventilación",
+          "en": "Safety, rights and release requirements"
+        }
+      ],
+      "asset_plan": [
+        "Original bilingual diagrams",
+        "Source-attributed reference links",
+        "Accessible layout and glossary",
+        "Project planning or observation worksheets"
+      ],
+      "evidence_gates": [
+        "Revisar pinturas, adhesivos, polvo y ventilación; no incluir cableado de red.",
+        "Claim-level source review and bilingual editorial review",
+        "Rights review for every third-party visual and tutorial"
+      ],
+      "safety_boundary": {
+        "es": "El alcance del manual se limita a contenido documentado. No se afirma fabricación, prueba física, certificación ni aprobación experta.",
+        "en": "The manual scope is limited to documented content. No fabrication, physical testing, certification or expert approval is claimed."
+      },
+      "rights_boundary": {
+        "es": "Usar texto y diagramas originales de NAIRA; enlazar recursos externos y no copiar patrones, fotografías o vídeos sin permiso.",
+        "en": "Use original NAIRA text and diagrams; link to external resources and do not copy patterns, photos or videos without permission."
+      },
+      "commercial_readiness": "blocked_pending_review",
+      "price": null,
+      "related_techniques": []
+    },
+    {
+      "id": "decor-editorial-product-outline-v1",
+      "discipline": "decor",
+      "title": {
+        "es": "Decoupage y decoración mixta",
+        "en": "Decoupage and mixed-media decor guide"
+      },
+      "format": "PDF guide + project workbook",
+      "audience": {
+        "es": "Principiantes en decoración artesanal",
+        "en": "Principiantes en decoración artesanal"
+      },
+      "promise": {
+        "es": "Plan layered paper decoration and mixed-media projects with product-specific adhesive and finish checks.",
+        "en": "Plan layered paper decoration and mixed-media projects with product-specific adhesive and finish checks."
+      },
+      "status": "outline_only",
+      "outline": [
+        {
+          "es": "Sustratos y preparación de superficies",
+          "en": "Materials and product families"
+        },
+        {
+          "es": "Selección de papel, tejido y adhesivos",
+          "en": "Tools and manufacturer limits"
+        },
+        {
+          "es": "Composición y aplicación por capas",
+          "en": "Techniques and documented procedures"
+        },
+        {
+          "es": "Sellado y conservación según fabricante",
+          "en": "Project planning and worksheets"
+        },
+        {
+          "es": "Derechos de imágenes y claims de durabilidad",
+          "en": "Safety, rights and release requirements"
+        }
+      ],
+      "asset_plan": [
+        "Original bilingual diagrams",
+        "Source-attributed reference links",
+        "Accessible layout and glossary",
+        "Project planning or observation worksheets"
+      ],
+      "evidence_gates": [
+        "Revisar compatibilidad de adhesivo/sustrato y derechos de imágenes o motivos.",
+        "Claim-level source review and bilingual editorial review",
+        "Rights review for every third-party visual and tutorial"
+      ],
+      "safety_boundary": {
+        "es": "El alcance del manual se limita a contenido documentado. No se afirma fabricación, prueba física, certificación ni aprobación experta.",
+        "en": "The manual scope is limited to documented content. No fabrication, physical testing, certification or expert approval is claimed."
+      },
+      "rights_boundary": {
+        "es": "Usar texto y diagramas originales de NAIRA; enlazar recursos externos y no copiar patrones, fotografías o vídeos sin permiso.",
+        "en": "Use original NAIRA text and diagrams; link to external resources and do not copy patterns, photos or videos without permission."
+      },
+      "commercial_readiness": "blocked_pending_review",
+      "price": null,
+      "related_techniques": []
+    }
+  ]
+}

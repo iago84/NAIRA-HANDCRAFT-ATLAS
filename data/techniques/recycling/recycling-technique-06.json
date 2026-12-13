@@ -1,0 +1,93 @@
+{
+  "id": "recycling-cardboard-modular-construction",
+  "record_type": "technique",
+  "title": {
+    "es": "Composición modular con cartón recuperado",
+    "en": "Modular construction with reclaimed cardboard"
+  },
+  "status": "research",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "harvard-project-zero-cardboard-construction",
+      "title": "Cardboard Construction",
+      "creator": "Harvard Project Zero",
+      "url": "https://pz.harvard.edu/resources/cardboard-construction",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Diseño de estructuras tridimensionales ligeras a partir de formas de cartón, clips, cinta y uniones planificadas.",
+    "en": "Design of lightweight three-dimensional structures using cardboard shapes, clips, tape and planned joins."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar el alcance y las limitaciones de la técnica.",
+      "en": "Identify the technique's scope and limitations."
+    },
+    {
+      "es": "Reconocer qué documentación falta antes de convertirla en una guía publicable.",
+      "en": "Recognise which evidence is missing before turning it into a publishable guide."
+    }
+  ],
+  "content": {
+    "scope": {
+      "es": "Actividad educativa de construcción y exploración formal; no es un diseño estructural ni soporta cargas certificadas.",
+      "en": "An educational construction and form-exploration activity; not a structural design or certified load-bearing system."
+    },
+    "prerequisites": {
+      "es": "Revisar la ficha del material y las herramientas exactas antes de redactar instrucciones de ejecución.",
+      "en": "Review the exact material and tool documentation before writing execution instructions."
+    },
+    "application": {
+      "es": "Organizadores, esculturas y elementos decorativos de baja carga.",
+      "en": "Organisers, sculptures and low-load decorative objects."
+    },
+    "steps": [
+      {
+        "es": "Clasifica cartón limpio por grosor, forma y estado; descarta material contaminado o húmedo.",
+        "en": "Sort clean cardboard by thickness, shape and condition; discard contaminated or damp material."
+      },
+      {
+        "es": "Define una composición con módulos geométricos y un objetivo de uso decorativo.",
+        "en": "Define a composition using geometric modules and a decorative purpose."
+      },
+      {
+        "es": "Dibuja las uniones previstas y decide si serán plegadas, encajadas o sujetas con clips/cinta.",
+        "en": "Draw the intended joins and decide whether they will be folded, slotted or held with clips/tape."
+      },
+      {
+        "es": "Planifica una secuencia de montaje que mantenga los bordes cortantes y herramientas fuera de zonas de riesgo.",
+        "en": "Plan an assembly sequence that keeps sharp edges and tools away from hazardous areas."
+      },
+      {
+        "es": "Etiqueta el resultado como propuesta ligera sin resistencia ni capacidad de carga verificadas.",
+        "en": "Label the result as a lightweight proposal with no verified strength or load capacity."
+      }
+    ],
+    "safety": {
+      "es": "Controlar cortes y polvo; no reutilizar envases con residuos peligrosos ni afirmar aptitud alimentaria. No diseñar para cargas humanas o estructurales.",
+      "en": "Control cuts and dust; do not reuse containers with hazardous residues or claim food-contact suitability. Do not design for human or structural loads."
+    },
+    "editorial_boundary": {
+      "es": "Contenido investigado y documental. No se afirma prueba física, revisión experta ni autorización comercial.",
+      "en": "Researched documentary content. No physical test, expert review or commercial clearance is claimed."
+    }
+  }
+}

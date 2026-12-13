@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "discipline_id": "wirework",
   "records": [
     "data/materials/wirework/aluminium-wire.json",
@@ -38,6 +38,7 @@
     "data/tools/wirework/wirework-mandrel-set.json",
     "data/tools/wirework/wirework-measuring-tools.json",
     "data/tools/wirework/wirework-nylon-jaw-pliers.json",
-    "data/tools/wirework/wirework-round-nose-pliers.json"
+    "data/tools/wirework/wirework-round-nose-pliers.json",
+    "data/techniques/wirework/wrapped-bail.json"
   ]
 }
