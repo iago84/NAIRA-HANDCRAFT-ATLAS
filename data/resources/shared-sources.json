@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-13",
-  "version": 1,
+  "version": 2,
   "rights_default": "link_only",
   "records": [
     {
@@ -1629,6 +1629,190 @@
       "relevance": "Spanish testing-laboratory overview describes European candle safety standards EN 15493, EN 15494 and EN 15426 and examples of fire, product and soot tests.",
       "limitations": "Service overview, not the standards themselves or legal advice. Verify current standards editions, scope and applicability with a competent conformity specialist.",
       "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "resinpro-artpro-part-b-sds-2018",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "ART PRO DELUXE Part B safety data sheet (compiled 20/06/2018)",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/wp-content/uploads/2019/12/FDS-ART-PRO-DELUXE-parte-B.es_.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Supplier PDF classifies Part B H302+H332, H412, H318, H314 and H317; SDS says industrial-only use. Old revision and scope discrepancy with TDS; request current A/B SDS and written supplier clarification."
+    },
+    {
+      "id": "resinpro-artpro-tds-2023",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "ART PRO DELUXE technical data sheet rev. 04/08/2023",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/wp-content/uploads/2019/12/TDS-ART-PRO-DELUXE.es-1.pdf",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "TDS states two-part solvent-free high-viscosity epoxy, A:B 100:70 by weight and product-specific working/cure data. Not independently tested; applicability/currentness must be confirmed."
+    },
+    {
+      "id": "stephenson-crystal-st-sds-2020",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "CRYSTAL ST Melt & Pour clear base SDS revision 9 (31/01/2020)",
+      "creator": "Stephenson via Cosy Owl",
+      "url": "https://cosyowl.com/wp-content/uploads/pdf/Melt-Pour-ST-Clear-Base-1KG-R00562-MSDS.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Exact Stephenson base identified in supplier index as TSOA-CBSE-BSTE-NSTS. SDS rev 9 dated 31/01/2020; request current EU revision and accompanying INCI/product declaration."
+    },
+    {
+      "id": "quimipur-naoh-pearls-sds-2024",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Sodium hydroxide pearls SDS revision 2 (09/04/2024)",
+      "creator": "Quimipur",
+      "url": "https://quimipur.com/wp-content/uploads/2024/10/SODIO-HIDROXIDO-PERLAS-Espanol.pdf",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Product-specific NaOH pearls SDS under EU 2020/878; corrosive. Use only for exact grade/SKU and task-specific assessment; not a soap formula."
+    },
+    {
+      "id": "cosyowl-lemon-lavender-ifra-51-2024",
+      "discipline_scope": [
+        "perfumery",
+        "candles",
+        "soap"
+      ],
+      "title": "Lemon & Lavender IFRA certificate (51st Amendment; issued 09/02/2024)",
+      "creator": "Cosy Owl",
+      "url": "https://cosyowl.com/wp-content/uploads/pdf/lemon-lavender-TCDL-CFRA-BOWL-NLAL_IFRA.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Exact code TCDL-CFRA-BOWL-NLAL; historical category limits only. Not a comprehensive safety assessment and not current until latest amendment verified. SDS and allergen declaration listed separately."
+    },
+    {
+      "id": "perfumedom-product-document-library",
+      "discipline_scope": [
+        "perfumery",
+        "candles",
+        "soap"
+      ],
+      "title": "Product-specific fragrance SDS, IFRA and allergen documentation library",
+      "creator": "Perfumedom",
+      "url": "https://perfumedom.com/fragrance-oil-technical-data-sheets/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Supplier says raw-material documents include SDS, IFRA, allergen declaration and CoA where available. Finished-product CPSR, CLP, UFI/PCN and labels remain manufacturer responsibilities."
+    },
+    {
+      "id": "vwr-ethanol-96-20905-sds-2023",
+      "discipline_scope": [
+        "perfumery"
+      ],
+      "title": "Ethanol 96% vol Ph.Eur. 20905 SDS v7.6 (19/12/2023)",
+      "creator": "VWR / Avantor",
+      "url": "https://digitalassets.avantorsciences.com/adaptivemedia/rendition?clid=SAPDAM&id=e2b10e07494fc96be3cb781ea7eb03bb71f9d56c&prid=original&vid=07550ac1dc84aff796aac2d3e10f889830258a9c",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "SDS classifies H225 and H319; intended use chemical reagent and not consumer use. Hazard reference only, not a recommended consumer perfumery solvent."
+    },
+    {
+      "id": "kerasoy-4130-kerax-tds-2017",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "KeraSoy Container TDS v1.0 (prepared 28/02/2017)",
+      "creator": "Kerax via Cosy Owl",
+      "url": "https://cosyowl.com/wp-content/uploads/pdf/kerax-4130-kerasoy-container_TDS.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Applies to KeraSoy Container; old revision with no later revision date. States each container/wax/dye/fragrance/wick combination must be tested. Confirm currentness with supplier."
+    },
+    {
+      "id": "naturcera-premium-soy-wax-technical",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Premium Soy Wax for Candles SKU NC-CER-017-001KG and technical document listing",
+      "creator": "Naturcera",
+      "url": "https://naturcera.com/en-eu/collections/waxes/products/premium-soy-wax-for-candles",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Product page lists TDS and SDS for exact SKU; PDFs/revisions still need extraction. Marketing claims are not Atlas test results."
+    },
+    {
+      "id": "candlescience-wick-guide-testing",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Candle wick selection and burn-testing guide",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/wick-guide/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
+      "limitations": "Wick chart is a starting point only; supplier advises burn testing because wax, diameter, fragrance, dye and additives change wick performance."
     }
   ]
 }
