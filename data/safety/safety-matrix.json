@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12",
-  "version": 1,
+  "generated_at": "2026-12-13",
+  "version": 2,
   "disclaimer": "Preliminary editorial hazard map only. Not a complete risk assessment, legal opinion, or evidence of testing. Controls must be selected for exact product, materials, work setting and intended market.",
   "jurisdiction": "EU/Spain baseline with international guidance clearly identified",
   "disciplines": {
@@ -35,8 +35,8 @@
       "risk_level": "high",
       "hazards": "Open flame, hot wax, vessel failure, wick instability, soot/emissions, fragrance sensitisation and hazardous mixture classification.",
       "preliminary_controls": "Follow exact wax/fragrance SDS and technical data; controlled heat source; fire-safe test area; keep combustibles away; document wick/vessel/combustion trials; no assumed fragrance loads or wick sizes.",
-      "regulatory_and_documentary_checks": "REACH/CLP mixture assessment using ingredient classifications and concentrations; supplier SDS; labelling/packaging where duties trigger; latest ECHA candle guidance.",
-      "release_gate": "No commercial or burn-performance claim before repeatable full-life testing of exact wax/wick/fragrance/dye/vessel.",
+      "regulatory_and_documentary_checks": "Exact wax TDS/SDS where applicable, fragrance SDS/CLP and use limits, wick and vessel specifications, finished mixture classification, REACH/CLP, GPSR and applicable current editions of EN 15426/15493/15494.",
+      "release_gate": "Blocked for commercial safety/performance claims pending exact wax/fragrance/wick/vessel full-system repeatable burn tests, CLP mixture assessment, labels/instructions and applicable current EN test evidence. No generic wick/load/vessel claims. See docs/BATCH_07_SAFETY_DOSSIERS_TRANCHE_02.md.",
       "status": "preliminary_research_only",
       "professional_review_required": true
     },
@@ -44,8 +44,8 @@
       "risk_level": "high",
       "hazards": "Sodium/potassium hydroxide corrosive burns and eye injury; heat/aerosol on dilution; fragrance/pigment sensitisation; stability and cosmetic risks.",
       "preliminary_controls": "Prefer pre-made melt-and-pour for introductory demonstrations; alkali process requires training, exact SDS, suitable chemical PPE, dedicated ventilated area and emergency rinse/eyewash plan; never improvise ratios.",
-      "regulatory_and_documentary_checks": "For skin cosmetics in EU: Regulation 1223/2009, safety assessment, responsible person, product information file, labelling and CPNP as applicable.",
-      "release_gate": "No lye recipe, skin-safety or commercial readiness claim without formulation-specific qualified review and required cosmetic compliance.",
+      "regulatory_and_documentary_checks": "Exact NaOH SDS/concentration, oils/additives/fragrance documents, formula and process record; EU Cosmetics Regulation 1223/2009, safety assessment, responsible person, PIF, labelling and CPNP where product is a cosmetic.",
+      "release_gate": "Blocked for cold/hot-process recipes pending exact formula and alkali process review, task-specific emergency controls and competent reviewer. Skin-use commercial claims blocked until responsible person, CPSR, PIF, compliant label and CPNP duties are verified. See docs/BATCH_07_SAFETY_DOSSIERS_TRANCHE_02.md.",
       "status": "preliminary_research_only",
       "professional_review_required": true
     },
@@ -53,8 +53,8 @@
       "risk_level": "high",
       "hazards": "Skin sensitisation/allergy, eye exposure, flammable alcohol/solvents, inhalation, container incompatibility, phototoxicity or ingredient restrictions.",
       "preliminary_controls": "Use supplier SDS and exact intended-use IFRA documentation; ventilate; keep ignition sources away from flammable liquids; protect eyes/skin; segregate and label raw materials; no universal dilution percentages.",
-      "regulatory_and_documentary_checks": "Cosmetics Regulation 1223/2009 when intended for skin; IFRA is supplementary industry risk management, not a substitute for safety assessment or law; CLP/REACH may also apply.",
-      "release_gate": "No skin-use formula or sale until exact formula, exposure, category, assessor and legal obligations are reviewed.",
+      "regulatory_and_documentary_checks": "Exact ingredient SDS, CAS/INCI, supplier allergen declaration, IFRA certificate for intended category and current amendment, ethanol SDS, formula exposure assessment; Cosmetics Regulation 1223/2009 and Regulation 2023/1545 Annex III where skin-use.",
+      "release_gate": "Blocked for skin-use formulas/sale pending exact quantitative formula, category-specific IFRA information, allergen calculation, flammability assessment and qualified cosmetic safety assessment plus EU responsible-person/PIF/label/CPNP review. See docs/BATCH_07_SAFETY_DOSSIERS_TRANCHE_02.md.",
       "status": "preliminary_research_only",
       "professional_review_required": true
     },
@@ -89,8 +89,8 @@
       "risk_level": "high",
       "hazards": "Uncured epoxy skin contact and sensitisation; eye splash; inhalation with sprays/volatile components; exotherm; sanding dust; waste hazards.",
       "preliminary_controls": "Use exact SDS/TDS; separate mixing area; compatible gloves/eye protection as SDS specifies; respiratory protection only per hazard assessment/product instructions; avoid skin contact and uncontrolled sanding dust.",
-      "regulatory_and_documentary_checks": "REACH/CLP classification and labelling for supplied substances/mixtures; workplace exposure controls; waste disposal per local rules.",
-      "release_gate": "No generic 'safe resin' or PPE recipe; require product-specific assessment and documented cure controls.",
+      "regulatory_and_documentary_checks": "Exact market/SKU SDS for each component and TDS revision; document mix ratio, pot life, maximum pour depth, cure and waste instructions; REACH/CLP and workplace exposure duties; source sections/pages; named reviewer and residual-risk record.",
+      "release_gate": "Blocked: exact SKU/component A+B SDS and TDS, task-based exposure/control review by competent chemical-safety or occupational-hygiene reviewer, and project-specific cure/exotherm/dust evidence where relevant. No generic PPE, ratio or cure claims. See docs/BATCH_07_SAFETY_DOSSIERS_TRANCHE_02.md.",
       "status": "preliminary_research_only",
       "professional_review_required": true
     },
