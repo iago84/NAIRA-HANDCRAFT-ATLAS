@@ -28,3 +28,8 @@ Added 96 original design concept briefs (8 visual families × 12 disciplines) in
 ## Batch 06 — tutorial curation tranche 01 — 2026-12-13
 
 Added nine source-register records covering cold porcelain modelling, masks, incense, recycling and mixed decoration. Together with the initial candidates, the pass now identifies useful resources across most disciplines, but the five-individual-tutorial-per-discipline target is not met. Discovery indexes and safety guides are not counted as making tutorials. Miniatures still has no qualifying tutorial in this tranche. No rights permissions, physical tests or commercial approvals were inferred. Full discipline-by-discipline assessment: `docs/BATCH_06_TUTORIAL_CURATION_TRANCHE_01.md`.
+
+## Batch 06 — tutorial curation tranche 02 — 2026-12-13
+
+Added 14 curated source records across miniatures, textile, perfumery, soap and incense; the shared source register now contains 76 records. Coverage includes an individual miniature-painting video, Spanish hand-embroidery tutorial, embroidery learning resources, professional perfumery training, cold- and hot-process soap education, and incense process/occupational-health references. Collections and indexes remain discovery-only and are not counted as individual tutorials. High-risk soap, perfumery and incense content remains blocked from instructional/commercial publication pending exact product documentation, competent safety review and applicable EU compliance checks. No rights permissions, physical tests or expert approvals were inferred. See `docs/BATCH_06_TUTORIAL_CURATION_TRANCHE_02.md`.
+
