@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title desc">
+  <title id="title">Simple wire loop — conceptual sequence</title>
+  <desc id="desc">Four schematic stages: straight wire, bend, loop formation and trimmed tail. Not to scale and not a verified instruction.</desc>
+  <rect width="1400" height="520" fill="#FBF8F2"/>
+  <text x="64" y="68" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#292724">SIMPLE WIRE LOOP / LAZO SIMPLE</text>
+  <text x="64" y="104" font-family="Arial,sans-serif" font-size="17" fill="#70695F">Concept schematic · Not to scale · Confirm dimensions and technique before instructional publication</text>
+  <g stroke="#B87333" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M110 280 H350"/>
+    <path d="M445 280 H550 Q590 280 590 240 V190"/>
+    <path d="M690 280 H790 Q850 280 850 220 Q850 160 790 160 Q730 160 730 220 Q730 280 790 280 H850"/>
+    <path d="M1000 280 H1080 Q1140 280 1140 220 Q1140 160 1080 160 Q1020 160 1020 220 Q1020 280 1080 280 H1160"/>
+  </g>
+  <g fill="#292724" font-family="Arial,sans-serif" font-size="22" font-weight="700">
+    <text x="230" y="365" text-anchor="middle">01 · STRAIGHT</text>
+    <text x="520" y="365" text-anchor="middle">02 · BEND</text>
+    <text x="790" y="365" text-anchor="middle">03 · FORM LOOP</text>
+    <text x="1080" y="365" text-anchor="middle">04 · FINISH</text>
+  </g>
+  <g fill="#70695F" font-family="Arial,sans-serif" font-size="16">
+    <text x="230" y="397" text-anchor="middle">Wire segment</text>
+    <text x="520" y="397" text-anchor="middle">Create a bend</text>
+    <text x="790" y="397" text-anchor="middle">Close the curve</text>
+    <text x="1080" y="397" text-anchor="middle">Trim and inspect</text>
+  </g>
+  <g stroke="#C9C1B5" stroke-width="2">
+    <path d="M390 170 V420"/><path d="M640 170 V420"/><path d="M930 170 V420"/>
+  </g>
+  <rect x="64" y="448" width="1272" height="42" rx="10" fill="#EFE9DF"/>
+  <text x="84" y="475" font-family="Arial,sans-serif" font-size="15" fill="#4A443C">Editorial note: geometry is illustrative. Wire gauge, material, tool choice, loop size and joint quality are not specified or validated by this diagram.</text>
+</svg>
