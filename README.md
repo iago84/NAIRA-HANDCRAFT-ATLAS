@@ -95,3 +95,8 @@ The reusable visual system and the first 12 editable discipline concept plates a
 ## Construction diagrams
 
 The next visual layer is available in the [construction-diagram gallery](assets/visual-system/construction-diagrams/). It contains editable SVG anatomy, exploded project views, low-risk process sequences and a reusable PDF manual plate. These are draft schematics, not physical prototypes or validated instructions. See [Batch 09 Tranche 03 report](docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_03.md).
+
+
+## Cross-discipline construction views
+
+The [construction-diagram gallery](assets/visual-system/construction-diagrams/) now includes a project-view plate for all twelve disciplines, alongside tool anatomy, low-risk technique sequences and a reusable PDF manual plate. High-risk plates are documentation-only or finished-component display concepts. The aggregate data validator now applies dedicated schemas to the design library, visual system and evidence manifest; see [Tranche 04](docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_04.md).
