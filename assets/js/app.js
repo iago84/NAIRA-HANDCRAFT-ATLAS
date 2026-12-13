@@ -51,7 +51,7 @@ types:{tutorial:"Tutorial",video_tutorial:"Video tutorial",video:"Video",tutoria
 }
 };
 
-dict.es.globalSearchTitle="Busca en todo el Atlas";
+dict.es.globalSearchTitle="Busca en todo el Atlas"; dict.es.discoveryEyebrow="Explora y documenta"; dict.es.discoveryTitle="Descubrir fuentes"; dict.es.discoveryDescription="Encuentra inspiración en plataformas públicas y consulta las reglas de curación, derechos y documentación del Atlas.";
 dict.es.globalSearchDescription="Encuentra técnicas, herramientas, materiales, proyectos, diseños y fuentes en las doce disciplinas.";
 dict.es.globalSearchPlaceholder="Buscar en todo el Atlas…";
 dict.es.allRecordTypes="Todos los contenidos";
@@ -66,7 +66,7 @@ dict.es.types.tool="Herramienta";
 dict.es.types.material="Material";
 dict.es.types.project="Proyecto";
 dict.es.types.resource="Recurso";
-dict.en.globalSearchTitle="Search the whole Atlas";
+dict.en.globalSearchTitle="Search the whole Atlas"; dict.en.discoveryEyebrow="Discover and document"; dict.en.discoveryTitle="Discover sources"; dict.en.discoveryDescription="Find inspiration on public platforms and review the Atlas curation, rights and documentation rules.";
 dict.en.globalSearchDescription="Find techniques, tools, materials, projects, designs and sources across all twelve disciplines.";
 dict.en.globalSearchPlaceholder="Search the whole Atlas…";
 dict.en.allRecordTypes="All content types";
@@ -126,6 +126,12 @@ function renderResources(){
  el("tutorialCount").textContent=matches.length+" "+text("tutorialCount");
 }
 
+function populateSearchTypes(){
+ const current=el("globalSearchType").value||"all";
+ const types=[...new Set(searchRecords.map(r=>r.type))].sort();
+ el("globalSearchType").innerHTML='<option value="all">'+esc(text("allRecordTypes"))+'</option>'+types.map(t=>'<option value="'+esc(t)+'">'+esc(dict[lang].types[t]||t)+'</option>').join("");
+ if([...el("globalSearchType").options].some(o=>o.value===current))el("globalSearchType").value=current;
+}
 function renderGlobalSearch(){
  const q=normalise(el("globalSearchInput").value.trim()),type=el("globalSearchType").value;
  if(q.length<2){el("globalSearchResults").innerHTML="";el("globalSearchEmpty").hidden=true;el("globalSearchStatus").textContent=text("searchHint");return;}
@@ -183,7 +189,7 @@ function setLang(next){
  document.querySelectorAll("[data-i18n]").forEach(node=>{const value=dict[next][node.dataset.i18n];if(value)node.innerHTML=value;});
  document.querySelectorAll("[data-i18n-placeholder]").forEach(node=>node.placeholder=dict[next][node.dataset.i18nPlaceholder]||node.placeholder);
  el("languageToggle").textContent=next==="es"?"EN":"ES";
- el("difficultyFilter").value="all";renderDisciplines();populateResourceFilters();renderResources();renderGlobalSearch();
+ el("difficultyFilter").value="all";renderDisciplines();populateResourceFilters();populateSearchTypes();renderResources();renderGlobalSearch();
 }
 el("searchInput").addEventListener("input",renderDisciplines);
 el("globalSearchInput").addEventListener("input",renderGlobalSearch);
