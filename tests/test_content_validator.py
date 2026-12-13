@@ -26,12 +26,15 @@ class ContentValidatorTests(unittest.TestCase):
    self.assertEqual(validate_directory(p,SCHEMA),[])
  def test_real_aggregate_documents_match_dedicated_schemas(self):
   self.assertEqual(validate_aggregate_documents(ROOT),[])
- def test_batch_10_prototype_register_has_18_planned_protocols(self):
+ def test_batch_10_prototype_register_has_18_documentary_protocols(self):
   data=json.loads((ROOT/"data/prototype-validation/batch-10-tranche-01.json").read_text(encoding="utf-8"))
   self.assertEqual(data["project_count"],18)
   self.assertEqual(len(data["protocols"]),18)
-  self.assertTrue(all(p["protocol_status"]=="planned_not_built" for p in data["protocols"]))
-  self.assertTrue(all(p["evidence_state"]["physical_build"]=="not_started" for p in data["protocols"]))
+  self.assertEqual(data["execution_mode"],"documentary_virtual_only")
+  self.assertEqual(data["physical_fabrication"],"out_of_scope_for_current_phase")
+  self.assertTrue(all(p["protocol_status"]=="documentary_review_prepared_not_built" for p in data["protocols"]))
+  self.assertTrue(all(p["evidence_state"]["physical_build"]=="not_requested_in_current_phase" for p in data["protocols"]))
+  self.assertTrue(all(p["documentary_review"]["cost_estimate"]["status"]=="not_priced" for p in data["protocols"]))
  def test_aggregate_validator_rejects_malformed_visual_system(self):
   schema=json.loads((ROOT/"schemas/visual-system.schema.json").read_text(encoding="utf-8"))
   bad={"schema_version":"1.0.0","updated":"2026-12-13","status":"design_direction","evidence_level":"concept_only","disciplines":[],"global_rules":[]}
