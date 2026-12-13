@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-RECORD_TYPES = {"discipline", "technique", "tool", "material", "project", "resource"}
+RECORD_TYPES = {"discipline", "technique", "tool", "material", "project", "resource", "design"}
 DISCIPLINES = {
     "wirework", "cold-porcelain", "masks", "candles", "soap", "perfumery",
     "incense", "recycling", "textile", "resins", "miniatures", "decor",
@@ -97,6 +97,40 @@ def build_index(root: Path) -> dict:
             entry = make_entry(record, path.relative_to(root), root)
             if entry:
                 entries[entry["id"]] = entry
+    design_path = root / "data/designs/design-library-v1.json"
+    if design_path.exists():
+        design_library = json.loads(design_path.read_text(encoding="utf-8"))
+        for record in design_library.get("records", []):
+            if not isinstance(record, dict):
+                continue
+            discipline = record.get("discipline", "")
+            title = record.get("title", {})
+            entry = {"id": record.get("id", ""), "type": "design", "discipline": discipline,
+                "title": title if isinstance(title, dict) else {"es": str(title), "en": str(title)},
+                "summary": text_value(record.get("design_brief", {})), "status": record.get("status", "concept"),
+                "evidence_level": record.get("evidence_level", "unverified"), "risk_level": "unknown",
+                "skill_level": record.get("skill_level", ""), "languages": ["es", "en"],
+                "url": "disciplines/{}/#{}".format(discipline, record.get("id", "")) if discipline else "#explore",
+                "source_urls": [], "search_text": " ".join([str(record.get("id", "")), discipline, text_value(title), text_value(record.get("design_brief", {})), str(record.get("family", ""))])}
+            if entry["id"]:
+                entries[entry["id"]] = entry
+    projects_path = root / "data/projects/cross-discipline-proposals.json"
+    if projects_path.exists():
+        project_data = json.loads(projects_path.read_text(encoding="utf-8"))
+        for discipline, group in project_data.get("disciplines", {}).items():
+            for record in group.get("projects", []):
+                if not isinstance(record, dict):
+                    continue
+                title = record.get("title", {})
+                entry = {"id": record.get("id", ""), "type": "project", "discipline": discipline,
+                    "title": title if isinstance(title, dict) else {"es": str(title), "en": str(title)},
+                    "summary": text_value(record.get("deliverable", "")) or text_value(record.get("bill_of_materials_candidates", "")),
+                    "status": record.get("status", "idea"), "evidence_level": record.get("evidence_level", "unverified"),
+                    "risk_level": record.get("risk_level", "unknown"), "skill_level": record.get("skill_level", ""),
+                    "languages": ["es", "en"], "url": "disciplines/{}/#{}".format(discipline, record.get("id", "")),
+                    "source_urls": [], "search_text": " ".join([str(record.get("id", "")), discipline, text_value(title), text_value(record.get("steps", {})), text_value(record.get("tools", "")), text_value(record.get("bill_of_materials_candidates", ""))])}
+                if entry["id"]:
+                    entries[entry["id"]] = entry
     shared_path = root / "data/resources/shared-sources.json"
     if shared_path.exists():
         shared = json.loads(shared_path.read_text(encoding="utf-8"))
