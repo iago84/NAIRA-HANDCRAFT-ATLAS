@@ -105,3 +105,8 @@ The [construction-diagram gallery](assets/visual-system/construction-diagrams/) 
 ## Batch 10 — current operating mode
 
 Batch 10 is currently documentary and virtual only. Physical fabrication, workshop tests, purchases and prototype photography are not required. The 18 project briefs are being reviewed for structure, material/tool coherence, dimension rationale, conceptual visual mapping and supplier-evidenced cost inputs. Concept visuals are not proof of construction; unknown prices remain unpriced; no physical validation or commercial clearance is implied. See `docs/BATCH_10_PROTOTYPE_VALIDATION_TRANCHE_01.md`.
+
+
+## Twelve discipline libraries
+
+The homepage discipline cards link to generated bilingual pages at `disciplines/<discipline-id>/`. Pages are built from canonical material, tool, technique, design and project JSON by `scripts/build_discipline_pages.py`; generated HTML is not hand-edited or committed. Research, concept and unbuilt states remain visible on every page.
