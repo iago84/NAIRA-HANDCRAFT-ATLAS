@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "NAIRA Batch 10 Prototype Validation Register",
+  "title": "NAIRA Batch 10 Documentary and Virtual Validation Register",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -11,7 +11,10 @@
     "disclaimer",
     "scope",
     "project_count",
-    "protocols"
+    "protocols",
+    "execution_mode",
+    "physical_fabrication",
+    "review_summary"
   ],
   "properties": {
     "schema_version": {
@@ -25,11 +28,11 @@
       "type": "string"
     },
     "status": {
-      "const": "protocols_prepared_not_built"
+      "const": "documentary_preparation_only"
     },
     "disclaimer": {
       "type": "string",
-      "minLength": 80
+      "minLength": 100
     },
     "scope": {
       "type": "array",
@@ -71,9 +74,10 @@
           "observation_log_fields",
           "acceptance_criteria",
           "quality_checks",
-          "repeatability_plan",
           "safety_constraints",
-          "evidence_state"
+          "evidence_state",
+          "future_optional_repeatability",
+          "documentary_review"
         ],
         "properties": {
           "project_id": {
@@ -107,7 +111,7 @@
             }
           },
           "protocol_status": {
-            "const": "planned_not_built"
+            "const": "documentary_review_prepared_not_built"
           },
           "material_selection": {
             "type": "object",
@@ -215,15 +219,16 @@
           "quality_checks": {
             "type": "string"
           },
-          "repeatability_plan": {
-            "type": "string"
-          },
           "safety_constraints": {
             "type": "string"
           },
           "evidence_state": {
             "type": "object",
             "required": [
+              "documentary_structure",
+              "material_compatibility",
+              "visual_review",
+              "cost_estimate",
               "physical_build",
               "photos",
               "measurements",
@@ -232,23 +237,182 @@
             ],
             "additionalProperties": false,
             "properties": {
+              "documentary_structure": {
+                "const": "checked"
+              },
+              "material_compatibility": {
+                "const": "pending"
+              },
+              "visual_review": {
+                "const": "pending"
+              },
+              "cost_estimate": {
+                "const": "not_priced"
+              },
               "physical_build": {
-                "const": "not_started"
+                "const": "not_requested_in_current_phase"
               },
               "photos": {
-                "const": "not_provided"
+                "const": "not_required_in_current_phase"
               },
               "measurements": {
-                "const": "not_taken"
+                "const": "proposed_only"
               },
               "repeatability": {
-                "const": "not_tested"
+                "const": "not_requested_in_current_phase"
               },
               "commercial_clearance": {
                 "const": "not_cleared"
               }
             }
+          },
+          "future_optional_repeatability": {
+            "type": "string",
+            "minLength": 20
+          },
+          "documentary_review": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "structural_completeness",
+              "bilingual_steps",
+              "material_compatibility",
+              "dimensions",
+              "visual_assets",
+              "cost_estimate",
+              "open_questions"
+            ],
+            "properties": {
+              "structural_completeness": {
+                "enum": [
+                  "checked_complete",
+                  "needs_editorial_followup"
+                ]
+              },
+              "bilingual_steps": {
+                "const": "5_es_5_en_present"
+              },
+              "material_compatibility": {
+                "const": "pending_exact_products_and_current_supplier_documents"
+              },
+              "dimensions": {
+                "const": "planning_proposal_only; requires source or design rationale before product release"
+              },
+              "visual_assets": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "status",
+                  "repository_paths",
+                  "human_visual_review",
+                  "technical_drawing_status"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "discipline_level_concept_assets_available_project_mapping_pending"
+                  },
+                  "repository_paths": {
+                    "type": "string"
+                  },
+                  "human_visual_review": {
+                    "const": "not_performed"
+                  },
+                  "technical_drawing_status": {
+                    "const": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+                  }
+                }
+              },
+              "cost_estimate": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "status",
+                  "currency",
+                  "line_items",
+                  "method",
+                  "exclusions"
+                ],
+                "properties": {
+                  "status": {
+                    "const": "not_priced"
+                  },
+                  "currency": {
+                    "const": "EUR"
+                  },
+                  "line_items": {
+                    "type": "array",
+                    "items": {
+                      "type": "object"
+                    }
+                  },
+                  "method": {
+                    "type": "string",
+                    "minLength": 50
+                  },
+                  "exclusions": {
+                    "type": "array",
+                    "minItems": 4,
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "open_questions": {
+                "type": "array",
+                "minItems": 4,
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
           }
+        }
+      }
+    },
+    "execution_mode": {
+      "const": "documentary_virtual_only"
+    },
+    "physical_fabrication": {
+      "const": "out_of_scope_for_current_phase"
+    },
+    "review_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "structural_completeness",
+        "bilingual_steps",
+        "materials_compatibility",
+        "dimensions",
+        "visual_validation",
+        "cost_estimation",
+        "physical_testing",
+        "commercial_clearance"
+      ],
+      "properties": {
+        "structural_completeness": {
+          "const": "checked_against_existing_project_briefs"
+        },
+        "bilingual_steps": {
+          "const": "18 of 18 projects contain five Spanish and five English steps"
+        },
+        "materials_compatibility": {
+          "const": "pending_exact_product_and_supplier_documentation"
+        },
+        "dimensions": {
+          "const": "proposal_only_not_engineering_or_tested_tolerances"
+        },
+        "visual_validation": {
+          "const": "conceptual_visuals_exist_at_discipline_level; project_level_mapping_and_human_visual_review_pending"
+        },
+        "cost_estimation": {
+          "const": "cost_template_prepared; no supplier prices or quotes asserted"
+        },
+        "physical_testing": {
+          "const": "not_requested_in_current_phase"
+        },
+        "commercial_clearance": {
+          "const": "not_granted"
         }
       }
     }
