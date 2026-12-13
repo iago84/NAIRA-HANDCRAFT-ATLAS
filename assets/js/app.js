@@ -2,7 +2,7 @@
 "use strict";
 const dict={
 es:{
-navExplore:"Explorar",navMethod:"Método",navResources:"Tutoriales",navTutorials:"Tutoriales y referencias",
+navExplore:"Explorar",navMethod:"Método",navSearch:"Buscar",navResources:"Tutoriales",navTutorials:"Tutoriales y referencias",
 eyebrow:"Una biblioteca viva para creadores",heroTitle:'Aprende el oficio.<br><em>Crea lo extraordinario.</em>',
 heroLead:"Un atlas abierto de técnicas artesanales, materiales, herramientas, ideas y conocimiento compartido. De la primera prueba a la pieza terminada.",
 exploreButton:"Explorar técnicas ↗",howButton:"Cómo funciona ↓",heroNote:"Conocimiento abierto · Inspiración responsable · Oficio real",
@@ -26,7 +26,7 @@ disciplines:{wirework:"Alambrismo", "cold-porcelain":"Porcelana fría",masks:"M�
 types:{tutorial:"Tutorial",video_tutorial:"Tutorial en vídeo",video:"Vídeo",tutorial_collection:"Colección de tutoriales",tutorial_guide:"Guía práctica",manufacturer_tutorial:"Tutorial del fabricante",manufacturer_tutorial_index:"Índice de tutoriales",course:"Curso",training:"Formación",project_tutorial:"Proyecto paso a paso",community_project_tutorial:"Proyecto comunitario",educational_tutorial:"Recurso didáctico",technical_tutorial:"Tutorial técnico",manufacturer_process_overview:"Proceso del fabricante",product_instructions:"Instrucciones de producto",manual:"Manual",article:"Artículo",educational_article:"Artículo educativo",research_article:"Artículo de investigación",safety_guide:"Guía de seguridad",testing_protocol:"Protocolo de pruebas",testing_and_standards_reference:"Normas y pruebas",standard:"Norma / referencia",sds:"Ficha de seguridad",manufacturer:"Documentación del fabricante",educational_resource:"Recurso educativo",other:"Referencia"}
 },
 en:{
-navExplore:"Explore",navMethod:"Our method",navResources:"Tutorials",navTutorials:"Tutorials & references",
+navExplore:"Explore",navMethod:"Our method",navSearch:"Search",navResources:"Tutorials",navTutorials:"Tutorials & references",
 eyebrow:"A living library for makers",heroTitle:'Learn the craft.<br><em>Create the extraordinary.</em>',
 heroLead:"An open atlas of craft techniques, materials, tools, ideas and shared knowledge. From the first experiment to the finished piece.",
 exploreButton:"Explore techniques ↗",howButton:"How it works ↓",heroNote:"Open knowledge · Responsible inspiration · Real craft",
@@ -50,9 +50,41 @@ disciplines:{wirework:"Wirework", "cold-porcelain":"Cold porcelain",masks:"Masks
 types:{tutorial:"Tutorial",video_tutorial:"Video tutorial",video:"Video",tutorial_collection:"Tutorial collection",tutorial_guide:"Practical guide",manufacturer_tutorial:"Manufacturer tutorial",manufacturer_tutorial_index:"Tutorial index",course:"Course",training:"Training",project_tutorial:"Step-by-step project",community_project_tutorial:"Community project",educational_tutorial:"Learning resource",technical_tutorial:"Technical tutorial",manufacturer_process_overview:"Manufacturer process overview",product_instructions:"Product instructions",manual:"Manual",article:"Article",educational_article:"Educational article",research_article:"Research article",safety_guide:"Safety guide",testing_protocol:"Testing protocol",testing_and_standards_reference:"Standards & testing",standard:"Standard / reference",sds:"Safety data sheet",manufacturer:"Manufacturer documentation",educational_resource:"Educational resource",other:"Reference"}
 }
 };
+
+dict.es.globalSearchTitle="Busca en todo el Atlas";
+dict.es.globalSearchDescription="Encuentra técnicas, herramientas, materiales, proyectos, diseños y fuentes en las doce disciplinas.";
+dict.es.globalSearchPlaceholder="Buscar en todo el Atlas…";
+dict.es.allRecordTypes="Todos los contenidos";
+dict.es.noGlobalResults="No hay resultados para esta búsqueda.";
+dict.es.searchHint="Escribe al menos dos caracteres.";
+dict.es.searchResults="resultados";
+dict.es.sourceLink="Fuente original ↗";
+dict.es.types.design="Diseño";
+dict.es.types.discipline="Disciplina";
+dict.es.types.technique="Técnica";
+dict.es.types.tool="Herramienta";
+dict.es.types.material="Material";
+dict.es.types.project="Proyecto";
+dict.es.types.resource="Recurso";
+dict.en.globalSearchTitle="Search the whole Atlas";
+dict.en.globalSearchDescription="Find techniques, tools, materials, projects, designs and sources across all twelve disciplines.";
+dict.en.globalSearchPlaceholder="Search the whole Atlas…";
+dict.en.allRecordTypes="All content types";
+dict.en.noGlobalResults="No results for this search.";
+dict.en.searchHint="Enter at least two characters.";
+dict.en.searchResults="results";
+dict.en.sourceLink="Original source ↗";
+dict.en.types.design="Design";
+dict.en.types.discipline="Discipline";
+dict.en.types.technique="Technique";
+dict.en.types.tool="Tool";
+dict.en.types.material="Material";
+dict.en.types.project="Project";
+dict.en.types.resource="Resource";
+
 const DISCIPLINES=Object.keys(dict.es.disciplines);
 const RESOURCE_DATA_URL="data/resources/shared-sources.json";
-let lang="es", resources=[];
+let lang="es", resources=[], searchRecords=[];
 const el=id=>document.getElementById(id);
 const esc=value=>String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
 const safeUrl=value=>{try{const u=new URL(value);return u.protocol==="https:"?u.href:null;}catch{return null;}};
@@ -93,6 +125,36 @@ function renderResources(){
  el("tutorialEmpty").hidden=matches.length>0;
  el("tutorialCount").textContent=matches.length+" "+text("tutorialCount");
 }
+
+function renderGlobalSearch(){
+ const q=normalise(el("globalSearchInput").value.trim()),type=el("globalSearchType").value;
+ if(q.length<2){el("globalSearchResults").innerHTML="";el("globalSearchEmpty").hidden=true;el("globalSearchStatus").textContent=text("searchHint");return;}
+ const matches=searchRecords.filter(r=>(type==="all"||r.type===type)&&normalise([r.search_text,r.title&&r.title[lang],r.summary].join(" ")).includes(q));
+ el("globalSearchResults").innerHTML=matches.slice(0,24).map(r=>{
+  const title=r.title&&r.title[lang]||r.title&&r.title.es||r.id;
+  const source=Array.isArray(r.source_urls)?r.source_urls.find(u=>safeUrl(u)):"";
+  const label=dict[lang].types[r.type]||r.type;
+  return '<article class="global-result"><div class="global-result-meta"><span>'+esc(dict[lang].disciplines[r.discipline]||r.discipline||"Atlas")+'</span><span>'+esc(label)+'</span><span>'+esc(r.evidence_level||"unverified")+'</span></div><h3><a href="'+esc(r.url||"#explore")+'">'+esc(title)+'</a></h3><p>'+esc(r.summary||"")+'</p>'+(source?'<a class="global-source-link" href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+esc(text("sourceLink"))+'</a>':"")+'</article>';
+ }).join("");
+ el("globalSearchEmpty").hidden=matches.length>0;
+ el("globalSearchStatus").textContent=matches.length+" "+text("searchResults")+(matches.length>24?" · "+(lang==="es"?"mostrando 24":"showing 24"):"");
+}
+async function loadSearchIndex(){
+ try{
+  const response=await fetch("data/search-index.json",{cache:"force-cache"});
+  if(!response.ok)throw new Error("HTTP "+response.status);
+  const payload=await response.json();
+  if(!payload||!Array.isArray(payload.records))throw new Error("Invalid search index");
+  searchRecords=payload.records;
+  const types=[...new Set(searchRecords.map(r=>r.type))].sort();
+  el("globalSearchType").innerHTML='<option value="all">'+esc(text("allRecordTypes"))+'</option>'+types.map(t=>'<option value="'+esc(t)+'">'+esc(dict[lang].types[t]||t)+'</option>').join("");
+  el("globalSearchStatus").textContent=searchRecords.length+" "+(lang==="es"?"registros indexados":"indexed records");
+  renderGlobalSearch();
+ }catch(error){
+  el("globalSearchStatus").textContent=lang==="es"?"Índice no disponible. Ejecuta el generador de búsqueda.":"Search index unavailable. Run the search-index builder.";
+ }
+}
+
 function populateResourceFilters(){
  const disciplineOptions=Object.entries(dict[lang].disciplines).map(([id,label])=>'<option value="'+esc(id)+'">'+esc(label)+'</option>').join("");
  const types=[...new Set(resources.map(r=>r.resource_type))].sort();
@@ -121,9 +183,11 @@ function setLang(next){
  document.querySelectorAll("[data-i18n]").forEach(node=>{const value=dict[next][node.dataset.i18n];if(value)node.innerHTML=value;});
  document.querySelectorAll("[data-i18n-placeholder]").forEach(node=>node.placeholder=dict[next][node.dataset.i18nPlaceholder]||node.placeholder);
  el("languageToggle").textContent=next==="es"?"EN":"ES";
- el("difficultyFilter").value="all";renderDisciplines();populateResourceFilters();renderResources();
+ el("difficultyFilter").value="all";renderDisciplines();populateResourceFilters();renderResources();renderGlobalSearch();
 }
 el("searchInput").addEventListener("input",renderDisciplines);
+el("globalSearchInput").addEventListener("input",renderGlobalSearch);
+el("globalSearchType").addEventListener("change",renderGlobalSearch);
 el("difficultyFilter").addEventListener("change",renderDisciplines);
 ["tutorialSearch","tutorialDiscipline","tutorialType","tutorialLanguage"].forEach(id=>el(id).addEventListener(id==="tutorialSearch"?"input":"change",renderResources));
 el("languageToggle").addEventListener("click",()=>setLang(lang==="es"?"en":"es"));
@@ -131,5 +195,5 @@ el("menuToggle").addEventListener("click",()=>document.querySelector(".desktop-n
 el("dialogClose").addEventListener("click",()=>el("categoryDialog").close());
 el("categoryDialog").addEventListener("click",event=>{if(event.target===el("categoryDialog"))el("categoryDialog").close();});
 document.querySelectorAll(".desktop-nav a").forEach(a=>a.addEventListener("click",()=>document.querySelector(".desktop-nav").classList.remove("open")));
-renderDisciplines();loadResources();
+renderDisciplines();loadResources();loadSearchIndex();
 })();
