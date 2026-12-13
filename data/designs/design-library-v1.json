@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-13",
-  "version": 1,
+  "version": 2,
   "disclaimer": "96 original NAIRA design briefs across 12 disciplines and 8 visual families. These are concepts, not finished patterns, prototypes, tested procedures or cleared commercial designs. Dimensions, BOM, safety and rights checks must be completed per project.",
   "families": [
     "geometric",
@@ -10,7 +10,11 @@
     "minimalist",
     "gothic",
     "oriental-inspired",
-    "contemporary"
+    "contemporary",
+    "art-deco",
+    "kawaii",
+    "steampunk",
+    "celestial"
   ],
   "disciplines": [
     {
@@ -2018,6 +2022,966 @@
       "validation": "concept_only",
       "commercial_eligibility": "pending",
       "safety_gate": "discipline_and_product_specific_review_required"
+    },
+    {
+      "id": "wirework-design-art-deco",
+      "discipline": "wirework",
+      "title": {
+        "es": "Abanico geométrico",
+        "en": "Geometric fan"
+      },
+      "family": "art-deco",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Pendientes o colgante con abanicos escalonados, líneas paralelas y simetría radial. Mantener el patrón original y definir proporciones en una plantilla antes de crear un patrón comercial.",
+        "en": "Earrings or pendant with stepped fans, parallel lines and radial symmetry. Keep the pattern original and define proportions in a template before creating a commercial pattern."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Comprobar aleación, calibre, extremos y compatibilidad de contacto."
+    },
+    {
+      "id": "cold-porcelain-design-art-deco",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Medallón botánico lineal",
+        "en": "Linear botanical medallion"
+      },
+      "family": "art-deco",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Placa decorativa con una flor estilizada, pétalos geométricos y un borde escalonado. El diseño se plantea como relieve conceptual, no como molde validado.",
+        "en": "Decorative plaque with a stylised flower, geometric petals and stepped border. Treat it as a conceptual relief, not a validated mould."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Confirmar la pasta exacta, secado, contracción y uso decorativo."
+    },
+    {
+      "id": "masks-design-art-deco",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara de abanicos",
+        "en": "Fan-pattern mask"
+      },
+      "family": "art-deco",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Máscara mural simétrica con campos de abanicos y bandas geométricas. Se representa como objeto decorativo sin ajuste facial certificado.",
+        "en": "Symmetrical wall mask with fan fields and geometric bands. Represent it as a decorative object without certified facial fit."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "No es equipo de protección; revisar visión, respiración, bordes y ajuste."
+    },
+    {
+      "id": "candles-design-art-deco",
+      "discipline": "candles",
+      "title": {
+        "es": "Vela columna escalonada",
+        "en": "Stepped pillar candle"
+      },
+      "family": "art-deco",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Dirección visual para una etiqueta y presentación de vela con bloques escalonados y contraste monocromo. No define cera, mecha ni recipiente.",
+        "en": "Visual direction for a candle label and presentation using stepped blocks and monochrome contrast. It defines no wax, wick or vessel."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Concepto visual solamente; no fórmula, combustión ni aprobación de recipiente/mecha."
+    },
+    {
+      "id": "soap-design-art-deco",
+      "discipline": "soap",
+      "title": {
+        "es": "Barra geométrica",
+        "en": "Geometric soap bar"
+      },
+      "family": "art-deco",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Concepto de barra con bandas geométricas y relieve de abanico, sin especificar formulación, pigmentos ni aditivos.",
+        "en": "Bar concept with geometric bands and fan relief, without specifying formulation, pigments or additives."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Concepto visual solamente; no fórmula ni aprobación cosmética."
+    },
+    {
+      "id": "perfumery-design-art-deco",
+      "discipline": "perfumery",
+      "title": {
+        "es": "Frasco de líneas doradas",
+        "en": "Gold-line perfume bottle"
+      },
+      "family": "art-deco",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Diseño gráfico de frasco con bandas verticales y marco geométrico. El brief cubre identidad visual y etiquetado, no el contenido perfumístico.",
+        "en": "Bottle graphic design with vertical bands and a geometric frame. The brief covers visual identity and labelling, not fragrance contents."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Diseño de envase/editorial solamente; no fórmula, dilución ni aplicación cutánea."
+    },
+    {
+      "id": "incense-design-art-deco",
+      "discipline": "incense",
+      "title": {
+        "es": "Quemador de arcos",
+        "en": "Arched incense holder"
+      },
+      "family": "art-deco",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Soporte escultórico de arcos repetidos con bandeja extraíble conceptual. La resistencia térmica queda sin evaluar.",
+        "en": "Sculptural holder with repeated arches and a conceptual removable tray. Heat resistance remains unevaluated."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Diseño de soporte o presentación solamente; no combustión ni evaluación de humo."
+    },
+    {
+      "id": "recycling-design-art-deco",
+      "discipline": "recycling",
+      "title": {
+        "es": "Organizador escalonado",
+        "en": "Stepped organiser"
+      },
+      "family": "art-deco",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Organizador modular de cartón recuperado con frentes escalonados y divisores geométricos. Capacidad de carga no definida.",
+        "en": "Modular reclaimed-cardboard organiser with stepped fronts and geometric dividers. Load capacity is undefined."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Verificar limpieza, procedencia, bordes y uso previsto del material recuperado."
+    },
+    {
+      "id": "textile-design-art-deco",
+      "discipline": "textile",
+      "title": {
+        "es": "Bolso de abanicos",
+        "en": "Fan-panel clutch"
+      },
+      "family": "art-deco",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Bolso textil con panel central de abanicos bordados y laterales lisos. El patrón y la resistencia de costuras quedan pendientes.",
+        "en": "Textile clutch with a central embroidered fan panel and plain sides. Pattern and seam strength remain pending."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Revisar aguja, máquina, tejido, tensión y resistencia antes de uso."
+    },
+    {
+      "id": "resins-design-art-deco",
+      "discipline": "resins",
+      "title": {
+        "es": "Panel mineral geométrico",
+        "en": "Geometric mineral panel"
+      },
+      "family": "art-deco",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Composición de cabujones comerciales ya curados en una retícula de abanicos y líneas. No contempla mezcla ni vertido de resina.",
+        "en": "Composition of already-cured commercial cabochons in a fan-and-line grid. No resin mixing or pouring is involved."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Solo concepto con componentes ya curados; no manipular resina sin curar."
+    },
+    {
+      "id": "miniatures-design-art-deco",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Vestíbulo de cine",
+        "en": "Art Deco cinema foyer"
+      },
+      "family": "art-deco",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Diorama de vestíbulo con columnas, luminarias representadas y pavimento geométrico. Las luces se muestran como elementos gráficos, sin cableado.",
+        "en": "Foyer diorama with columns, represented luminaires and geometric flooring. Lights are shown graphically, without wiring."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Revisar adhesivos, pinturas, ventilación y estabilidad de la escena."
+    },
+    {
+      "id": "decor-design-art-deco",
+      "discipline": "decor",
+      "title": {
+        "es": "Marco de espejo escalonado",
+        "en": "Stepped mirror frame"
+      },
+      "family": "art-deco",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Marco decorativo con escalones, arcos y bandas de color coordinadas. La compatibilidad del adhesivo y el sustrato requiere revisión.",
+        "en": "Decorative frame with steps, arches and coordinated colour bands. Adhesive and substrate compatibility require review."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Verificar compatibilidad del adhesivo, sustrato y acabado."
+    },
+    {
+      "id": "wirework-design-kawaii",
+      "discipline": "wirework",
+      "title": {
+        "es": "Frutas colgantes",
+        "en": "Fruit charm set"
+      },
+      "family": "kawaii",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Colección de pequeñas frutas redondeadas con hojas simples y paleta pastel. Definir variaciones originales sin copiar personajes existentes.",
+        "en": "Collection of rounded miniature fruit charms with simple leaves and a pastel palette. Define original variations without copying existing characters."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Comprobar aleación, calibre, extremos y compatibilidad de contacto."
+    },
+    {
+      "id": "cold-porcelain-design-kawaii",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Maceta animal",
+        "en": "Animal planter"
+      },
+      "family": "kawaii",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Maceta decorativa con silueta animal amable y detalles faciales mínimos. Debe revisarse estabilidad y resistencia tras el secado.",
+        "en": "Friendly animal-shaped decorative planter with minimal facial details. Stability and strength after drying require review."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Confirmar la pasta exacta, secado, contracción y uso decorativo."
+    },
+    {
+      "id": "masks-design-kawaii",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara de criatura amable",
+        "en": "Friendly creature mask"
+      },
+      "family": "kawaii",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Máscara mural con orejas y rasgos redondeados, pensada para decoración. No debe representarse como juguete protector ni como máscara lista para llevar.",
+        "en": "Wall mask with rounded ears and features, intended for decoration. Do not present it as protective equipment or a ready-to-wear mask."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "No es equipo de protección; revisar visión, respiración, bordes y ajuste."
+    },
+    {
+      "id": "candles-design-kawaii",
+      "discipline": "candles",
+      "title": {
+        "es": "Vela pastel ilustrada",
+        "en": "Pastel illustrated candle"
+      },
+      "family": "kawaii",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Sistema visual de etiqueta y caja con personajes abstractos originales y formas suaves. No define fragancias ni sistema de combustión.",
+        "en": "Label and box visual system with original abstract characters and soft shapes. It defines no fragrance or combustion system."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Concepto visual solamente; no fórmula, combustión ni aprobación de recipiente/mecha."
+    },
+    {
+      "id": "soap-design-kawaii",
+      "discipline": "soap",
+      "title": {
+        "es": "Jabón de fruta gráfica",
+        "en": "Graphic fruit soap"
+      },
+      "family": "kawaii",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Concepto de barra decorativa con relieve de fruta y envoltorio ilustrado. No prescribe colorantes, fragancias ni uso cosmético.",
+        "en": "Decorative bar concept with fruit relief and illustrated wrap. It prescribes no dyes, fragrances or cosmetic use."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Concepto visual solamente; no fórmula ni aprobación cosmética."
+    },
+    {
+      "id": "perfumery-design-kawaii",
+      "discipline": "perfumery",
+      "title": {
+        "es": "Biblioteca de aromas amable",
+        "en": "Friendly scent library"
+      },
+      "family": "kawaii",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Set de tarjetas de familias olfativas con iconos originales y códigos cromáticos suaves. No contiene fórmulas ni instrucciones de aplicación.",
+        "en": "Set of fragrance-family cards with original icons and soft colour coding. Contains no formulas or application instructions."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Diseño de envase/editorial solamente; no fórmula, dilución ni aplicación cutánea."
+    },
+    {
+      "id": "incense-design-kawaii",
+      "discipline": "incense",
+      "title": {
+        "es": "Portaincienso de nube",
+        "en": "Cloud incense holder"
+      },
+      "family": "kawaii",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Soporte decorativo con forma de nube y bandeja separada conceptual. Cualquier uso con calor requiere ensayo independiente.",
+        "en": "Decorative cloud-shaped holder with a separate conceptual tray. Any heat use requires independent testing."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Diseño de soporte o presentación solamente; no combustión ni evaluación de humo."
+    },
+    {
+      "id": "recycling-design-kawaii",
+      "discipline": "recycling",
+      "title": {
+        "es": "Caja de escritorio modular",
+        "en": "Modular desk caddy"
+      },
+      "family": "kawaii",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Organizador de cartón con módulos de animales y compartimentos intercambiables. No se asigna capacidad de carga.",
+        "en": "Cardboard organiser with animal-shaped modules and interchangeable compartments. No load capacity is assigned."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Verificar limpieza, procedencia, bordes y uso previsto del material recuperado."
+    },
+    {
+      "id": "textile-design-kawaii",
+      "discipline": "textile",
+      "title": {
+        "es": "Parche de animal",
+        "en": "Animal patch"
+      },
+      "family": "kawaii",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Parche textil bordado con formas simples y contorno contrastado. Diseñar la puntada y el borde para evitar deshilachado.",
+        "en": "Embroidered textile patch with simple shapes and contrasting outline. Design stitch and edge finish to prevent fraying."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Revisar aguja, máquina, tejido, tensión y resistencia antes de uso."
+    },
+    {
+      "id": "resins-design-kawaii",
+      "discipline": "resins",
+      "title": {
+        "es": "Cabujones de confeti",
+        "en": "Confetti cabochons"
+      },
+      "family": "kawaii",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Composición gráfica de cabujones comerciales curados con colores vivos sobre una base de exposición. No usar resina sin curar.",
+        "en": "Graphic arrangement of commercially cured cabochons in bright colours on a display base. Do not use uncured resin."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Solo concepto con componentes ya curados; no manipular resina sin curar."
+    },
+    {
+      "id": "miniatures-design-kawaii",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Panadería diminuta",
+        "en": "Tiny bakery"
+      },
+      "family": "kawaii",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Diorama de panadería con mostrador, escaparate y rótulo original. Escala y estabilidad se definirán en el diseño técnico.",
+        "en": "Bakery diorama with counter, display window and original sign. Scale and stability will be defined in the technical design."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Revisar adhesivos, pinturas, ventilación y estabilidad de la escena."
+    },
+    {
+      "id": "decor-design-kawaii",
+      "discipline": "decor",
+      "title": {
+        "es": "Estante de arcoíris",
+        "en": "Rainbow display shelf"
+      },
+      "family": "kawaii",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Estante mural decorativo con arcos de color y formas modulares. Anclaje y carga requieren cálculo según pared y material.",
+        "en": "Decorative wall shelf with colour arches and modular forms. Fixing and load require calculation for the wall and material."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Verificar compatibilidad del adhesivo, sustrato y acabado."
+    },
+    {
+      "id": "wirework-design-steampunk",
+      "discipline": "wirework",
+      "title": {
+        "es": "Engranajes de alambre",
+        "en": "Wire gear pendant"
+      },
+      "family": "steampunk",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Colgante con círculos concéntricos, espirales y componentes metálicos decorativos. Evitar dientes o emblemas copiados de obras existentes.",
+        "en": "Pendant with concentric circles, spirals and decorative metal components. Avoid copying gears or emblems from existing works."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Comprobar aleación, calibre, extremos y compatibilidad de contacto."
+    },
+    {
+      "id": "cold-porcelain-design-steampunk",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Flor mecánica",
+        "en": "Mechanical flower"
+      },
+      "family": "steampunk",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Flor escultórica con pétalos segmentados y núcleo geométrico. Se diseña como objeto decorativo, no como mecanismo funcional.",
+        "en": "Sculptural flower with segmented petals and geometric centre. Designed as a decorative object, not a functional mechanism."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Confirmar la pasta exacta, secado, contracción y uso decorativo."
+    },
+    {
+      "id": "masks-design-steampunk",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara de taller victoriano",
+        "en": "Victorian workshop mask"
+      },
+      "family": "steampunk",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Máscara mural con placas superpuestas y remaches representados. No incluir filtros ni promesas de protección respiratoria.",
+        "en": "Wall mask with layered plates and represented rivets. Do not include filters or respiratory-protection claims."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "No es equipo de protección; revisar visión, respiración, bordes y ajuste."
+    },
+    {
+      "id": "candles-design-steampunk",
+      "discipline": "candles",
+      "title": {
+        "es": "Etiqueta industrial de vela",
+        "en": "Industrial candle label"
+      },
+      "family": "steampunk",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Identidad de envase con tipografía técnica, numeración de lote ficticia y diagramas decorativos. No es etiqueta CLP ni ficha de seguridad.",
+        "en": "Packaging identity with technical typography, fictional batch numbering and decorative diagrams. It is not a CLP label or safety sheet."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Concepto visual solamente; no fórmula, combustión ni aprobación de recipiente/mecha."
+    },
+    {
+      "id": "soap-design-steampunk",
+      "discipline": "soap",
+      "title": {
+        "es": "Barra mecánica",
+        "en": "Mechanical soap bar"
+      },
+      "family": "steampunk",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Concepto de relieve con placas y círculos inspirados en maquinaria antigua. No define composición cosmética ni aditivos.",
+        "en": "Relief concept with plates and circles inspired by old machinery. It defines no cosmetic composition or additives."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Concepto visual solamente; no fórmula ni aprobación cosmética."
+    },
+    {
+      "id": "perfumery-design-steampunk",
+      "discipline": "perfumery",
+      "title": {
+        "es": "Atomizador de laboratorio",
+        "en": "Laboratory atomiser"
+      },
+      "family": "steampunk",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Diseño de frasco y etiqueta con escalas, numeración y ornamentos industriales. No contiene fórmula ni dosificación.",
+        "en": "Bottle and label design with scales, numbering and industrial ornament. Contains no formula or dosage."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Diseño de envase/editorial solamente; no fórmula, dilución ni aplicación cutánea."
+    },
+    {
+      "id": "incense-design-steampunk",
+      "discipline": "incense",
+      "title": {
+        "es": "Soporte de incienso industrial",
+        "en": "Industrial incense stand"
+      },
+      "family": "steampunk",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Soporte conceptual con base amplia, bandeja de ceniza y detalles mecánicos. La resistencia al calor queda pendiente.",
+        "en": "Conceptual holder with broad base, ash tray and mechanical details. Heat resistance remains pending."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Diseño de soporte o presentación solamente; no combustión ni evaluación de humo."
+    },
+    {
+      "id": "recycling-design-steampunk",
+      "discipline": "recycling",
+      "title": {
+        "es": "Caja de herramientas recuperada",
+        "en": "Upcycled tool chest"
+      },
+      "family": "steampunk",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Caja organizadora con divisores y etiquetas de cartón recuperado, inspirada en mobiliario de taller. No es un contenedor para cargas pesadas.",
+        "en": "Organiser box with dividers and reclaimed-cardboard labels, inspired by workshop furniture. Not intended for heavy loads."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Verificar limpieza, procedencia, bordes y uso previsto del material recuperado."
+    },
+    {
+      "id": "textile-design-steampunk",
+      "discipline": "textile",
+      "title": {
+        "es": "Bolsa de taller",
+        "en": "Workshop utility pouch"
+      },
+      "family": "steampunk",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Bolsa textil con bolsillos exteriores, costuras visibles y parches geométricos. El patrón y las cargas de las costuras deben revisarse.",
+        "en": "Textile pouch with outer pockets, visible stitching and geometric patches. Pattern and seam loads require review."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Revisar aguja, máquina, tejido, tensión y resistencia antes de uso."
+    },
+    {
+      "id": "resins-design-steampunk",
+      "discipline": "resins",
+      "title": {
+        "es": "Panel de piezas antiguas",
+        "en": "Antique-parts display panel"
+      },
+      "family": "steampunk",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Panel de exposición con cabujones curados, etiquetas y piezas metálicas sin filo. No encapsular ni lijar resina.",
+        "en": "Display panel with cured cabochons, labels and blunt metal parts. No resin encapsulation or sanding."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Solo concepto con componentes ya curados; no manipular resina sin curar."
+    },
+    {
+      "id": "miniatures-design-steampunk",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Dársena de dirigibles",
+        "en": "Airship dock diorama"
+      },
+      "family": "steampunk",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Diorama de muelle aéreo con pasarelas, grúas decorativas y almacenes. No incorporar mecanismos móviles no calculados.",
+        "en": "Airship dock diorama with walkways, decorative cranes and warehouses. Do not add unengineered moving mechanisms."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Revisar adhesivos, pinturas, ventilación y estabilidad de la escena."
+    },
+    {
+      "id": "decor-design-steampunk",
+      "discipline": "decor",
+      "title": {
+        "es": "Organizador de sobremesa industrial",
+        "en": "Industrial desktop organiser"
+      },
+      "family": "steampunk",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Organizador mixto con paneles, etiquetas y cajones ligeros. Revisar estabilidad y bordes antes de cualquier uso.",
+        "en": "Mixed-material organiser with panels, labels and lightweight drawers. Review stability and edges before any use."
+      },
+      "skill_level": "intermediate",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Verificar compatibilidad del adhesivo, sustrato y acabado."
+    },
+    {
+      "id": "wirework-design-celestial",
+      "discipline": "wirework",
+      "title": {
+        "es": "Constelación orbital",
+        "en": "Orbital constellation necklace"
+      },
+      "family": "celestial",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Collar con puntos y arcos orbitales, usando un mapa estelar abstracto original y no una carta astronómica de precisión.",
+        "en": "Necklace with orbital dots and arcs, using an original abstract star map rather than a precision astronomical chart."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Comprobar aleación, calibre, extremos y compatibilidad de contacto."
+    },
+    {
+      "id": "cold-porcelain-design-celestial",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Relieve de fases lunares",
+        "en": "Moon phase relief"
+      },
+      "family": "celestial",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Placa decorativa con fases lunares, texturas suaves y borde circular. La contracción y el secado del material requieren fuente específica.",
+        "en": "Decorative plaque with moon phases, soft textures and circular border. Material shrinkage and drying require product-specific evidence."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Confirmar la pasta exacta, secado, contracción y uso decorativo."
+    },
+    {
+      "id": "masks-design-celestial",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara de polilla lunar",
+        "en": "Moon moth mask"
+      },
+      "family": "celestial",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Máscara mural con alas simétricas, lunas y puntos estelares. Es arte decorativo, no equipo facial de protección.",
+        "en": "Wall mask with symmetrical wings, moons and star points. It is decorative art, not protective facial equipment."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "No es equipo de protección; revisar visión, respiración, bordes y ajuste."
+    },
+    {
+      "id": "candles-design-celestial",
+      "discipline": "candles",
+      "title": {
+        "es": "Etiqueta de eclipse",
+        "en": "Eclipse candle label"
+      },
+      "family": "celestial",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Diseño de etiqueta con eclipse, halo y tipografía sobria. No define composición, combustión ni claims de fragancia.",
+        "en": "Label design with an eclipse, halo and restrained typography. It defines no composition, combustion or fragrance claims."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Concepto visual solamente; no fórmula, combustión ni aprobación de recipiente/mecha."
+    },
+    {
+      "id": "soap-design-celestial",
+      "discipline": "soap",
+      "title": {
+        "es": "Jabón de cielo nocturno",
+        "en": "Night-sky soap concept"
+      },
+      "family": "celestial",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Brief de relieve y envoltorio con fases lunares y estrellas abstractas. No formula colorantes, fragancias ni producto cosmético.",
+        "en": "Relief and wrapper brief with moon phases and abstract stars. Does not formulate dyes, fragrances or a cosmetic product."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Concepto visual solamente; no fórmula ni aprobación cosmética."
+    },
+    {
+      "id": "perfumery-design-celestial",
+      "discipline": "perfumery",
+      "title": {
+        "es": "Mapa olfativo celeste",
+        "en": "Celestial scent map"
+      },
+      "family": "celestial",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Tarjetas de notas y familias con iconografía de constelaciones inventadas. No prescribe materias primas ni mezclas.",
+        "en": "Note and fragrance-family cards using invented constellation iconography. Prescribes no raw materials or blends."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Diseño de envase/editorial solamente; no fórmula, dilución ni aplicación cutánea."
+    },
+    {
+      "id": "incense-design-celestial",
+      "discipline": "incense",
+      "title": {
+        "es": "Soporte de constelación",
+        "en": "Constellation incense holder"
+      },
+      "family": "celestial",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Soporte de sobremesa con perforaciones estelares y bandeja conceptual. No asumir ventilación, estabilidad térmica ni seguridad de combustión.",
+        "en": "Desktop holder with star perforations and a conceptual tray. Do not assume ventilation, thermal stability or combustion safety."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Diseño de soporte o presentación solamente; no combustión ni evaluación de humo."
+    },
+    {
+      "id": "recycling-design-celestial",
+      "discipline": "recycling",
+      "title": {
+        "es": "Panel de cielo reciclado",
+        "en": "Reclaimed sky panel"
+      },
+      "family": "celestial",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Panel mural modular de cartón y recortes recuperados con mapa de constelaciones original. Sin carga ni suspensión certificada.",
+        "en": "Modular wall panel from cardboard and reclaimed cut-outs with an original constellation map. No certified load or hanging capacity."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Verificar limpieza, procedencia, bordes y uso previsto del material recuperado."
+    },
+    {
+      "id": "textile-design-celestial",
+      "discipline": "textile",
+      "title": {
+        "es": "Bastidor de constelación",
+        "en": "Constellation embroidery hoop"
+      },
+      "family": "celestial",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Bordado circular con estrellas conectadas y puntadas lineales. El tamaño de puntada se ajustará al tejido y al hilo elegidos.",
+        "en": "Circular embroidery with connected stars and linear stitches. Stitch size will be adapted to the selected fabric and thread."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Revisar aguja, máquina, tejido, tensión y resistencia antes de uso."
+    },
+    {
+      "id": "resins-design-celestial",
+      "discipline": "resins",
+      "title": {
+        "es": "Campo estelar curado",
+        "en": "Cured starfield display"
+      },
+      "family": "celestial",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Panel de exposición con cabujones transparentes ya curados sobre una base oscura. No incluye resina líquida ni curado UV.",
+        "en": "Display panel with already-cured transparent cabochons on a dark base. No liquid resin or UV curing is involved."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Solo concepto con componentes ya curados; no manipular resina sin curar."
+    },
+    {
+      "id": "miniatures-design-celestial",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Observatorio de azotea",
+        "en": "Rooftop observatory"
+      },
+      "family": "celestial",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Diorama de observatorio con cúpula, telescopio y mapa celeste en pared. Iluminación solo como recurso gráfico sin cableado.",
+        "en": "Observatory diorama with dome, telescope and celestial wall chart. Lighting is represented graphically without wiring."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Revisar adhesivos, pinturas, ventilación y estabilidad de la escena."
+    },
+    {
+      "id": "decor-design-celestial",
+      "discipline": "decor",
+      "title": {
+        "es": "Panel de fases lunares",
+        "en": "Moon phase wall panel"
+      },
+      "family": "celestial",
+      "status": "concept",
+      "evidence_level": "unverified",
+      "originality_note": "Original NAIRA Studio concept brief developed for this Atlas. It is not copied from a third-party pattern or licensed character; similarity and rights review remain required before commercial release.",
+      "design_brief": {
+        "es": "Panel decorativo de fases lunares con materiales mixtos y relieve bajo. Revisar fijaciones y compatibilidad de adhesivos.",
+        "en": "Decorative moon-phase panel with mixed materials and low relief. Review fixings and adhesive compatibility."
+      },
+      "skill_level": "beginner",
+      "validation": "concept_only",
+      "commercial_eligibility": "pending",
+      "safety_gate": "Verificar compatibilidad del adhesivo, sustrato y acabado."
     }
   ]
 }
