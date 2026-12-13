@@ -1,0 +1,93 @@
+{
+  "id": "miniatures-dry-brushing",
+  "record_type": "technique",
+  "title": {
+    "es": "Pincel seco para resaltar relieves",
+    "en": "Dry brushing to highlight raised details"
+  },
+  "status": "research",
+  "evidence_level": "researched",
+  "risk_level": "medium",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "games-workshop-drybrushing-guide-de",
+      "title": "Anleitung: Dry-Farben auftragen",
+      "creator": "Games Workshop",
+      "url": "https://trade.games-workshop.com/assets/2022/08/GER_A5_PAINT_BOOKLET.pdf",
+      "resource_type": "other",
+      "language": "unknown",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Técnica de pintura que deposita una pequeña cantidad de pigmento sobre zonas elevadas para revelar textura.",
+    "en": "A painting technique that deposits a small amount of pigment on raised areas to reveal texture."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar el alcance y las limitaciones de la técnica.",
+      "en": "Identify the technique's scope and limitations."
+    },
+    {
+      "es": "Reconocer qué documentación falta antes de convertirla en una guía publicable.",
+      "en": "Recognise which evidence is missing before turning it into a publishable guide."
+    }
+  ],
+  "content": {
+    "scope": {
+      "es": "Técnica de acabado para miniaturas; el recurso localizado está en alemán y debe complementarse con terminología y traducción revisadas.",
+      "en": "A miniature finishing technique; the located resource is in German and should be supplemented by reviewed terminology and translation."
+    },
+    "prerequisites": {
+      "es": "Revisar la ficha del material y las herramientas exactas antes de redactar instrucciones de ejecución.",
+      "en": "Review the exact material and tool documentation before writing execution instructions."
+    },
+    "application": {
+      "es": "Resaltar texturas, bordes y volúmenes en figuras, escenografía y dioramas.",
+      "en": "Highlight textures, edges and volumes on figures, scenery and dioramas."
+    },
+    "steps": [
+      {
+        "es": "Selecciona un pincel seco adecuado al tamaño y relieve de la pieza.",
+        "en": "Choose a drybrush suited to the size and relief of the model."
+      },
+      {
+        "es": "Confirma que la superficie está preparada y que la pintura utilizada es compatible con el acabado.",
+        "en": "Confirm the surface is prepared and the paint is compatible with the finish."
+      },
+      {
+        "es": "Carga una cantidad pequeña de pintura y retira el exceso sobre una superficie absorbente.",
+        "en": "Load a small amount of paint and remove the excess on an absorbent surface."
+      },
+      {
+        "es": "Pasa el pincel con suavidad sobre las zonas elevadas, evitando acumular pintura en huecos.",
+        "en": "Brush gently over raised areas, avoiding paint build-up in recesses."
+      },
+      {
+        "es": "Construye el efecto en capas ligeras y registra la combinación de color, pincel y superficie.",
+        "en": "Build the effect in light layers and record the colour, brush and surface combination."
+      }
+    ],
+    "safety": {
+      "es": "Priorizar pinturas al agua y ventilación general; evitar aerosoles y no soplar polvo o pigmentos. Seguir las indicaciones del producto.",
+      "en": "Prefer water-based paints and general ventilation; avoid aerosols and do not blow dust or pigments. Follow product instructions."
+    },
+    "editorial_boundary": {
+      "es": "Contenido investigado y documental. No se afirma prueba física, revisión experta ni autorización comercial.",
+      "en": "Researched documentary content. No physical test, expert review or commercial clearance is claimed."
+    }
+  }
+}
