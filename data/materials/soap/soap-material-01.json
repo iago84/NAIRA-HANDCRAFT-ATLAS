@@ -54,18 +54,44 @@
         "reuse": "link_only",
         "embedding": "not_checked"
       }
+    },
+    {
+      "id": "stephenson-crystal-st-sds-rev9-2020",
+      "title": "Stephenson CRYSTAL ST Melt & Pour base SDS revision 9 (31/01/2020)",
+      "creator": "Stephenson via Cosy Owl",
+      "url": "https://cosyowl.com/wp-content/uploads/pdf/Melt-Pour-ST-Clear-Base-1KG-R00562-MSDS.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "quimipur-sodium-hydroxide-pearls-sds-2024",
+      "title": "Sodium Hydroxide Pearls SDS revision 2 (09/04/2024)",
+      "creator": "Quimipur",
+      "url": "https://quimipur.com/wp-content/uploads/2024/10/SODIO-HIDROXIDO-PERLAS-Espanol.pdf",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
     }
   ],
   "related_records": [],
   "commercial_eligibility": "pending",
   "summary": {
-    "es": "Candidato de material pendiente de verificación de variante, especificación y uso.",
-    "en": "material candidate pending verification of variant, specification and use."
+    "es": "Base Stephenson CRYSTAL ST (código Cosy Owl TSOA-CBSE-BSTE-NSTS): SDS rev. 9 de 31/01/2020 localizada; solicitar revisión vigente. Para saponificación, Quimipur publica SDS de sosa cáustica en perlas, rev. 2 de 09/04/2024. Son dos materiales/procesos distintos; no confundir base melt-and-pour con NaOH para proceso frío/caliente.",
+    "en": "Stephenson CRYSTAL ST base (Cosy Owl code TSOA-CBSE-BSTE-NSTS): SDS rev. 9 dated 31/01/2020 located; request current revision. For saponification, Quimipur publishes an SDS for sodium hydroxide pearls, rev. 2 dated 09/04/2024. These are distinct materials/processes; do not confuse melt-and-pour base with NaOH for cold/hot process."
   },
   "content": {
     "scope": {
-      "es": "Referencia comercial localizada: ResinPro EasySoap, base preformulada para jabón. El proveedor lista SDS separadas para las variantes blanca y transparente y una TDS compartida. Esta documentación corresponde a una base preformulada y no debe confundirse con saponificación en frío con hidróxido sódico.",
-      "en": "Commercial reference located: ResinPro EasySoap pre-made soap base. The supplier lists separate SDS documents for white and transparent variants and a shared TDS. This documentation applies to a pre-made base and must not be confused with cold-process saponification using sodium hydroxide."
+      "es": "Cosy Owl identifica la base transparente Stephenson CRYSTAL ST, código TSOA-CBSE-BSTE-NSTS, y enlaza SDS, INCI y declaración de producto. La SDS se compiló 11/06/2013 y se revisó 31/01/2020 (rev. 9). Para NaOH, Quimipur identifica sodio hidróxido perlas, CAS 1310-73-2, con SDS rev. 2 de 09/04/2024. La base preformulada no es una receta de saponificación.",
+      "en": "Cosy Owl identifies Stephenson CRYSTAL ST clear base, code TSOA-CBSE-BSTE-NSTS, and links SDS, INCI and product declaration. The SDS was compiled 11/06/2013 and revised 31/01/2020 (rev. 9). For NaOH, Quimipur identifies sodium hydroxide pearls, CAS 1310-73-2, with SDS rev. 2 dated 09/04/2024. The pre-made base is not a saponification recipe."
     },
     "selection": {
       "es": "Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes.",
@@ -76,13 +102,13 @@
       "en": "Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation."
     },
     "safety": {
-      "es": "Descargar la SDS de la variante exacta y la TDS vigente antes de trabajar. No añadir fragancias, colorantes o aditivos sin confirmar compatibilidad y límites del fabricante. La eventual comercialización como cosmético en la UE exige evaluar las obligaciones legales aplicables; la ficha del proveedor no sustituye una evaluación de seguridad.",
-      "en": "Download the SDS for the exact variant and current TDS before use. Do not add fragrances, colourants or additives without confirming manufacturer compatibility and limits. Placing the product on the EU market as a cosmetic requires assessment of applicable legal duties; the supplier sheet does not replace a safety assessment."
+      "es": "La SDS Crystal ST indica mezcla no clasificada bajo CLP pero incluye tensioactivos con clasificaciones de peligro y riesgos oculares; solicitar versión vigente. La SDS Quimipur de NaOH clasifica la sustancia como corrosiva; el uso en una fórmula exige evaluación por tarea, grado/SKU exacto, escala y controles de emergencia. No publicar receta de sosa.",
+      "en": "The Crystal ST SDS states the supplied mixture is not CLP-classified but lists surfactants with hazard classifications and eye risks; request current revision. Quimipur's NaOH SDS classifies the substance as corrosive; use in a formula requires task assessment, exact grade/SKU, scale and emergency controls. Do not publish a lye recipe."
     },
-    "research_status": "named_pre_made_base_identified_exact_document_download_pending",
+    "research_status": "melt_and_pour_sds_reviewed_2020_and_naoh_pearls_sds_reviewed_2024_current_supplier_confirmation_pending",
     "verification_requirements": {
-      "es": "Registrar SKU y proveedor; extraer propiedades de la fuente primaria; verificar compatibilidades y límites; comprobar normativa/seguridad aplicable; revisión técnica bilingüe.",
-      "en": "Record SKU and supplier; extract properties from primary source; verify compatibility and limits; check applicable safety/regulatory requirements; bilingual technical review."
+      "es": "Solicitar SDS vigente, INCI/declaración y guía TDS de Crystal ST; confirmar SKU/grado de NaOH y documentación vigente; evaluación profesional de fórmula, proceso y emergencias.",
+      "en": "Request current Crystal ST SDS, INCI/declaration and TDS guide; confirm NaOH SKU/grade and current documents; obtain professional review of formula, process and emergency arrangements."
     },
     "not_claimed": {
       "es": "No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización.",
