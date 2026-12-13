@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">NAIRA Handcraft Atlas — visual plate template</title>
+  <desc id="desc">Editable bilingual editorial plate template with a title area, central visual field, evidence label and caption area.</desc>
+  <rect width="1200" height="800" fill="#F7F4EE"/>
+  <rect x="48" y="48" width="1104" height="704" rx="22" fill="#FFFEFC" stroke="#D8D1C6" stroke-width="2"/>
+  <path d="M80 118 H1120" stroke="#D8D1C6" stroke-width="2"/>
+  <text x="88" y="91" fill="#6D665E" font-family="Arial, sans-serif" font-size="18" letter-spacing="3">NAIRA HANDCRAFT ATLAS</text>
+  <text x="1112" y="91" text-anchor="end" fill="#6D665E" font-family="Arial, sans-serif" font-size="16">DISCIPLINE / DISCIPLINA</text>
+  <text x="88" y="176" fill="#242321" font-family="Arial, sans-serif" font-size="42" font-weight="700">TITLE / TÍTULO</text>
+  <text x="90" y="211" fill="#6D665E" font-family="Arial, sans-serif" font-size="19">Short descriptor / Descripción breve</text>
+  <rect x="88" y="248" width="1024" height="360" rx="14" fill="#F1EEE8" stroke="#C9C1B5" stroke-width="2" stroke-dasharray="9 8"/>
+  <g fill="#81796F" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="418" font-size="26" font-weight="700">VISUAL FIELD / ÁREA VISUAL</text>
+    <text x="600" y="454" font-size="17">Place original artwork, reviewed diagram or prototype photo here</text>
+    <text x="600" y="481" font-size="17">Insertar aquí ilustración original, esquema revisado o foto de prototipo</text>
+  </g>
+  <rect x="88" y="632" width="244" height="48" rx="24" fill="#E8E2D8"/>
+  <text x="210" y="662" fill="#38342F" font-family="Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700">CONCEPT / CONCEPTO</text>
+  <text x="360" y="651" fill="#38342F" font-family="Arial, sans-serif" font-size="17">Caption in English / Pie en español</text>
+  <text x="360" y="678" fill="#6D665E" font-family="Arial, sans-serif" font-size="15">Source / Credit: add creator, URL and licence where applicable</text>
+  <path d="M88 710 H1112" stroke="#D8D1C6" stroke-width="2"/>
+  <text x="88" y="735" fill="#6D665E" font-family="Arial, sans-serif" font-size="13">VISUAL SYSTEM v1.0 · NOT A TEST OR CERTIFICATION</text>
+  <text x="1112" y="735" text-anchor="end" fill="#6D665E" font-family="Arial, sans-serif" font-size="13">ES / EN · REVISION DATE: YYYY-MM-DD</text>
+</svg>
