@@ -128,3 +128,8 @@ Added twelve editable project-view SVG plates, one per discipline, and expanded 
 ### CI integration fix verified — 2026-12-13
 
 GitHub Actions run #83 on commit `2a53e9e14db12e46d1f783504d682b5f43da765c` completed successfully. Validator tests, wirework page build, Atlas record validation (including dedicated aggregate schemas) and commercial product readiness all passed. This closes the previously documented aggregate JSON/schema integration failure for the tested commit. The result does not imply physical testing, safety approval, expert review or commercial clearance of craft projects.
+
+
+## Batch 10 — prototype validation, Tranche 01 — 2026-12-13
+
+Prepared 18 practical prototype protocols across wirework, cold porcelain/identified air-dry modelling clay, decorative masks, recycling, textile and miniatures. Added the machine-readable register at `data/prototype-validation/batch-10-tranche-01.json`, its dedicated JSON Schema, and CI aggregate validation/test coverage. Each protocol carries the existing bilingual steps, material-selection requirements, a proposed-but-unmeasured dimension envelope, photo checklist, observation log, acceptance criteria, repeatability plan and proportionate safety limits. All 18 remain `planned_not_built`; exact products, actual measurements, photos and physical/repeatability evidence are still absent. The recycling lamp and miniature LED concepts are unpowered mock-ups only. No test, safety approval or commercial clearance is claimed. See `docs/BATCH_10_PROTOTYPE_VALIDATION_TRANCHE_01.md`.
