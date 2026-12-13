@@ -41,3 +41,16 @@ Added 12 new source records across miniatures, candles, masks and resins; the sh
 
 Created `docs/BATCH_07_PRELIMINARY_SAFETY_DOSSIERS.md`, translating the existing preliminary hazard map into discipline-specific hazard pathways, minimum source/document packs, and release gates for all 12 disciplines. It defines exact-SKU SDS/TDS requirements, task-based exposure assessment, EU/Spain regulatory checkpoints, reviewer competence fields and unresolved blockers. This is a research framework only: it is not a signed risk assessment, legal opinion, product certification or proof of testing. No PPE specification or exposure limit has been generalised without exact product/task evidence. Batch 07 remains open pending product-specific documentation and competent human review.
 
+
+
+## Batch 07 — product/task safety dossiers, Tranche 02 — 2026-12-13
+
+Added `docs/BATCH_07_SAFETY_DOSSIERS_TRANCHE_02.md` covering epoxy resins, soapmaking, perfumery and candles. The dossiers separate hazard evidence, exact product documentation, task exposure, controls, competent review and release gates. The shared safety source register was expanded with EU-OSHA/INSST/INRS epoxy references, EU cosmetics and CPNP sources, IFRA and fragrance-allergen references (including the 2026 AEMPS list), and ECHA's 2025 candle CLP guidance plus the relevant standards map.
+
+Key findings and limits:
+- Epoxy: uncured resin/hardener and task exposures during weighing, mixing and application can cause sensitisation/irritation; exact Part A/B SDS and TDS remain outstanding for named product leads. No generic PPE, ratio or cure instructions were authorised.
+- Soap: melt-and-pour, cold process and hot process are distinct. NaOH handling needs a task-specific chemical risk assessment. EU skin-use soap triggers the applicable Cosmetics Regulation duties, including safety assessment and CPNP notification; notification is not approval.
+- Perfumery: IFRA is voluntary/category-specific and does not replace EU cosmetics law or a finished-product safety assessment. The expanded allergen labelling transition is documented; new products placed on the market from 31 July 2026 must not rely on the former 24-allergen label model.
+- Candles: ECHA's 2025 guidance covers candles and wax melts under REACH/CLP. EN 15426, EN 15493 and EN 15494 are identified, but exact current editions/applicability and full-system test evidence still require verification.
+
+No physical tests, laboratory results, legal opinions, signed risk assessments, qualified approvals or commercial clearances are claimed. Batch 07 remains open; eight disciplines remain to be addressed, and all four dossiers retain product-specific and human-review blockers. See `docs/BATCH_07_SAFETY_DOSSIERS_TRANCHE_02.md`.
