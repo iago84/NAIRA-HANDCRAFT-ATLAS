@@ -1,0 +1,93 @@
+{
+  "id": "masks-worbla-pattern-and-form-planning",
+  "record_type": "technique",
+  "title": {
+    "es": "Planificación de patrón para máscara Worbla",
+    "en": "Worbla mask pattern planning"
+  },
+  "status": "research",
+  "evidence_level": "researched",
+  "risk_level": "medium",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "worbla-sheet-instructions-official",
+      "title": "Worbla Sheet Instructions",
+      "creator": "Worbla Thermoplastics",
+      "url": "https://www.worbla.com/?page_id=12447",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Preparación documental de un patrón de máscara termoplástica antes de cualquier trabajo con calor.",
+    "en": "Documentary preparation of a thermoplastic mask pattern before any heat work."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar el alcance y las limitaciones de la técnica.",
+      "en": "Identify the technique's scope and limitations."
+    },
+    {
+      "es": "Reconocer qué documentación falta antes de convertirla en una guía publicable.",
+      "en": "Recognise which evidence is missing before turning it into a publishable guide."
+    }
+  ],
+  "content": {
+    "scope": {
+      "es": "Esta ficha cubre diseño, patrón y revisión documental; no es una instrucción para calentar ni llevar una máscara.",
+      "en": "This record covers design, patterning and documentary review; it is not an instruction to heat or wear a mask."
+    },
+    "prerequisites": {
+      "es": "Revisar la ficha del material y las herramientas exactas antes de redactar instrucciones de ejecución.",
+      "en": "Review the exact material and tool documentation before writing execution instructions."
+    },
+    "application": {
+      "es": "Diseño de máscaras decorativas y cosplay, sujeto a revisión de ergonomía y uso previsto.",
+      "en": "Decorative and cosplay mask design, subject to ergonomics and intended-use review."
+    },
+    "steps": [
+      {
+        "es": "Identifica el producto Worbla exacto y localiza sus instrucciones del fabricante.",
+        "en": "Identify the exact Worbla product and locate its manufacturer instructions."
+      },
+      {
+        "es": "Dibuja una plantilla frontal y lateral con límites de visión, nariz, boca y puntos de sujeción.",
+        "en": "Draft front and side templates with vision, nose, mouth and attachment boundaries."
+      },
+      {
+        "es": "Comprueba el método de activación térmica indicado para esa variante y documenta los riesgos de calor.",
+        "en": "Check the activation method specified for that variant and document heat hazards."
+      },
+      {
+        "es": "Planifica el soporte, los bordes y las zonas de unión sin asumir que una máscara decorativa es equipo de protección.",
+        "en": "Plan support, edges and joins without assuming a decorative mask is protective equipment."
+      },
+      {
+        "es": "Etiqueta el diseño como conceptual y pendiente de revisión de ajuste, visión, respiración y seguridad antes de cualquier uso facial.",
+        "en": "Label the design as conceptual and pending fit, vision, breathing and safety review before any facial use."
+      }
+    ],
+    "safety": {
+      "es": "El calor y las herramientas de corte implican riesgos. No calentar ni fabricar en esta fase. Una máscara decorativa no protege frente a riesgos respiratorios ni impactos.",
+      "en": "Heat and cutting tools create hazards. Do not heat or fabricate in this phase. A decorative mask does not protect against respiratory hazards or impacts."
+    },
+    "editorial_boundary": {
+      "es": "Contenido investigado y documental. No se afirma prueba física, revisión experta ni autorización comercial.",
+      "en": "Researched documentary content. No physical test, expert review or commercial clearance is claimed."
+    }
+  }
+}
