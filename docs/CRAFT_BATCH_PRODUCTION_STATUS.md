@@ -1,8 +1,27 @@
 # Cross-discipline production status — 2026-12-13
 
-Batches 00–11 are executed as far as documentary research can responsibly carry them. Batch 00 is complete. Batch 01, 05 and 06 have partial outputs; Batches 02–04 have candidate queues only; Batch 07 has 36 project proposals; Batches 08–10 need original visuals, physical testing, and independent editorial review; Batch 11 remains blocked by evidence, safety, rights and asset gates. See `CRAFT_BATCH_01_07_RESEARCH_DOSSIERS.md` and the structured files under `data/`.
+## Executive status
 
-The 12-discipline minimum targets (5 materials, 5 tools, 5 techniques, 5 tutorials, 3 proposed projects) are not declared met merely because candidate lists exist. The remaining work is source-level research, not copy expansion.
+The repository has a substantial editorial and technical foundation, but **Batches 00–12 are not all complete**. Current work is documentary; no physical fabrication or prototype testing is required. The current PR establishes the Atlas structure, wirework generation/validation, PWA foundation and cross-discipline research assets. The next phase must close content-depth gaps and complete editorial/product readiness without overstating evidence.
+
+| Batch | Current state | Remaining work |
+|---|---|---|
+| 00 Taxonomy | Complete | Maintain taxonomy as disciplines expand |
+| 01 Base research | Partial | Strengthen primary sources and process coverage across 12 disciplines |
+| 02 Materials | Candidate expansion present | Verify exact products, technical properties and source links |
+| 03 Tools | Candidate expansion present | Add use limits, maintenance and reliable manufacturer references |
+| 04 Techniques | Candidate expansion present | Expand sourced bilingual procedures, variants and failure modes |
+| 05 Original designs | 96 concept briefs | Add more original concepts, variations and project-specific design briefs |
+| 06 Tutorials | 88 source records | Reach five qualifying individual tutorials per discipline; check language, quality and rights |
+| 07 Safety | Preliminary matrices and dossiers | Close product/task evidence and qualified review gates where needed |
+| 08 Projects | 36 bilingual project proposals | Complete source-backed BOM, dimension rationale and cost sheets |
+| 09 Visual production | Visual system, 12 discipline plates and 20 construction diagrams | Map visuals to projects, improve visual coverage and perform human editorial review |
+| 10 Documentary/virtual validation | 18 documentary protocol records | Complete per-project compatibility, dimension, visual and cost desk reviews; no physical build |
+| 11 Editorial review | Not complete | Run exactness, source, safety, rights, translation and accessibility review |
+| 12 Editorial products | Not complete | Assemble ES/EN manuals, patterns, courses and PDF packs after readiness gates |
+
+Batch numbering is canonicalised in `docs/CRAFT_BATCH_PRODUCTION_PLAN.md`. Earlier documents may retain historical tranche labels; use the canonical table and this status file for current progress.
+
 
 
 ## Batch 02–04 expansion — 2026-12-13
