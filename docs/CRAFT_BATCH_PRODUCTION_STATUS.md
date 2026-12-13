@@ -172,3 +172,12 @@ A generator now builds one bilingual static page for each of the twelve discipli
 ## Batch 04 and Batch 05 — cross-discipline expansion tranche
 
 Added 12 additional bilingual technique records, one per discipline, with five-step editorial outlines, source links, safety boundaries and explicit research-stage status. High-risk disciplines (candles, soap, perfumery, incense and resins) are restricted to documentary planning; no combustion, formulation, skin application or uncured-resin handling is instructed. Added 48 original concept briefs across four new visual families — Art Deco, Kawaii, Steampunk and Celestial — bringing the design library to 144 concepts (12 per discipline across 12 families). All new concepts remain `concept_only/unverified/pending`; all new techniques remain `research/researched/pending`. See the individual technique records, `data/designs/design-library-v1.json` and the shared source register.
+
+
+## Batch 11 — editorial preflight, Tranche 01
+
+Completed an internal structural/editorial preflight of the 12 newly added technique records and 48 additional original design concepts. The report lists each source and its safety/evidence boundary. This is not an independent expert, legal, safety or rights approval. Remaining Batch 11 work includes human technical review, product-specific safety review, rights/similarity review, accessibility and full bilingual copy-edit. See `docs/BATCH_11_EDITORIAL_REVIEW_TRANCHE_01.md`.
+
+## Batch 12 — product map, Tranche 01
+
+Created 12 bilingual product outlines in `data/products/editorial-product-map.json`, one per discipline, with audience, promise, format, five-section outline, asset plan and evidence/safety/rights gates. Added a dedicated aggregate schema and validator mapping. All products remain `outline_only/blocked_pending_review`; price is null and no sale-ready PDFs are claimed. See `docs/BATCH_12_PRODUCT_MAP_TRANCHE_01.md`.
