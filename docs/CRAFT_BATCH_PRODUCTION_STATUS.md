@@ -104,3 +104,8 @@ Completed the remaining 24 project briefs (projects 2 and 3 for each of the 12 d
 ## Batch 09 — visual production, Tranche 01 — 2026-12-13
 
 Established the first reusable visual production system for all 12 disciplines. Added the visual direction guide, machine-readable colour/motif tokens, an editable bilingual SVG plate template, and a first not-to-scale wirework simple-loop schematic. Concept illustrations, technical diagrams and prototype photographs are explicitly separated; no generated or schematic asset is represented as a physical prototype, validated instruction or safety approval. No prototype photos or external artwork were added. Human visual review, browser rendering, technical review and rights checks remain open. See docs/VISUAL_PRODUCTION_SYSTEM.md and docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_01.md.
+
+
+## Batch 09 — visual production, Tranche 02 — 2026-12-13
+
+Created 12 original editable SVG concept plates, one for the first project in each discipline, plus a static HTML gallery at assets/visual-system/discipline-plates/index.html. Each plate includes bilingual title treatment, project ID, accessible SVG title/description and a visible conceptual/documentary limitation. High-risk disciplines (candles, soap, perfumery, incense and resins) remain documentary/concept-only; no flame, combustion, uncured resin handling, formula, dilution or skin-use approval is depicted. The 12 SVGs were fetched back from GitHub and checked for SVG root, title and description metadata. No physical tests, prototype photographs, safety approvals or commercial clearances are claimed. Browser rendering and human visual/accessibility review remain open. See docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_02.md.
