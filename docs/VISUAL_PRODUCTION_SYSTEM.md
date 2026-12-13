@@ -84,3 +84,8 @@ This tranche establishes the system and first examples only. It does not complet
 ## Tranche 02 discipline plates
 
 The first project of each discipline now has an editable SVG concept plate under assets/visual-system/discipline-plates/. A static gallery is available at assets/visual-system/discipline-plates/index.html. These plates are concept/documentary visuals, not prototype photography, tested procedures or commercial approvals. See docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_02.md for the discipline-by-discipline limitations.
+
+
+## Tranche 03 — construction diagrams
+
+The initial editable construction library is under `assets/visual-system/construction-diagrams/`, with its gallery at `assets/visual-system/construction-diagrams/index.html`. It includes tool anatomy, project breakdowns, low-risk process sequences and a reusable PDF plate template. Diagrams use original vector pictograms, bilingual labels and accessible SVG metadata. They are draft schematics, not-to-scale and not physically validated. High-risk processes remain documentary-only. See `docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_03.md`.
