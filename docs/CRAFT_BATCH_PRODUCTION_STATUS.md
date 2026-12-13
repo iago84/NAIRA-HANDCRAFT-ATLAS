@@ -89,3 +89,8 @@ Archive limitation:
 - No supplier emails or requests were sent; supplier clarifications remain actions to perform.
 
 All four priority dossiers remain open. No safety gate, physical test, professional approval, CPSR, legal opinion or commercial eligibility has been granted. See `docs/BATCH_07_PRODUCT_EVIDENCE_TRANCHE_02.md`.
+
+
+## Batch 07 — practical project briefs, Tranche 01 — 2026-12-13
+
+The existing `data/projects/cross-discipline-proposals.json` already contained 36 ideas (3 per discipline), but the entries were not complete project briefs. Expanded the first project in each of the 12 disciplines with bilingual five-step instructions, intended outcome, tools, proportionate safety notes, completion checks and beginner/low-cost planning labels. No supplier prices or dimensions were invented. Dimensions remain to be measured during prototyping. All 12 remain untested and not cleared for commercial use. High-risk disciplines use bounded non-combustion/non-skin-contact/display activities where possible. See `docs/BATCH_07_PROJECT_BRIEFS_TRANCHE_01.md`.
