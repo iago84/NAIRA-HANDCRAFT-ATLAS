@@ -1,0 +1,1332 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2026-12-13",
+  "title": "NAIRA HANDCRAFT ATLAS — Batch 10 prototype validation, Tranche 01",
+  "status": "protocols_prepared_not_built",
+  "disclaimer": "This dataset contains proposed workshop protocols only. No project in this tranche is represented as built, measured, tested, repeatable, safe-certified or commercially cleared. Proposed dimensions are planning targets, not observed measurements.",
+  "scope": [
+    "wirework",
+    "cold-porcelain",
+    "masks",
+    "recycling",
+    "textile",
+    "miniatures"
+  ],
+  "project_count": 18,
+  "protocols": [
+    {
+      "project_id": "wirework-project-1",
+      "discipline": "wirework",
+      "title": {
+        "es": "Cadena de lazos de práctica",
+        "en": "Practice loop chain"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Declared alloy/temper wire; round- and chain-nose pliers; flush cutters; ruler; eye protection.",
+      "tools": "Round-nose pliers, chain-nose pliers, flush cutters, ruler and eye protection.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "10-link practice chain; target overall length 120–160 mm; record wire diameter and cut length before building.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Corta varios segmentos iguales del mismo alambre identificado.",
+          "Marca una longitud de referencia para cada lazo.",
+          "Forma lazos simples siguiendo el tutorial de la técnica.",
+          "Une los lazos y cierra cada conexión.",
+          "Comprueba uniformidad, extremos y uniones; registra medidas y fotografía."
+        ],
+        "en": [
+          "Cut equal lengths of the same identified wire.",
+          "Mark a reference length for each loop.",
+          "Form simple loops following the technique tutorial.",
+          "Connect the loops and close each join.",
+          "Check consistency, ends and joins; record measurements and photograph."
+        ]
+      },
+      "photo_checklist": [
+        "Material label/alloy and wire diameter",
+        "Tools and cut-length setup",
+        "Close-up of forming/joining",
+        "Full prototype beside ruler",
+        "Close-up of finished joins and ends"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "10 links with consistent loops, closed joins and no sharp ends.",
+      "quality_checks": "Loop consistency, closed connections, sharp-end inspection.",
+      "repeatability_plan": "Make 10 links in one batch; measure each link and compare the first, fifth and tenth. Repeat a second 10-link batch only if the first is safe and consistent.",
+      "safety_constraints": "Eye protection for cutting; control wire offcuts; inspect and smooth every end. Do not claim skin-contact suitability without material composition evidence.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "wirework-project-2",
+      "discipline": "wirework",
+      "title": {
+        "es": "Colgante de marco sencillo",
+        "en": "Framed pendant"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Documented wire; focal bead/stone; frame template; pliers; cutters; file.",
+      "tools": "Documented jewellery wire, focal bead or stone, round/chain-nose pliers, flush cutters, file and frame template.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Pendant frame target 45 × 30 mm, excluding bail; focal element size recorded separately.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Elige un alambre identificado y una cuenta o piedra con tamaño compatible.",
+          "Dibuja una plantilla sencilla para el marco y decide dónde quedará el elemento central.",
+          "Forma el marco con ayuda de un mandril o plantilla, sin forzar el alambre.",
+          "Fija el elemento central mediante una técnica de envoltura o sujeción documentada.",
+          "Revisa simetría, retención, extremos y uniones; mide y fotografía."
+        ],
+        "en": [
+          "Choose identified wire and a bead or stone of compatible size.",
+          "Draw a simple frame template and plan the focal element position.",
+          "Shape the frame with a mandrel or template without forcing the wire.",
+          "Secure the focal element using a documented wrapping or setting technique.",
+          "Check symmetry, retention, ends and joins; measure and photograph."
+        ]
+      },
+      "photo_checklist": [
+        "Material label/alloy and wire diameter",
+        "Tools and cut-length setup",
+        "Close-up of forming/joining",
+        "Full prototype beside ruler",
+        "Close-up of finished joins and ends"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Focal element retained, frame balanced, no sharp edges or loose connections.",
+      "quality_checks": "Focal retention, edges, balance and connection integrity.",
+      "repeatability_plan": "Build one pendant, then repeat the frame only if the first has no sharp ends or loose focal element; compare frame dimensions and retention.",
+      "safety_constraints": "Eye protection for cutting; control wire offcuts; inspect and smooth every end. Do not claim skin-contact suitability without material composition evidence.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "wirework-project-3",
+      "discipline": "wirework",
+      "title": {
+        "es": "Pendientes de lazo simétrico",
+        "en": "Symmetrical loop earrings"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Known skin-contact findings; matched wire; beads; pliers; file.",
+      "tools": "Matched ear wires from a traceable supplier, documented wire, beads, round/chain-nose pliers, cutters, file and ruler.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Pair target 35–50 mm drop per earring; pair height difference target ≤2 mm as an initial workshop criterion.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Selecciona dos piezas iguales y componentes de composición conocida.",
+          "Corta dos segmentos iguales y marca las posiciones de los lazos.",
+          "Forma ambos pendientes alternando los lados para mantener la simetría.",
+          "Añade las cuentas y conecta los componentes sin dejar uniones abiertas.",
+          "Compara altura, peso y acabado; comprueba suavidad en las zonas de contacto."
+        ],
+        "en": [
+          "Select two matching focal pieces and components of known composition.",
+          "Cut two equal lengths and mark loop positions.",
+          "Form both earrings by alternating sides to maintain symmetry.",
+          "Add beads and connect components without leaving open joins.",
+          "Compare height, weight and finish; check smoothness at contact points."
+        ]
+      },
+      "photo_checklist": [
+        "Material label/alloy and wire diameter",
+        "Tools and cut-length setup",
+        "Close-up of forming/joining",
+        "Full prototype beside ruler",
+        "Close-up of finished joins and ends"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Pair is matched in length and weight; ear wires and connections are secure and smooth.",
+      "quality_checks": "Pair symmetry, smooth contact surfaces, component declarations.",
+      "repeatability_plan": "Make a matched pair; measure both independently and compare height, mass and contact-point finish.",
+      "safety_constraints": "Eye protection for cutting; control wire offcuts; inspect and smooth every end. Do not claim skin-contact suitability without material composition evidence.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "cold-porcelain-project-1",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Set de flores decorativas",
+        "en": "Decorative flower set"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Named air-dry clay; compatible pigments; non-food tools; drying support.",
+      "tools": "Modelling tools, smooth work surface, small cutters and drying support.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Three flower forms with target diameters 20, 30 and 40 mm; record wet and fully dry dimensions.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Elige arcilla de secado al aire identificada; no la confundas con porcelana fría tradicional.",
+          "Prepara superficie y herramientas no alimentarias.",
+          "Modela pétalos y centros en tres tamaños.",
+          "Deja secar según la ficha del fabricante, sin calor no autorizado.",
+          "Compara contracción, grietas y adhesión; fotografía."
+        ],
+        "en": [
+          "Choose identified air-dry clay; do not confuse it with traditional cold porcelain.",
+          "Prepare a surface and non-food tools.",
+          "Shape petals and centres in three sizes.",
+          "Dry according to manufacturer instructions; do not use unauthorised heat.",
+          "Compare shrinkage, cracks and adhesion; photograph."
+        ]
+      },
+      "photo_checklist": [
+        "Clay package and batch/lot",
+        "Measured portions and tools",
+        "Wet forms beside ruler",
+        "Fully dry forms beside ruler",
+        "Close-ups of cracks, warping and joins"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Three fully dried flower forms with notes on cracking and deformation.",
+      "quality_checks": "Brand-specific conditioning, shrinkage, drying, adhesion and varnish compatibility.",
+      "repeatability_plan": "Make the three specified sizes from the same product/lot; repeat one size to compare shrinkage and cracking.",
+      "safety_constraints": "Use non-food tools; follow exact product label/SDS and drying instructions; avoid unapproved heat and food-contact claims.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "cold-porcelain-project-2",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Miniatura botánica en maceta",
+        "en": "Botanical miniature"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Clay; compatible armature; pot; pigments; brushes; approved adhesive.",
+      "tools": "Identified air-dry clay, small pot, modelling tools, compatible adhesive, pigments and soft brush.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Pot target 60–80 mm high; botanical composition target 80–100 mm total height. Use one selected pot size consistently.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Elige una maceta pequeña y una arcilla de secado al aire identificada.",
+          "Modela hojas y pequeñas flores con grosores similares.",
+          "Deja secar las piezas según las instrucciones del fabricante.",
+          "Organiza la composición en la maceta antes de fijarla.",
+          "Adhiere con un producto compatible y comprueba equilibrio y grietas tras el secado."
+        ],
+        "en": [
+          "Choose a small pot and identified air-dry clay.",
+          "Shape leaves and small flowers with similar thickness.",
+          "Dry pieces according to manufacturer instructions.",
+          "Arrange the composition in the pot before fixing it.",
+          "Attach with a compatible product and check balance and cracks after drying."
+        ]
+      },
+      "photo_checklist": [
+        "Clay package and batch/lot",
+        "Measured portions and tools",
+        "Wet forms beside ruler",
+        "Fully dry forms beside ruler",
+        "Close-ups of cracks, warping and joins"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Miniature remains attached and balanced after full drying; cracks and shrinkage recorded.",
+      "quality_checks": "Weight, balance, cracks and attachment after full drying.",
+      "repeatability_plan": "Build one miniature; repeat one representative leaf/flower element to compare shape and drying behaviour.",
+      "safety_constraints": "Use non-food tools; follow exact product label/SDS and drying instructions; avoid unapproved heat and food-contact claims.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "cold-porcelain-project-3",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "Placa texturizada",
+        "en": "Textured tile"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Clay; texture tools; flat support; pigments and compatible finish.",
+      "tools": "Identified modelling clay, texture stamps, rolling guide, flat board, pigments and compatible finish.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Three texture tiles, each target 50 × 50 mm and nominal wet thickness 4 mm; record dry shrinkage/warping.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Prepara tres porciones iguales de la misma arcilla identificada.",
+          "Extiende cada porción con un grosor uniforme usando guías.",
+          "Aplica tres texturas diferentes con sellos o materiales limpios.",
+          "Deja secar sobre una superficie plana siguiendo las instrucciones.",
+          "Compara deformación, nitidez y acabado; registra el tiempo real de secado."
+        ],
+        "en": [
+          "Prepare three equal portions of the same identified clay.",
+          "Roll each portion to an even thickness using guides.",
+          "Apply three different textures with clean stamps or materials.",
+          "Dry on a flat surface following product instructions.",
+          "Compare warping, texture clarity and finish; record actual drying time."
+        ]
+      },
+      "photo_checklist": [
+        "Clay package and batch/lot",
+        "Measured portions and tools",
+        "Wet forms beside ruler",
+        "Fully dry forms beside ruler",
+        "Close-ups of cracks, warping and joins"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Three samples show repeatable texture with limited warping and documented drying.",
+      "quality_checks": "Thickness, warping, texture reproduction and finish adhesion.",
+      "repeatability_plan": "Make three texture samples; repeat one texture to assess whether the result can be reproduced.",
+      "safety_constraints": "Use non-food tools; follow exact product label/SDS and drying instructions; avoid unapproved heat and food-contact claims.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "masks-project-1",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara decorativa de cartón",
+        "en": "Cardboard mask"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Known paper/cardboard; adhesive with SDS; shaping support; strap; cutting tools; paint.",
+      "tools": "Pencil, ruler, cutting mat, scissors/craft knife, brushes and clamps.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Display silhouette target 200 × 150 mm; no face-fit or wearable dimensions.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Dibuja una silueta simétrica sobre cartón limpio de origen conocido.",
+          "Recorta sobre una base de corte.",
+          "Añade volumen con piezas de cartón y adhesivo identificado.",
+          "Decora con pinturas compatibles y deja secar según instrucciones.",
+          "Revisa bordes y estabilidad; úsala como decoración mural."
+        ],
+        "en": [
+          "Draw a symmetrical outline on clean cardboard of known origin.",
+          "Cut on a cutting mat.",
+          "Add volume with cardboard pieces and an identified adhesive.",
+          "Decorate with compatible paints and dry as instructed.",
+          "Check edges and stability; use as wall decoration."
+        ]
+      },
+      "photo_checklist": [
+        "Cardboard/EVA/paper and adhesive labels",
+        "Template and cutting setup",
+        "Layering/assembly stage",
+        "Front and rear of display piece",
+        "Edge and stability close-ups"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Stable wall display, smooth edges and documented materials.",
+      "quality_checks": "Visibility, breathing clearance, fit, edges and strap attachment.",
+      "repeatability_plan": "Make one display piece; repeat one cardboard joint/layer on a scrap coupon before final assembly.",
+      "safety_constraints": "Cut on a mat away from the body; follow adhesive/paint ventilation guidance. Display/costume prop only, never PPE; preserve vision and breathing clearance where relevant.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "masks-project-2",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara de papel maché",
+        "en": "Paper-mâché mask"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Paper; known paste; mould; release layer; paints and varnish.",
+      "tools": "Paper strips, prepared paper-mâché paste or documented adhesive, reusable form, release layer, brushes and paints.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Display shell target envelope 180 × 140 mm on a stable form; no fit or protective performance target.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Prepara un molde estable y protégelo con una capa de separación adecuada.",
+          "Corta papel en tiras y prepara la pasta siguiendo su etiqueta.",
+          "Coloca capas finas y uniformes sobre el molde sin cubrir zonas de respiración si se plantea uso facial.",
+          "Deja secar completamente según el producto y las condiciones ambientales.",
+          "Retira del molde, revisa deformaciones y suaviza bordes para exposición decorativa."
+        ],
+        "en": [
+          "Prepare a stable form and cover it with a suitable release layer.",
+          "Tear paper into strips and prepare paste according to its label.",
+          "Apply thin, even layers over the form; do not block breathing areas if facial wear is contemplated.",
+          "Allow to dry completely according to the product and ambient conditions.",
+          "Release from the form, check warping and smooth edges for decorative display."
+        ]
+      },
+      "photo_checklist": [
+        "Cardboard/EVA/paper and adhesive labels",
+        "Template and cutting setup",
+        "Layering/assembly stage",
+        "Front and rear of display piece",
+        "Edge and stability close-ups"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Fully dry shell releases cleanly from form, holds shape and has smooth display edges.",
+      "quality_checks": "Drying, mould release, warping, ventilation and finish.",
+      "repeatability_plan": "Make one shell; repeat a small layered coupon using the same paper/paste and drying conditions.",
+      "safety_constraints": "Cut on a mat away from the body; follow adhesive/paint ventilation guidance. Display/costume prop only, never PPE; preserve vision and breathing clearance where relevant.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "masks-project-3",
+      "discipline": "masks",
+      "title": {
+        "es": "Máscara EVA de cosplay",
+        "en": "EVA cosplay mask"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "EVA with manufacturer data; pattern; cutting tools; compatible adhesive and coatings.",
+      "tools": "EVA sheet with supplier data, printed pattern, scissors/craft knife, contact adhesive specified for EVA, paints and clamps.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Costume prop target envelope 180 × 140 mm; eye/breathing openings remain unobstructed. No protection claim.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Selecciona una lámina EVA identificada y un patrón sencillo de máscara de cosplay.",
+          "Transfiere las piezas al material y córtalas en frío sobre una base de corte.",
+          "Prueba el ajuste en seco y comprueba que las aberturas no obstruyen visión ni respiración.",
+          "Une las piezas con un adhesivo compatible siguiendo su ficha y ventilación indicada.",
+          "Decora con pinturas compatibles y revisa bordes, fijaciones y comodidad sin atribuir protección."
+        ],
+        "en": [
+          "Choose identified EVA sheet and a simple cosplay mask pattern.",
+          "Transfer the pieces and cold-cut them on a cutting mat.",
+          "Dry-fit the parts and check openings do not obstruct vision or breathing.",
+          "Join pieces with compatible adhesive following its data and ventilation instructions.",
+          "Decorate with compatible paints and check edges, joins and comfort without claiming protection."
+        ]
+      },
+      "photo_checklist": [
+        "Cardboard/EVA/paper and adhesive labels",
+        "Template and cutting setup",
+        "Layering/assembly stage",
+        "Front and rear of display piece",
+        "Edge and stability close-ups"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Edges are smooth, assembly holds, eye openings and breathing clearance remain unobstructed.",
+      "quality_checks": "Heat controls, fumes, vision, breathability, fit and edge finish.",
+      "repeatability_plan": "Make one cold-cut costume prop; repeat one adhesive joint on an offcut coupon before assembly.",
+      "safety_constraints": "Cut on a mat away from the body; follow adhesive/paint ventilation guidance. Display/costume prop only, never PPE; preserve vision and breathing clearance where relevant.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "recycling-project-1",
+      "discipline": "recycling",
+      "title": {
+        "es": "Organizador de cartón recuperado",
+        "en": "Cardboard organiser"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Clean dry cardboard of known history; ruler; cutter; adhesive with SDS; finish.",
+      "tools": "Ruler, pencil, cutting mat, scissors/craft knife, clamps and brush.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Desk organiser target 200 × 120 × 100 mm (W × D × H); lightweight desk items only.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Selecciona cartón limpio, seco y de origen conocido.",
+          "Dibuja plantilla para base y separadores.",
+          "Corta sobre base de corte y comprueba encajes en seco.",
+          "Une con adhesivo adecuado siguiendo su etiqueta.",
+          "Deja secar y comprueba estabilidad y bordes."
+        ],
+        "en": [
+          "Choose clean, dry cardboard with known origin.",
+          "Draw a template for base and dividers.",
+          "Cut on a mat and dry-fit the pieces.",
+          "Join with a suitable adhesive following its label.",
+          "Allow to dry and check stability and edges."
+        ]
+      },
+      "photo_checklist": [
+        "Recovered material provenance/condition",
+        "Material and adhesive labels",
+        "Dry-fit components",
+        "Assembled organiser/board/mock-up beside ruler",
+        "Edges, joints and stability close-ups"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Stable organiser for lightweight desk items with recorded dimensions.",
+      "quality_checks": "Cleanliness, moisture, stability, sharp edges and adhesive compatibility.",
+      "repeatability_plan": "Make one organiser; repeat one divider joint on scrap cardboard and compare fit.",
+      "safety_constraints": "Use clean, dry, known-origin materials; reject mouldy/contaminated feedstock. No breaking ceramic at home. Electrical lamp remains an unpowered mock-up in this tranche.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "recycling-project-2",
+      "discipline": "recycling",
+      "title": {
+        "es": "Mosaico con fragmentos cerámicos",
+        "en": "Ceramic mosaic board"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Known ceramic fragments; substrate; compatible adhesive/grout; eye/hand protection.",
+      "tools": "Pre-tumbled ceramic pieces with smooth edges, rigid board, compatible tile adhesive/grout, gloves, eye protection and spatula.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Sample board target 100 × 100 mm using only pre-cut, smooth-edged ceramic pieces; no structural use.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Compra o selecciona fragmentos cerámicos ya cortados y con bordes suavizados; no los rompas en casa.",
+          "Prepara una base rígida adecuada al adhesivo elegido.",
+          "Distribuye las piezas en seco y deja juntas regulares.",
+          "Fija con adhesivo y rejuntado compatibles siguiendo las fichas de producto.",
+          "Limpia según instrucciones y revisa bordes, adherencia y estabilidad."
+        ],
+        "en": [
+          "Obtain ceramic pieces already cut and with smoothed edges; do not break them at home.",
+          "Prepare a rigid base suitable for the chosen adhesive.",
+          "Arrange pieces dry and leave regular gaps.",
+          "Fix and grout using compatible products according to their data sheets.",
+          "Clean as instructed and check edges, adhesion and stability."
+        ]
+      },
+      "photo_checklist": [
+        "Recovered material provenance/condition",
+        "Material and adhesive labels",
+        "Dry-fit components",
+        "Assembled organiser/board/mock-up beside ruler",
+        "Edges, joints and stability close-ups"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Fragments are firmly bonded, edges are not exposed/sharp and substrate remains flat.",
+      "quality_checks": "Sharp edges, dust, substrate strength, SDS and intended environment.",
+      "repeatability_plan": "Make one small sample board; repeat one bond on a spare pre-finished fragment and check edges after cure.",
+      "safety_constraints": "Use clean, dry, known-origin materials; reject mouldy/contaminated feedstock. No breaking ceramic at home. Electrical lamp remains an unpowered mock-up in this tranche.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "recycling-project-3",
+      "discipline": "recycling",
+      "title": {
+        "es": "Lámpara decorativa de reutilización",
+        "en": "Upcycled lamp concept"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Known-origin clean material; certified electrical components; competent electrical work.",
+      "tools": "Clean upcycled outer housing, commercially certified low-voltage LED kit, insulated connectors and enclosure designed for the kit.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Tranche 01 is an unpowered housing mock-up only; target envelope 150 × 150 × 200 mm. No electrical installation or mains connection.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Selecciona un objeto recuperado limpio que pueda actuar solo como carcasa decorativa.",
+          "Compra un kit LED comercial de baja tensión con instrucciones y fuente de alimentación incluidas.",
+          "Diseña la ubicación del kit sin alterar cables, fuente ni componentes eléctricos.",
+          "Monta según las instrucciones del fabricante y mantén conexiones protegidas.",
+          "Comprueba estabilidad y temperatura en uso supervisado; no realices cableado de red."
+        ],
+        "en": [
+          "Choose a clean reclaimed object that will serve only as a decorative housing.",
+          "Buy a commercial low-voltage LED kit with instructions and included power supply.",
+          "Plan kit placement without altering cables, power supply or electrical components.",
+          "Assemble according to manufacturer instructions and keep connections protected.",
+          "Check stability and temperature during supervised use; do not perform mains wiring."
+        ]
+      },
+      "photo_checklist": [
+        "Recovered material provenance/condition",
+        "Material and adhesive labels",
+        "Dry-fit components",
+        "Assembled organiser/board/mock-up beside ruler",
+        "Edges, joints and stability close-ups"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Housing is stable, wiring enclosed, kit remains within maker limits and no exposed conductor or overheating is observed.",
+      "quality_checks": "Electrical safety, heat clearance, stability and fire risk.",
+      "repeatability_plan": "Make one unpowered mock-up; repeat only the housing geometry on a paper/cardboard template. No electrical repeatability test.",
+      "safety_constraints": "Use clean, dry, known-origin materials; reject mouldy/contaminated feedstock. No breaking ceramic at home. Electrical lamp remains an unpowered mock-up in this tranche.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "textile-project-1",
+      "discipline": "textile",
+      "title": {
+        "es": "Muestrario de puntadas",
+        "en": "Stitch sampler"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Known fabric/thread; hand needle or guarded machine; scissors; ruler.",
+      "tools": "Hand needles, embroidery scissors, hoop, ruler and fabric marker.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Sampler target 150 × 150 mm with a 4 × 4 practice grid; record fabric and thread references.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Elige tela estable e hilo compatible e identifica sus referencias.",
+          "Marca una cuadrícula de práctica.",
+          "Practica puntada recta, atrás, festón y otras básicas.",
+          "Mantén tensión regular y remata por el reverso.",
+          "Etiqueta cada muestra y anota hilo, tela y observaciones."
+        ],
+        "en": [
+          "Choose stable fabric and compatible thread and record references.",
+          "Mark a practice grid.",
+          "Practise running, back, blanket and other basic stitches.",
+          "Keep even tension and secure ends on the reverse.",
+          "Label each sample and record thread, fabric and observations."
+        ]
+      },
+      "photo_checklist": [
+        "Fabric/thread labels and fibre content",
+        "Pattern and measured cut pieces",
+        "Stitch/seam close-up during construction",
+        "Finished item flat beside ruler",
+        "Stress points, hems and reverse-side finish"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Labelled sampler with neat, repeatable stitches.",
+      "quality_checks": "Stitch consistency, fabric/thread match and needle handling.",
+      "repeatability_plan": "Complete the 4 × 4 sampler; repeat at least five examples of each selected stitch and compare spacing/tension.",
+      "safety_constraints": "Needle and scissor control; safe lighting. If using a machine, follow its manual and disconnect power before changing the needle. Iron only per fabric label.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "textile-project-2",
+      "discipline": "textile",
+      "title": {
+        "es": "Bolsa reutilizable sencilla",
+        "en": "Reusable tote"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Fabric, thread, pattern, scissors, machine/needle and iron.",
+      "tools": "Washable woven fabric, matching thread, tote pattern, scissors, pins/clips, sewing machine or hand needle and iron.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Tote target finished body 350 × 400 mm, handles 600 × 30 mm before attachment; adapt to chosen pattern and record actuals.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Elige una tela lavable y un patrón sencillo de bolsa con medidas definidas por ti.",
+          "Corta cuerpo y asas respetando el margen de costura del patrón.",
+          "Prepara dobladillos y asas con alfileres o pinzas.",
+          "Cose las uniones con puntada adecuada y refuerza los puntos de carga.",
+          "Remata, plancha según la etiqueta de la tela y comprueba costuras y dimensiones."
+        ],
+        "en": [
+          "Choose washable fabric and a simple tote pattern with dimensions you define.",
+          "Cut body and handles following the pattern seam allowance.",
+          "Prepare hems and handles with pins or clips.",
+          "Sew joins with a suitable stitch and reinforce load points.",
+          "Finish, press according to fabric label and check seams and dimensions."
+        ]
+      },
+      "photo_checklist": [
+        "Fabric/thread labels and fibre content",
+        "Pattern and measured cut pieces",
+        "Stitch/seam close-up during construction",
+        "Finished item flat beside ruler",
+        "Stress points, hems and reverse-side finish"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Handles and seams are secure; bag dimensions and any wash-test observations recorded.",
+      "quality_checks": "Seam strength, handle attachment, dimensions, wash and colour transfer.",
+      "repeatability_plan": "Make one tote; repeat the handle attachment on a fabric coupon before sewing the final bag.",
+      "safety_constraints": "Needle and scissor control; safe lighting. If using a machine, follow its manual and disconnect power before changing the needle. Iron only per fabric label.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "textile-project-3",
+      "discipline": "textile",
+      "title": {
+        "es": "Panel de macramé decorativo",
+        "en": "Macramé panel"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Known cord/fibre; support rod; scissors; measuring tape.",
+      "tools": "Cotton cord with known composition, dowel/rod, scissors, tape measure and wall-safe hanging hardware.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Macramé panel target 300 × 450 mm excluding hanging rod; record cord diameter and cut lengths.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Selecciona un cordón de composición conocida y una varilla ligera.",
+          "Corta pares de cordones con longitudes medidas y deja margen para flecos.",
+          "Fija los cordones a la varilla con nudos de montaje uniformes.",
+          "Construye un patrón sencillo repitiendo nudos cuadrados o medios nudos.",
+          "Ajusta los flecos, nivela el panel y registra medidas y material."
+        ],
+        "en": [
+          "Choose cord of known composition and a lightweight rod.",
+          "Cut pairs of cords to measured lengths, allowing extra for fringe.",
+          "Attach cords to the rod with consistent mounting knots.",
+          "Build a simple pattern by repeating square knots or half knots.",
+          "Trim fringe, level the panel and record dimensions and material."
+        ]
+      },
+      "photo_checklist": [
+        "Fabric/thread labels and fibre content",
+        "Pattern and measured cut pieces",
+        "Stitch/seam close-up during construction",
+        "Finished item flat beside ruler",
+        "Stress points, hems and reverse-side finish"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Knot pattern is consistent, panel hangs level and cord length/material are documented.",
+      "quality_checks": "Knot consistency, fibre shedding, load and hanging attachment.",
+      "repeatability_plan": "Make one panel; repeat a 100 mm section of the selected knot sequence and compare spacing.",
+      "safety_constraints": "Needle and scissor control; safe lighting. If using a machine, follow its manual and disconnect power before changing the needle. Iron only per fabric label.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "miniatures-project-1",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Diorama de escena sencilla",
+        "en": "Simple scene diorama"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Known substrate; terrain materials; paints/adhesives with SDS; cutting tools.",
+      "tools": "Base, modelling knife, ruler, brushes, paints and suitable adhesive.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Diorama base target 150 × 100 mm; choose and record one scale before adding figures.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Elige una escala sencilla y una base rígida.",
+          "Planifica la escena con un boceto.",
+          "Construye volúmenes con materiales de modelismo identificados.",
+          "Pinta y pega siguiendo las instrucciones de cada producto.",
+          "Deja secar, revisa estabilidad y fotografía."
+        ],
+        "en": [
+          "Choose a simple scale and rigid base.",
+          "Plan the scene with a sketch.",
+          "Build forms using identified modelling materials.",
+          "Paint and glue according to each product's instructions.",
+          "Allow to dry, check stability and photograph."
+        ]
+      },
+      "photo_checklist": [
+        "Kit/figure and paint/adhesive labels",
+        "Scale/base measurements",
+        "Construction or brush-painting stages",
+        "Finished scene/figure beside ruler",
+        "Joints, finish and stability close-ups"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Stable display scene with scale and material notes.",
+      "quality_checks": "Scale, adhesive/paint ventilation, dust and sharp tools.",
+      "repeatability_plan": "Make one diorama; repeat one terrain/adhesive test on a spare base coupon.",
+      "safety_constraints": "Use hand-brush paints only in this tranche; follow labels/SDS and ventilation, avoid dust/aerosols, manage blades and small parts. LED scene remains unpowered mock-up.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "miniatures-project-2",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Figura imprimada y pintada",
+        "en": "Primed and painted miniature"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Commercial miniature; primer; paints; brushes; ventilation; SDS.",
+      "tools": "Commercial miniature, water-based brush primer/paint with SDS, brushes, palette, water pot and ventilation.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Use one commercially produced figure; record its manufacturer scale/height rather than assuming a universal miniature size.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Elige una figura comercial y revisa el material y las instrucciones de preparación.",
+          "Limpia la superficie según las indicaciones del fabricante, sin usar disolventes no especificados.",
+          "Aplica imprimación al agua con pincel si el fabricante de la pintura lo permite.",
+          "Pinta por capas finas y deja secar entre colores.",
+          "Revisa cobertura, detalles y estabilidad; registra pinturas y referencias utilizadas."
+        ],
+        "en": [
+          "Choose a commercial figure and review its material and preparation instructions.",
+          "Clean the surface as directed by the maker; do not use unspecified solvents.",
+          "Apply water-based brush primer if permitted by the paint manufacturer.",
+          "Paint in thin layers and allow drying between colours.",
+          "Check coverage, details and stability; record paints and references used."
+        ]
+      },
+      "photo_checklist": [
+        "Kit/figure and paint/adhesive labels",
+        "Scale/base measurements",
+        "Construction or brush-painting stages",
+        "Finished scene/figure beside ruler",
+        "Joints, finish and stability close-ups"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "Coverage is even, details remain visible and product/lot information recorded.",
+      "quality_checks": "Surface prep, primer compatibility, paint handling and small-parts risk.",
+      "repeatability_plan": "Paint one figure; repeat one paint-layer sequence on a spare test piece or concealed base area if compatible.",
+      "safety_constraints": "Use hand-brush paints only in this tranche; follow labels/SDS and ventilation, avoid dust/aerosols, manage blades and small parts. LED scene remains unpowered mock-up.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    },
+    {
+      "project_id": "miniatures-project-3",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Escena con iluminación LED de baja tensión",
+        "en": "Low-voltage LED scene"
+      },
+      "protocol_status": "planned_not_built",
+      "material_selection": {
+        "status": "pending_exact_selection",
+        "exact_products": [],
+        "required_before_build": [
+          "manufacturer/brand and exact product name",
+          "SKU or article number where available",
+          "supplier and purchase/source reference",
+          "lot/batch if printed",
+          "composition/material grade and relevant TDS/SDS or product instructions",
+          "intended use and compatibility confirmation"
+        ]
+      },
+      "proposed_bill_of_materials": "Commercial low-voltage LED kit; insulated wiring; switch; enclosure; maker instructions.",
+      "tools": "Commercial low-voltage LED kit, miniature scene base, insulated clips/connectors, craft tools and kit instructions.",
+      "target_dimensions": {
+        "status": "proposal_only_not_measured",
+        "unit": "mm",
+        "proposal": "Tranche 01 is an unpowered scene mock-up only; base target 150 × 100 mm with reserved space for a complete commercial low-voltage kit.",
+        "actual_measurements": null
+      },
+      "construction_steps": {
+        "es": [
+          "Selecciona un kit LED comercial de baja tensión con especificaciones claras.",
+          "Diseña la escena dejando espacio para cables, interruptor y acceso a la batería.",
+          "Haz una prueba del kit sin integrarlo, siguiendo sus instrucciones.",
+          "Integra los componentes sin cortar ni modificar la electrónica del fabricante.",
+          "Fija cables, comprueba acceso a interruptor y batería y supervisa temperatura en uso."
+        ],
+        "en": [
+          "Choose a commercial low-voltage LED kit with clear specifications.",
+          "Design the scene with room for wires, switch and battery access.",
+          "Test the kit before integration, following its instructions.",
+          "Integrate components without cutting or modifying manufacturer electronics.",
+          "Secure wires, check switch and battery access and monitor temperature during use."
+        ]
+      },
+      "photo_checklist": [
+        "Kit/figure and paint/adhesive labels",
+        "Scale/base measurements",
+        "Construction or brush-painting stages",
+        "Finished scene/figure beside ruler",
+        "Joints, finish and stability close-ups"
+      ],
+      "observation_log_fields": [
+        "date and ambient conditions where relevant",
+        "builder and protocol version",
+        "exact material/product/lot references",
+        "tool references",
+        "actual dimensions and measurement method",
+        "process deviations and elapsed drying/curing time where relevant",
+        "defects/incidents and corrective action",
+        "final acceptance result"
+      ],
+      "acceptance_criteria": "LEDs operate within kit specifications, wiring is secured and no abnormal heating occurs during supervised use.",
+      "quality_checks": "Kit voltage/current limits; strain relief; heat and battery access.",
+      "repeatability_plan": "Make one unpowered scene mock-up; repeat the kit-space layout on a paper template. No electrical testing.",
+      "safety_constraints": "Use hand-brush paints only in this tranche; follow labels/SDS and ventilation, avoid dust/aerosols, manage blades and small parts. LED scene remains unpowered mock-up.",
+      "evidence_state": {
+        "physical_build": "not_started",
+        "photos": "not_provided",
+        "measurements": "not_taken",
+        "repeatability": "not_tested",
+        "commercial_clearance": "not_cleared"
+      }
+    }
+  ]
+}
