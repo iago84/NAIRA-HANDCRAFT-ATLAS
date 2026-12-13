@@ -31,3 +31,15 @@ Desarrollar las doce disciplinas en paralelo mediante lotes transversales. Cada 
 - Reciclaje/modelismo/decoración: contaminación, polvo, cortes, adhesivos, pinturas y herramientas.
 
 Los PDFs comerciales requieren contenido original, derechos claros, revisión técnica y de seguridad cuando aplique, imágenes propias/licenciadas y control final.
+
+
+## Operational simplification — 2026-12-13
+
+Keep the existing editorial gates, but scale the depth of evidence to the activity. The first 36 project ideas already exist in `data/projects/cross-discipline-proposals.json`; do not recreate them. Develop them in three practical tranches: first project per discipline, second project per discipline, third project per discipline. Each brief should be concise and bilingual, with outcome, materials/tools, five steps, a proportionate safety note, completion check and measured cost/dimensions only after prototyping.
+
+Use three evidence depths:
+- **Basic:** reliable tutorial/manufacturer guidance, clear steps, materials/tools and proportionate common-sense safety for low-risk craft.
+- **Intermediate:** compare materials, compatibility, cost and variations; add task-specific safety where needed.
+- **Specialist:** exact product documents, relevant regulation and competent review where chemical, combustion, cosmetic, electrical or other elevated-risk activity requires it.
+
+Do not require PDF archiving or SHA-256 for ordinary external tutorial links. Preserve original supplier documents and traceability where they materially affect safety, regulatory compliance or product claims. Never claim a project is tested, safe for all uses or commercially approved unless the relevant checks have actually been completed. Keep high-risk projects bounded to non-skin-contact, non-combustion or display-only learning activities until specialist review is complete.
