@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="t d">
+<title id="t">Alambrismo / Wirework — Cadena de lazos de práctica</title><desc id="d">Esquema conceptual; aleación, calibre y uniones sin validar. Concept schematic; alloy, gauge and joins are not validated.</desc>
+<rect width="1200" height="820" fill="#F7F4EE"/><rect x="42" y="42" width="1116" height="736" rx="24" fill="#FFFEFC" stroke="#D8D1C6" stroke-width="2"/>
+<rect x="42" y="42" width="14" height="736" rx="7" fill="#B87333"/>
+<text x="88" y="100" font-family="Arial,sans-serif" font-size="18" letter-spacing="3" fill="#6D665E">NAIRA HANDCRAFT ATLAS · VISUAL PLATE 01</text>
+<text x="88" y="175" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#242321">Cadena de lazos de práctica</text>
+<text x="90" y="215" font-family="Arial,sans-serif" font-size="23" fill="#6D665E">Practice loop chain</text>
+<rect x="88" y="252" width="1024" height="390" rx="18" fill="#F1EEE8"/>
+<g fill="none" stroke="#B87333" stroke-width="12" stroke-linecap="round"><path d="M330 360 C420 220 510 220 600 360 S780 500 870 360"/><circle cx="420" cy="270" r="52"/><circle cx="780" cy="270" r="52"/></g><g fill="#B87333"><circle cx="600" cy="360" r="15"/></g>
+<rect x="88" y="674" width="340" height="48" rx="24" fill="#B87333" opacity=".16"/>
+<text x="258" y="705" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#292724">CONCEPTO / NO PROBADO</text>
+<text x="455" y="692" font-family="Arial,sans-serif" font-size="16" fill="#38342F">Esquema conceptual; aleación, calibre y uniones sin validar.</text>
+<text x="455" y="718" font-family="Arial,sans-serif" font-size="15" fill="#6D665E">Concept schematic; alloy, gauge and joins are not validated.</text>
+<path d="M88 744 H1112" stroke="#D8D1C6" stroke-width="2"/>
+<text x="88" y="765" font-family="Arial,sans-serif" font-size="13" fill="#6D665E">ES / EN · ORIGINAL VECTOR ART · NOT A TEST OR CERTIFICATION</text>
+<text x="1112" y="765" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#6D665E">PROJECT ID: wirework-project-1</text></svg>
