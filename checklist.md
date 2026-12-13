@@ -104,12 +104,14 @@ Fuentes consultadas: `AGENTS.md`, `README.md`, `docs/ROADMAP.md`, `docs/CRAFT_BA
 ## 8. Sistema de administración (dashboard con contraseña)
 
 - [x] `admin/dashboard.html` creado — dashboard de curación con protección por contraseña (sha256 en JS, aviso: sitio estático sin backend, es disuasorio no criptográficamente seguro)
+- [x] Rutas corregidas: `REGISTRY_URL` y `SOURCES_URL` apuntan a `../data/` desde `admin/`
 - [x] Vista previa de tutoriales antes de aprobar/rechazar (título, creador, URL, relevancia, limitaciones, derechos, nota del curador)
 - [x] Botones aprobar/rechazar/necesita revisión por candidato
 - [x] Gestión de gates por disciplina (SDS/TDS, experto, derechos, accesibilidad) con revisor, fecha, SKUs, documentos, activos, nivel WCAG
 - [x] Exportar registro a JSON desde el dashboard
 - [x] KPIs: disciplinas, tutoriales curados/target, gates aprobados/bloqueados
 - [x] Alto riesgo marcado para velas, jabones, perfumería, incienso, resinas
+- [x] Link publicado: `https://iago84.github.io/NAIRA-HANDCRAFT-ATLAS/admin/dashboard.html` (commit `7bb1076` pusheado a main)
 
 
 ### Problemas bloqueantes de interfaz
