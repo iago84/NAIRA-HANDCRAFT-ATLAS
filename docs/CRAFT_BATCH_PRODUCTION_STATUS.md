@@ -1,4 +1,4 @@
-# Cross-discipline production status — 2026-12-12
+# Cross-discipline production status — 2026-12-13
 
 Batches 00–11 are executed as far as documentary research can responsibly carry them. Batch 00 is complete. Batch 01, 05 and 06 have partial outputs; Batches 02–04 have candidate queues only; Batch 07 has 36 project proposals; Batches 08–10 need original visuals, physical testing, and independent editorial review; Batch 11 remains blocked by evidence, safety, rights and asset gates. See `CRAFT_BATCH_01_07_RESEARCH_DOSSIERS.md` and the structured files under `data/`.
 
@@ -18,3 +18,8 @@ Added four source-register entries for exact or supplier-documented product lead
 ## Product specification research — Batch 03 — 2026-12-13
 
 Added seven manufacturer/source records covering masks (Worbla Finest Art), incense (Nippon Kodo raw materials and Baieido Makko item #822), textile (Gütermann Mara article 707694 and Mara rPET), recycled feedstock (Sinox HDPE PCR #080204), and decoration (Plaid Mod Podge Matte product page and 2022 SDS). Shared source register now contains 43 entries. These are source leads with explicit limitations, not physical tests, expert approvals or commercial clearances. Full findings and follow-up checks: `docs/PRODUCT_SPECIFICATION_RESEARCH_BATCH_03.md`.
+
+
+## Batches 05–12 — creative library and production gates — 2026-12-13
+
+Added 96 original design concept briefs (8 visual families × 12 disciplines) in `data/designs/design-library-v1.json` and the design operating guide in `docs/ORIGINAL_DESIGN_LIBRARY_V1.md`. Added the complete remaining-batch execution package in `docs/BATCH_05_12_COMPLETION_PACKAGE.md`. The existing 36 project proposals remain unbuilt and untested. Batches 05–12 now have explicit deliverables, standards, priorities and release gates; evidence-dependent work (60 individually curated tutorials, qualified safety/legal review, physical prototypes/tests, original photography, independent review and commercial clearance) is still open and is not represented as completed.
