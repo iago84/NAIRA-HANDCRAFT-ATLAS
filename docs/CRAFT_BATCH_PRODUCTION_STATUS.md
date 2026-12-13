@@ -118,3 +118,8 @@ Added eight editable illustrated construction diagrams and a static gallery unde
 ### CI recheck after Tranche 03 — 2026-12-13
 
 GitHub Actions run #76 on the updated branch head completed with failure. Validator unit tests and wirework page build passed; the aggregate Atlas-record validation failed again on `data/designs/design-library-v1.json`, `data/designs/visual-system-v1.json` and `data/evidence-manifest.json`, whose wrapper schemas do not match the single-record validator contract. Commercial PDF readiness was skipped. This is a confirmed pre-existing schema/integration blocker, not a passing CI run. See `docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_03.md`.
+
+
+## Batch 09 — visual production, Tranche 04 and CI integration fix — 2026-12-13
+
+Added twelve editable project-view SVG plates, one per discipline, and expanded the construction-diagram gallery to 20 diagrams. The new views cover framed pendant, botanical miniature, display-only paper-mâché mask, candle test dossier, soap development dossier, cosmetic perfume brief, incense evaluation protocol, low-voltage upcycled lamp concept, reusable tote, fully cured resin sample display, low-voltage miniature scene and scrapbook notebook. High-risk disciplines remain documentation-only or finished-component display; no hazardous process instructions or product approvals are implied. Also added dedicated aggregate JSON Schemas for the design library, visual system and evidence manifest, updated the validator to apply both record and aggregate schemas, and added positive/negative aggregate tests. CI status must be checked on the new head; see `docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_04.md`.
