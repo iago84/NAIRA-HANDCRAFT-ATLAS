@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NAIRA Evidence Manifest Aggregate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "generated_at",
+    "policy",
+    "documents"
+  ],
+  "properties": {
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "policy": {
+      "type": "string",
+      "minLength": 20
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "discipline",
+          "supplier",
+          "sku",
+          "document_type",
+          "revision_date",
+          "source_url",
+          "review_status",
+          "binary_archived",
+          "sha256"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "discipline": {
+            "type": "string"
+          },
+          "supplier": {
+            "type": "string"
+          },
+          "sku": {
+            "type": "string"
+          },
+          "document_type": {
+            "type": "string"
+          },
+          "revision_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "review_status": {
+            "type": "string",
+            "minLength": 3
+          },
+          "binary_archived": {
+            "type": "boolean"
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    }
+  }
+}
