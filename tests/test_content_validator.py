@@ -22,7 +22,7 @@ class ContentValidatorTests(unittest.TestCase):
    self.assertTrue(any("duplicate id" in e.lower() for e in validate_directory(p,SCHEMA)))
  def test_manifest_index_is_not_validated_as_record(self):
   with tempfile.TemporaryDirectory() as tmp:
-   p=Path(tmp); (p/"manifest.json").write_text(json.dumps({"version":1,"records":[]})); (p/"record.json").write_text(json.dumps(valid_record()))
+   p=Path(tmp); (p/"manifest.json").write_text(json.dumps({"version":1,"records":[]})); (p/"search-index.json").write_text(json.dumps({"schema_version":"1.0.0","records":[]})); (p/"record.json").write_text(json.dumps(valid_record()))
    self.assertEqual(validate_directory(p,SCHEMA),[])
  def test_real_aggregate_documents_match_dedicated_schemas(self):
   self.assertEqual(validate_aggregate_documents(ROOT),[])
