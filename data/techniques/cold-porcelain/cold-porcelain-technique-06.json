@@ -1,0 +1,93 @@
+{
+  "id": "cold-porcelain-flower-imprint-fimoair",
+  "record_type": "technique",
+  "title": {
+    "es": "Impresión botánica en FIMOair",
+    "en": "Botanical imprint in FIMOair"
+  },
+  "status": "research",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "staedtler-fimoair-flower-medallion-es",
+      "title": "FIMOair — Colgante con flores",
+      "creator": "STAEDTLER",
+      "url": "https://www.staedtler.com/es/es/descubrir/fimoair-basic-colgante-con-flores/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Transferencia decorativa de flores y hojas secas a una arcilla de secado al aire identificada.",
+    "en": "Decorative transfer of dried flowers and leaves into an identified air-drying modelling clay."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar el alcance y las limitaciones de la técnica.",
+      "en": "Identify the technique's scope and limitations."
+    },
+    {
+      "es": "Reconocer qué documentación falta antes de convertirla en una guía publicable.",
+      "en": "Recognise which evidence is missing before turning it into a publishable guide."
+    }
+  ],
+  "content": {
+    "scope": {
+      "es": "La referencia describe FIMOair 8103; no debe confundirse con una receta tradicional de porcelana fría ni extrapolarse a otras pastas.",
+      "en": "The reference describes FIMOair 8103; do not confuse it with a traditional cold-porcelain recipe or generalise to other clays."
+    },
+    "prerequisites": {
+      "es": "Revisar la ficha del material y las herramientas exactas antes de redactar instrucciones de ejecución.",
+      "en": "Review the exact material and tool documentation before writing execution instructions."
+    },
+    "application": {
+      "es": "Para medallones, adornos y piezas decorativas con motivos botánicos secos.",
+      "en": "For medallions, ornaments and decorative pieces with dried botanical motifs."
+    },
+    "steps": [
+      {
+        "es": "Comprueba la variante exacta de FIMOair y sus instrucciones de uso y secado.",
+        "en": "Confirm the exact FIMOair variant and its use and drying instructions."
+      },
+      {
+        "es": "Prepara una composición con flores y hojas secas, registrando su tamaño y disposición.",
+        "en": "Plan a composition with dried flowers and leaves, recording their size and placement."
+      },
+      {
+        "es": "Define el espesor de la lámina y el contorno del medallón a partir del diseño, no como una medida universal.",
+        "en": "Set the sheet thickness and medallion outline from the design, not as a universal measurement."
+      },
+      {
+        "es": "Documenta la presión de impresión, el centrado del motivo y la posición del orificio de suspensión.",
+        "en": "Document imprint pressure, motif centring and the position of the hanging hole."
+      },
+      {
+        "es": "Registra el secado indicado por el fabricante y los posibles cambios dimensionales antes de redactar una guía definitiva.",
+        "en": "Record manufacturer drying guidance and possible dimensional changes before preparing a final guide."
+      }
+    ],
+    "safety": {
+      "es": "Usar solo el producto identificado; seguir SDS e instrucciones. Herramientas de corte y perforación requieren control de bordes y supervisión adecuada.",
+      "en": "Use only the identified product and follow its SDS and instructions. Cutting and piercing tools require edge control and appropriate supervision."
+    },
+    "editorial_boundary": {
+      "es": "Contenido investigado y documental. No se afirma prueba física, revisión experta ni autorización comercial.",
+      "en": "Researched documentary content. No physical test, expert review or commercial clearance is claimed."
+    }
+  }
+}
