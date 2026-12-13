@@ -83,7 +83,7 @@ footer{padding:2rem 1.25rem;text-align:center;color:var(--muted);font-size:.85re
 <p data-es="Una biblioteca en construcción: técnicas, herramientas, materiales, tutoriales y proyectos." data-en="A growing library: techniques, tools, materials, tutorials and projects.">Una biblioteca en construcción: técnicas, herramientas, materiales, tutoriales y proyectos.</p></div>
 <button id="langToggle" type="button" aria-label="Change language">EN</button></div></header>
 <main><p data-es="Estado editorial: los contenidos marcados como investigados no han sido probados físicamente por NAIRA. Consulta siempre las fuentes originales y las instrucciones del fabricante." data-en="Editorial status: researched content has not been physically tested by NAIRA. Always consult original sources and manufacturer instructions.">Estado editorial: los contenidos marcados como investigados no han sido probados físicamente por NAIRA. Consulta siempre las fuentes originales y las instrucciones del fabricante.</p>
-<nav><a href="#technique">Técnicas</a> · <a href="#tool">Herramientas</a> · <a href="#material">Materiales</a> · <a href="#resource">Recursos</a> · <a href="#project">Proyectos</a></nav>
+<nav><a href="#technique">Técnicas</a> · <a href="#tool">Herramientas</a> · <a href="#material">Materiales</a> · <a href="#resource">Recursos</a> · <a href="#project">Proyectos</a> · <a href="../assets/diagrams/wirework/">Diagramas originales / Original diagrams ↗</a> · <a href="../docs/WIREWORK_DEEP_DIVE.md">Dossier técnico / Technical dossier ↗</a></nav>
 """+"".join(sections)+"""
 </main><footer>NAIRA STUDIO · Knowledge first, craft with care.</footer>
 <script>
