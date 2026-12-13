@@ -53,3 +53,8 @@ Batch 09 establishes the visual system and reusable assets described in docs/VIS
 ## Batch 09 — Tranche 03
 
 The construction-diagram tranche adds eight editable SVG assets and a gallery, covering anatomy, project breakdowns, low-risk step sequences and a reusable manual/PDF plate. Keep future diagram work aligned with the evidence label, scale disclaimer, bilingual equivalence and accessibility conventions. The existing CI schema integration failure is recorded separately; do not weaken validation to make the pipeline appear green.
+
+
+## Batch 09 — Tranche 04 completion note
+
+The visual library now includes a first project-view plate for each of the 12 disciplines, alongside the initial anatomy and low-risk sequence diagrams. Treat these as conceptual, not-to-scale design plates; do not imply physical validation. High-risk disciplines remain documentary-only. The aggregate JSON validation contract has been repaired with dedicated schemas and tests; verify GitHub Actions before claiming CI-green. See `docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_04.md`.
