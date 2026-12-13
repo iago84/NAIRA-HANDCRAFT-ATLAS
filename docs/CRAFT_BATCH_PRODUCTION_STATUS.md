@@ -99,3 +99,8 @@ The existing `data/projects/cross-discipline-proposals.json` already contained 3
 ## Batch 08 — practical project briefs, Tranche 02 — 2026-12-13
 
 Completed the remaining 24 project briefs (projects 2 and 3 for each of the 12 disciplines). The catalogue now contains 36/36 bilingual briefs, each with tools/materials, five steps in ES/EN, proportionate safety notes, completion check, low-cost planning category and prototype-measured dimensions. All remain untested proposals with commercial use not cleared. High-risk activities remain documentation-only, cold mock-up, finished-component or protocol-level where appropriate. See `docs/BATCH_08_PROJECT_BRIEFS_TRANCHE_02.md`.
+
+
+## Batch 09 — visual production, Tranche 01 — 2026-12-13
+
+Established the first reusable visual production system for all 12 disciplines. Added the visual direction guide, machine-readable colour/motif tokens, an editable bilingual SVG plate template, and a first not-to-scale wirework simple-loop schematic. Concept illustrations, technical diagrams and prototype photographs are explicitly separated; no generated or schematic asset is represented as a physical prototype, validated instruction or safety approval. No prototype photos or external artwork were added. Human visual review, browser rendering, technical review and rights checks remain open. See docs/VISUAL_PRODUCTION_SYSTEM.md and docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_01.md.
