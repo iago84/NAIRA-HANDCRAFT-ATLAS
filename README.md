@@ -90,3 +90,8 @@ Original code and editorial text are licensed under MIT unless otherwise stated.
 ## Visual production
 
 The reusable visual system and the first 12 editable discipline concept plates are documented in [Visual Production System](docs/VISUAL_PRODUCTION_SYSTEM.md). The SVG gallery and individual discipline plates are under [assets/visual-system/discipline-plates](assets/visual-system/discipline-plates/). These assets are concept/documentary illustrations, not prototype photographs or tested instructions.
+
+
+## Construction diagrams
+
+The next visual layer is available in the [construction-diagram gallery](assets/visual-system/construction-diagrams/). It contains editable SVG anatomy, exploded project views, low-risk process sequences and a reusable PDF manual plate. These are draft schematics, not physical prototypes or validated instructions. See [Batch 09 Tranche 03 report](docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_03.md).
