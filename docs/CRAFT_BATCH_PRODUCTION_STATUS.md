@@ -181,3 +181,15 @@ Completed an internal structural/editorial preflight of the 12 newly added techn
 ## Batch 12 — product map, Tranche 01
 
 Created 12 bilingual product outlines in `data/products/editorial-product-map.json`, one per discipline, with audience, promise, format, five-section outline, asset plan and evidence/safety/rights gates. Added a dedicated aggregate schema and validator mapping. All products remain `outline_only/blocked_pending_review`; price is null and no sale-ready PDFs are claimed. See `docs/BATCH_12_PRODUCT_MAP_TRANCHE_01.md`.
+
+
+## Editorial encyclopedia and TRAE/KILO handoff — 2026-12-13
+
+The next operating tranche adds:
+- A bilingual homepage global search generated from canonical JSON records and aggregate design/project registers.
+- Stable IDs on generated discipline cards so search results can deep-link into techniques, tools, materials, resources, designs and project proposals.
+- A public metadata-only research extractor for YouTube oEmbed and public HTML pages, plus search query strategies for Pinterest, YouTube, suppliers, standards and educational sources.
+- A shared repository operating contract and dedicated TRAE/KILO prompts.
+- A Wirework technical deep-dive dossier, bilingual beginner manuscript draft, original wire-identification and finishing-inspection SVG plates, and a browsable asset gallery.
+
+These are editorial and tooling deliverables. They do not upgrade any technique to physically tested, grant third-party reuse permissions, establish supplier specifications or make the Wirework PDF commercially ready. The 113 shared resources remain a mixed register of tutorials, manufacturer documentation, standards, safety references and articles; they must not be counted as 113 qualifying practical tutorials. Human review of extracted candidates remains mandatory.

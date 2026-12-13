@@ -23,6 +23,10 @@ jobs:
         run: python scripts/build_wirework_page.py
       - name: Build twelve discipline pages
         run: python scripts/build_discipline_pages.py
+      - name: Build global search index
+        run: python scripts/build_search_index.py
+      - name: Check JavaScript syntax
+        run: node --check assets/js/app.js && node --check assets/js/pwa.js && node --check sw.js
       - name: Validate Atlas records
         run: python scripts/validate_content.py
       - name: Check commercial product readiness

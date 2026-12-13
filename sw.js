@@ -1,6 +1,13 @@
-const CACHE_NAME = "naira-handcraft-atlas-v1";
+const CACHE_NAME = "naira-handcraft-atlas-v2";
 const BASE = "/NAIRA-HANDCRAFT-ATLAS/";
-const SHELL = [BASE, BASE + "index.html", BASE + "offline.html", BASE + "manifest.webmanifest", BASE + "assets/css/styles.css", BASE + "assets/js/catalog.js", BASE + "assets/js/app.js", BASE + "assets/js/pwa.js", BASE + "assets/icons/atlas-icon.svg", BASE + "assets/icons/atlas-maskable.svg"];
+const SHELL = [
+  BASE, BASE + "index.html", BASE + "offline.html", BASE + "manifest.webmanifest",
+  BASE + "assets/css/styles.css", BASE + "assets/js/catalog.js", BASE + "assets/js/app.js",
+  BASE + "assets/js/pwa.js", BASE + "assets/icons/atlas-icon.svg", BASE + "assets/icons/atlas-maskable.svg",
+  BASE + "data/search-index.json", BASE + "data/resources/shared-sources.json",
+  BASE + "assets/diagrams/wirework/wire-identification-plate.svg",
+  BASE + "assets/diagrams/wirework/wirework-finishing-inspection.svg"
+];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 });

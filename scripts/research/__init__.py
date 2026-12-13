@@ -1,0 +1,1 @@
+"""Research utilities for public, permission-aware source discovery."""

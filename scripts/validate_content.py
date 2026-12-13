@@ -20,7 +20,7 @@ def validate_record(record, schema):
 
 def validate_directory(directory, schema):
     errors, seen = [], {}
-    excluded = {"manifest.json", "shared-sources.json", "safety-matrix.json", "cross-discipline-proposals.json"}
+    excluded = {"manifest.json", "shared-sources.json", "safety-matrix.json", "cross-discipline-proposals.json", "search-index.json"}
     for path in sorted(Path(directory).rglob("*.json")):
         if path.name in excluded or path.as_posix().endswith(tuple(AGGREGATE_SCHEMAS)):
             continue
