@@ -32,3 +32,8 @@ The published site is hosted at `https://iago84.github.io/NAIRA-HANDCRAFT-ATLAS/
 7. GitHub Pages project path: no requests escape to `/` for Atlas-owned resources.
 
 The PWA implementation is a functional first tranche, not a claim that every browser/device combination has been certified.
+
+
+## Search index and visual assets — December 2026
+
+The Pages build now runs `scripts/build_search_index.py` before uploading the site artifact. The generated `data/search-index.json` is cached in the versioned service-worker shell, alongside the shared resource register and the original Wirework SVG plates. The cache version is incremented when this shell changes. If the generated index is absent, global search reports that the index is unavailable rather than silently presenting an incomplete result set.
