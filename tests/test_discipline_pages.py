@@ -14,6 +14,7 @@ class DisciplinePageTests(unittest.TestCase):
     def make_fixture(self, root: Path):
         (root / "data/designs").mkdir(parents=True)
         (root / "data/projects").mkdir(parents=True)
+        (root / "data/resources").mkdir(parents=True)
         disciplines = [{"id": d, "title": [d.replace("-", " ").title(), d.replace("-", " ").title()]} for d in DISCIPLINES]
         designs = {
             "generated_at": "2026-12-13",
@@ -62,6 +63,20 @@ class DisciplinePageTests(unittest.TestCase):
         }
         (root / "data/designs/design-library-v1.json").write_text(json.dumps(designs), encoding="utf-8")
         (root / "data/projects/cross-discipline-proposals.json").write_text(json.dumps(projects), encoding="utf-8")
+        resources = {
+            "records": [{
+                "id": "wirework-resource-test",
+                "discipline_scope": ["wirework"],
+                "title": "Wirework reference test",
+                "creator": "NAIRA test fixture",
+                "url": "https://example.org/resource",
+                "resource_type": "tutorial",
+                "language": "en",
+                "relevance": "Useful tutorial fixture.",
+                "limitations": "Not a tested procedure."
+            }]
+        }
+        (root / "data/resources/shared-sources.json").write_text(json.dumps(resources), encoding="utf-8")
         for kind in ("materials", "tools", "techniques"):
             (root / f"data/{kind}/wirework").mkdir(parents=True)
         record = {
@@ -102,6 +117,8 @@ class DisciplinePageTests(unittest.TestCase):
             self.assertNotIn("<script>alert(1)</script>", html)
             self.assertIn("&lt;script&gt;alert(1)&lt;/script&gt;", html)
             self.assertIn("https://example.org/guide", html)
+            self.assertIn("Wirework reference test", html)
+            self.assertIn("Tutoriales y fuentes", html)
             self.assertNotIn("javascript:alert(1)", html)
 
     def test_labels_concepts_unbuilt_projects_and_research_status(self):
