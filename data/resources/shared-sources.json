@@ -973,6 +973,168 @@
       "relevance": "Practical guidance on guarding, needle hazards, lighting, maintenance and safe isolation.",
       "limitations": "Workplace machinery safety guidance, not a beginner sewing lesson; adapt to exact machine manual and task risk assessment.",
       "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "staedtler-fimoair-es-techniques",
+      "discipline_scope": [
+        "cold-porcelain"
+      ],
+      "title": "Cómo trabajar con pasta de modelar FIMOair",
+      "creator": "STAEDTLER España",
+      "url": "https://www.staedtler.com/es/es/descubrir/hacer-manualidades-con-la-pasta-de-modelar-de-secado-al-aire-fimoair-es-muy-facil/",
+      "resource_type": "manufacturer_tutorial",
+      "language": "es",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Fabricante ofrece procedimientos ilustrados de acondicionamiento, unión con barbotina, secado, laminado, tiras, moldes, flores, texturas y acabado.",
+      "limitations": "FIMOair es arcilla comercial de secado al aire, no receta de porcelana fría tradicional. Respetar variante y documentación del producto.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "domestika-cold-porcelain-flowers",
+      "discipline_scope": [
+        "cold-porcelain"
+      ],
+      "title": "Esculpir flores con porcelana fría",
+      "creator": "Christina Wallis / Domestika",
+      "url": "https://www.domestika.org/es/courses/5118-esculpir-flores-con-porcelana-fria",
+      "resource_type": "course",
+      "language": "es",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Curso de iniciación de 22 lecciones y 4 h 37 min, con herramientas, materiales, teñido, pétalos, montaje y proyecto final; audio disponible en español e inglés.",
+      "limitations": "Curso de pago; verificar precio y disponibilidad. No se reutiliza su material didáctico ni sus patrones.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "worbla-tutorial-index",
+      "discipline_scope": [
+        "masks"
+      ],
+      "title": "Worbla Tutorials",
+      "creator": "Worbla",
+      "url": "https://www.worbla.com/?page_id=6730",
+      "resource_type": "manufacturer_tutorial_index",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Índice del fabricante con vídeos y guías de patrones, máscaras, costuras, acabado, reciclaje de recortes y espacio de trabajo.",
+      "limitations": "Índice de descubrimiento; cada vídeo debe abrirse y evaluarse individualmente. Trabajo térmico requiere controles específicos.",
+      "curation_status": "discovery_only"
+    },
+    {
+      "id": "worbla-mask-sculpting-video",
+      "discipline_scope": [
+        "masks"
+      ],
+      "title": "Making Masks: WORBLA Sculpting",
+      "creator": "YOGSCAST Kim / tutorial de Becky Pepperdine",
+      "url": "https://www.youtube.com/watch?v=QGN8yX0EuNg",
+      "resource_type": "video_tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Vídeo de una serie de cuatro partes que muestra materiales, patrón/molde, activación térmica, modelado, detalles y recortes.",
+      "limitations": "Vídeo comunitario, no instrucción oficial del fabricante. Requiere revisión de seguridad térmica y compatibilidad con el tipo exacto de Worbla.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "nippon-kodo-incense-process",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "How incense is made",
+      "creator": "Nippon Kodo",
+      "url": "https://www.nipponkodo.com/global/culture/made.html",
+      "resource_type": "manufacturer_process_overview",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Visión de fabricante sobre mezcla de materias aromáticas y aglutinantes, extrusión o moldeo en varillas, conos y espirales y secado controlado.",
+      "limitations": "Descripción industrial, no receta doméstica ni parámetros cuantitativos; no demuestra seguridad de emisiones o uso interior.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "mod-podge-decoupage-beginner",
+      "discipline_scope": [
+        "decor"
+      ],
+      "title": "How to Decoupage: Learn to Mod Podge Like an Expert",
+      "creator": "Mod Podge Rocks",
+      "url": "https://modpodgerocksblog.com/how-to-decoupage-with-mod-podge/",
+      "resource_type": "tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Guía ilustrada y vídeo con preparación de soporte, corte, adhesión, alisado de burbujas, tiempos entre capas y acabado.",
+      "limitations": "Consejos de creadora y producto; no garantiza compatibilidad, impermeabilidad ni durabilidad para todos los sustratos y fórmulas.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "instructables-plastic-bottle-upcycle",
+      "discipline_scope": [
+        "recycling"
+      ],
+      "title": "Recycle a Plastic Bottle",
+      "creator": "rkasem / Instructables",
+      "url": "https://www.instructables.com/Recycle-A-Plastic-Bottle/",
+      "resource_type": "community_project_tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Proyecto ilustrado de tres pasos para reutilizar la base de una botella como recipiente decorado con papel o tela.",
+      "limitations": "Tutorial comunitario antiguo; no incluye identificación completa de polímero ni evaluación de bordes/corte. No aplicar calor ni usar para alimentos sin evidencia.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "instructables-plastic-to-pride-flag",
+      "discipline_scope": [
+        "recycling"
+      ],
+      "title": "Plastic to Pride Flag (Easy Upcycling)",
+      "creator": "blorgggg / Instructables",
+      "url": "https://www.instructables.com/Plastic-to-Pride-Flag-Easy-Upcycling/",
+      "resource_type": "community_project_tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Proyecto documentado de reutilización de plástico procedente de impresiones 3D, con clasificación, limpieza y composición visual.",
+      "limitations": "Incluye fusión térmica de plástico: no reproducir sin identificar polímero, controlar temperatura, ventilación y equipo; no tomar sus indicaciones genéricas como aprobación de seguridad.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "mod-podge-beginner-guide",
+      "discipline_scope": [
+        "decor"
+      ],
+      "title": "Learn How to Mod Podge: The Ultimate Beginner’s Guide",
+      "creator": "Mod Podge Rocks",
+      "url": "https://modpodgerocksblog.com/learn-how-to-mod-podge/",
+      "resource_type": "tutorial_guide",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Guía de iniciación que reúne demostración, FAQ y método de preparación, aplicación y sellado.",
+      "limitations": "Fuente editorial de una creadora; las recomendaciones deben contrastarse con ficha técnica del producto y sustrato.",
+      "curation_status": "candidate_reviewed"
     }
   ]
 }
