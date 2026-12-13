@@ -54,3 +54,20 @@ Key findings and limits:
 - Candles: ECHA's 2025 guidance covers candles and wax melts under REACH/CLP. EN 15426, EN 15493 and EN 15494 are identified, but exact current editions/applicability and full-system test evidence still require verification.
 
 No physical tests, laboratory results, legal opinions, signed risk assessments, qualified approvals or commercial clearances are claimed. Batch 07 remains open; eight disciplines remain to be addressed, and all four dossiers retain product-specific and human-review blockers. See `docs/BATCH_07_SAFETY_DOSSIERS_TRANCHE_02.md`.
+
+
+## Batch 07 — product-specific evidence extraction, Tranche 01 — 2026-12-13
+
+Added `docs/BATCH_07_PRODUCT_EVIDENCE_TRANCHE_01.md` and updated four material records (resins, soap, perfumery, candles). Shared source register now contains 98 unique entries (10 product-document references added).
+
+Evidence extracted:
+- **Epoxy:** ResinPro ART PRO DELUXE TDS rev. 04/08/2023 located; it states A:B 100:70 by weight and product-specific working/cure data. Part B SDS compiled 20/06/2018 located; it classifies the hardener H302+H332, H412, H318, H314 and H317 and states industrial-only use. This conflicts with the TDS's artistic-use description. Part A SDS is listed but not extractable in this pass. Recommendation remains blocked pending current A/B SDS and written supplier clarification.
+- **Soap:** Stephenson CRYSTAL ST (Cosy Owl code TSOA-CBSE-BSTE-NSTS) SDS revision 9 dated 31/01/2020 located; request current revision. Quimipur sodium hydroxide pearls SDS revision 2 dated 09/04/2024 located. The melt-and-pour base and caustic alkali are separate material/process records; no lye recipe is approved.
+- **Perfumery:** Cosy Owl Lemon & Lavender code TCDL-CFRA-BOWL-NLAL IFRA certificate dated 09/02/2024 references the 51st Amendment; retained as historical evidence only. SDS/allergen files are listed but not extracted. VWR ethanol 96% Ph.Eur. 20905 SDS v7.6 dated 19/12/2023 classifies H225/H319 and identifies chemical-reagent use, not consumer use; it is not recommended as a craft perfumery solvent.
+- **Candles:** Kerax KeraSoy Container TDS v1.0 prepared 28/02/2017 located. It says every container/wax/dye/fragrance/wick combination must be tested, but currentness must be confirmed. Cosy Owl index does not list an SDS for KeraSoy 4130. Naturcera Premium Soy Wax SKU NC-CER-017-001KG has TDS/SDS listed, but exact PDFs/revisions remain to be extracted.
+
+Evidence and limitations:
+- All four material records remain `status: research`, `evidence_level: unverified`, and commercial eligibility pending.
+- No physical tests, qualified human approvals, currentness confirmations, finished-product assessments or commercial clearances are claimed.
+- The source register records links and limitations; the repository does not yet retain the original binary SDS/TDS files or checksums.
+- Exact supplier/market/SKU matching, current document revisions, human review and task/product testing remain open. No safety gate has been closed.
