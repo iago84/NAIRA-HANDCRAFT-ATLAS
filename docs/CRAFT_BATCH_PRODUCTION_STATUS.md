@@ -94,3 +94,8 @@ All four priority dossiers remain open. No safety gate, physical test, professio
 ## Batch 07 — practical project briefs, Tranche 01 — 2026-12-13
 
 The existing `data/projects/cross-discipline-proposals.json` already contained 36 ideas (3 per discipline), but the entries were not complete project briefs. Expanded the first project in each of the 12 disciplines with bilingual five-step instructions, intended outcome, tools, proportionate safety notes, completion checks and beginner/low-cost planning labels. No supplier prices or dimensions were invented. Dimensions remain to be measured during prototyping. All 12 remain untested and not cleared for commercial use. High-risk disciplines use bounded non-combustion/non-skin-contact/display activities where possible. See `docs/BATCH_07_PROJECT_BRIEFS_TRANCHE_01.md`.
+
+
+## Batch 08 — practical project briefs, Tranche 02 — 2026-12-13
+
+Completed the remaining 24 project briefs (projects 2 and 3 for each of the 12 disciplines). The catalogue now contains 36/36 bilingual briefs, each with tools/materials, five steps in ES/EN, proportionate safety notes, completion check, low-cost planning category and prototype-measured dimensions. All remain untested proposals with commercial use not cleared. High-risk activities remain documentation-only, cold mock-up, finished-component or protocol-level where appropriate. See `docs/BATCH_08_PROJECT_BRIEFS_TRANCHE_02.md`.
