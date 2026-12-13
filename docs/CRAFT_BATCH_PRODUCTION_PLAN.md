@@ -63,3 +63,8 @@ The visual library now includes a first project-view plate for each of the 12 di
 ## Batch 10 — prototype validation, Tranche 01
 
 The first practical tranche covers 18 protocols across six lower-risk disciplines: wirework, cold porcelain, masks, recycling, textile and miniatures. Use `data/prototype-validation/batch-10-tranche-01.json` as the operational register and `docs/BATCH_10_PROTOTYPE_VALIDATION_TRANCHE_01.md` as the field guide. Select exact products and record their references before building. Proposed dimensions are starting targets only; measure the real object. Capture original process/result photos, deviations, incidents and acceptance checks. Repeat a representative operation or second sample where the protocol calls for it. Never upgrade evidence to tested without a real build and documented observations. Electrical concepts in this tranche remain unpowered mock-ups; high-risk disciplines remain outside physical prototyping until their product-specific safety gates are met.
+
+
+## Batch 10 — documentary and virtual mode
+
+Batch 10 does not require the user to manufacture objects, purchase materials, run workshop tests or provide prototype photos. For the current phase, review project briefs for bilingual structure, material and tool coherence, dimension rationale, conceptual visual accuracy, dated supplier cost evidence, safety boundaries and rights. Distinguish checked document structure from technical verification. Unknown prices remain blank; conceptual illustrations are not proof of a built object; physical validation and repeatability remain optional future activities and must never be claimed without evidence.
