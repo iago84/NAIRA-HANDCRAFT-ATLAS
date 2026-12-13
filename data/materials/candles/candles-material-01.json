@@ -69,19 +69,6 @@
       }
     },
     {
-      "id": "kerasoy-4130-kerax-tds-2017",
-      "title": "KeraSoy Container TDS v1.0 (prepared 28/02/2017)",
-      "creator": "Kerax via Cosy Owl",
-      "url": "https://cosyowl.com/wp-content/uploads/pdf/kerax-4130-kerasoy-container_TDS.pdf",
-      "resource_type": "manufacturer",
-      "language": "en",
-      "reviewed_at": "2026-12-13",
-      "rights": {
-        "reuse": "link_only",
-        "embedding": "not_checked"
-      }
-    },
-    {
       "id": "naturcera-premium-soy-wax-sku",
       "title": "Naturcera Premium Soy Wax for Candles, SKU NC-CER-017-001KG and technical documentation index",
       "creator": "Naturcera",
@@ -106,18 +93,57 @@
         "reuse": "link_only",
         "embedding": "not_checked"
       }
+    },
+    {
+      "id": "kerax-kerasoy-container-tds-v5-2020",
+      "title": "KeraSoy Container TDS Version 5.0, revised 26/08/2020",
+      "creator": "Kerax (reseller-hosted copy)",
+      "url": "https://kitlumanari.ro/wp-content/uploads/2025/09/KeraSoy4130_TDS.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "naturcera-technical-documentation-portal-2026",
+      "title": "Naturcera technical documentation portal: product TDS/SDS",
+      "creator": "Naturcera",
+      "url": "https://naturcera.com/pages/documentacion-tecnica",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "candlescience-container-burn-test",
+      "title": "How to conduct a basic candle burn test",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/how-to-conduct-a-burn-test/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
     }
   ],
   "related_records": [],
   "commercial_eligibility": "pending",
   "summary": {
-    "es": "KeraSoy 4130 (TCDL-CWAX-BKER-N4130-CSCP) dispone de TDS Kerax v1.0 preparada 28/02/2017, sin revisión posterior; debe confirmarse vigencia. El proveedor indica ensayar cada combinación de recipiente, cera, tinte, fragancia y mecha. Naturcera Premium Soy Wax SKU NC-CER-017-001KG tiene TDS/SDS listadas, aún no extraídas.",
-    "en": "KeraSoy 4130 (TCDL-CWAX-BKER-N4130-CSCP) has a Kerax TDS v1.0 prepared 28/02/2017, with no later revision; current validity must be confirmed. Supplier states every container/wax/dye/fragrance/wick combination must be tested. Naturcera Premium Soy Wax SKU NC-CER-017-001KG has TDS/SDS listed but not yet extracted."
+    "es": "KeraSoy Container 4130: corregida la identificación documental. La copia de TDS localizada es versión 5.0, preparada 28/02/2017 y revisada 26/08/2020 (no v1.0); es copia alojada por un distribuidor, por lo que se requiere copia canónica/confirmación de Kerax. Naturcera Premium Soy Wax SKU NC-CER-017-001KG tiene ficha de producto con uso en vaso, fusión 50–55 °C, carga de fragancia indicada ≤8 % y vertido 60 °C; el portal oficial lista TDS y SDS específicas, pero aún falta descargar/extraer los PDFs.",
+    "en": "KeraSoy Container 4130 document identification corrected: located TDS copy is version 5.0, prepared 28/02/2017 and revised 26/08/2020 (not v1.0); reseller-hosted copy, so obtain canonical Kerax copy/confirmation. Naturcera Premium Soy Wax SKU NC-CER-017-001KG product page identifies container use, 50–55 °C melt, stated fragrance load ≤8% and 60 °C pour; official portal lists product TDS and SDS, but PDFs still need downloading/extraction."
   },
   "content": {
     "scope": {
-      "es": "La TDS Kerax KeraSoy Container enlazada para KeraSoy 4130 es v1.0, preparada 28/02/2017 y sin fecha de revisión. Proporciona datos históricos del proveedor y exige ensayar cada combinación de recipiente, cera, tinte, fragancia y mecha. El índice Cosy Owl lista TDS y declaración de trazabilidad para el SKU, pero no SDS. Naturcera lista TDS y SDS para variantes específicas; candidato Premium Soy Wax SKU NC-CER-017-001KG.",
-      "en": "The linked Kerax KeraSoy Container TDS for KeraSoy 4130 is v1.0, prepared 28/02/2017 with no revision date. It provides historical supplier data and requires testing each container/wax/dye/fragrance/wick combination. Cosy Owl index lists TDS and traceability declaration for the SKU, but no SDS. Naturcera lists TDS and SDS for named variants; Premium Soy Wax SKU NC-CER-017-001KG is a candidate."
+      "es": "La TDS Kerax encontrada en copia alojada por distribuidor indica v5.0, preparada 28/02/2017 y revisada 26/08/2020. Corrige la anterior referencia a v1.0/2017. Especifica KeraSoy Container para velas en recipiente; el fabricante declara carga de fragancia hasta 10–12% y advierte que fragancia, color y configuración afectan la mecha. No tratar los datos como vigentes sin confirmación directa de Kerax. Naturcera identifica SKU NC-CER-017-001KG y publica portal de documentación con TDS y SDS para Cera de soja premium; la página comercial declara fusión 50–55°C, fragancia ≤8% y vertido 60°C. Valores comerciales no sustituyen la TDS exacta.",
+      "en": "The Kerax TDS copy hosted by a reseller identifies v5.0, prepared 28/02/2017 and revised 26/08/2020. This corrects the previous v1.0/2017 reference. It specifies KeraSoy Container for container candles; manufacturer states fragrance load up to 10–12% and warns fragrance, dye and configuration affect wick selection. Do not treat data as current without direct Kerax confirmation. Naturcera identifies SKU NC-CER-017-001KG and its portal lists TDS and SDS for Premium Soy Wax; product page states 50–55°C melt, fragrance ≤8% and 60°C pour. Product-page values do not replace exact TDS."
     },
     "selection": {
       "es": "Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes.",
@@ -128,13 +154,13 @@
       "en": "Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation."
     },
     "safety": {
-      "es": "No usar la TDS de 2017 como especificación vigente sin confirmación escrita del proveedor. Las tablas de mechas son punto de partida, no validación. Obtener documentación actual de cera y fragancia, ficha de mecha, especificación térmica del recipiente y ensayos documentados de la vela completa. No copiar como resultados Atlas las afirmaciones comerciales de combustión limpia.",
-      "en": "Do not use the 2017 TDS as a current specification without written supplier confirmation. Wick charts are a starting point, not validation. Obtain current wax/fragrance documents, wick data, vessel thermal specification and documented tests of the complete candle. Do not reproduce clean-burn marketing claims as Atlas results."
+      "es": "Las tablas de mechas son estimaciones iniciales. CandleScience indica que cada fórmula terminada debe someterse a ensayo de combustión, registrando la vela completa desde el primer encendido hasta el final. No hay recipiente concreto seleccionado ni ficha térmica del vidrio, y no existe ensayo Atlas. La carga de fragancia debe mantenerse dentro de la TDS vigente y de la clasificación CLP de la mezcla final; el 8% comercial de Naturcera no es validación universal.",
+      "en": "Wick charts are initial estimates. CandleScience states each finished formula should be burn-tested through its entire life. No specific vessel or glass thermal specification has been selected, and no Atlas test exists. Fragrance load must comply with current wax TDS and finished-mixture CLP classification; Naturcera's stated 8% is not universal validation."
     },
-    "research_status": "historical_product_tds_reviewed_current_supplier_validity_and_alternative_exact_tds_sds_extraction_pending",
+    "research_status": "KeraSoy_TDS_v5_2020_found_reseller_copy_supplier_confirmation_pending; Naturcera_exact_SKU_and_official_TDS_SDS_portal_located_PDF_extraction_pending; wick_and_vessel_specifications_and_full_system_tests_pending",
     "verification_requirements": {
-      "es": "Solicitar TDS vigente KeraSoy 4130 y SDS si aplica; descargar TDS/SDS exactas de Naturcera Premium Soy Wax; elegir fragancia/SKU; obtener especificación de mecha y recipiente; documentar ensayo de combustión de sistema completo.",
-      "en": "Request current KeraSoy 4130 TDS and SDS if applicable; download exact Naturcera Premium Soy Wax TDS/SDS; select fragrance/SKU; obtain wick and vessel specifications; document full-system burn test."
+      "es": "Solicitar a Kerax TDS canónica v5 o posterior y confirmar vigencia/formulación; descargar y archivar TDS/SDS Naturcera para SKU NC-CER-017-001KG con revisión; seleccionar recipiente de fabricante identificado y mecha exacta; obtener SDS/CLP/IFRA de fragancia; documentar pruebas completas repetidas de combustión.",
+      "en": "Request canonical v5-or-later Kerax TDS and formulation/currentness confirmation; download and archive Naturcera TDS/SDS for SKU NC-CER-017-001KG with revision; select identified vessel manufacturer and exact wick; obtain fragrance SDS/CLP/IFRA; document repeated full-life burn tests."
     },
     "not_claimed": {
       "es": "No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización.",
