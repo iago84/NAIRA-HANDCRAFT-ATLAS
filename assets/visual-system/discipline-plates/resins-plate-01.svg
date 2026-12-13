@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="t d">
+<title id="t">Resinas / Resins — Muestrario de curado del proveedor</title><desc id="d">Lámina de muestras terminadas documentales; no muestra manipulación de resina sin curar. Finished-sample documentation plate; no uncured resin handling is shown.</desc>
+<rect width="1200" height="820" fill="#F7F4EE"/><rect x="42" y="42" width="1116" height="736" rx="24" fill="#FFFEFC" stroke="#D8D1C6" stroke-width="2"/>
+<rect x="42" y="42" width="14" height="736" rx="7" fill="#4E8FA3"/>
+<text x="88" y="100" font-family="Arial,sans-serif" font-size="18" letter-spacing="3" fill="#6D665E">NAIRA HANDCRAFT ATLAS · VISUAL PLATE 01</text>
+<text x="88" y="175" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#242321">Muestrario de curado del proveedor</text>
+<text x="90" y="215" font-family="Arial,sans-serif" font-size="23" fill="#6D665E">Supplier-specific cure samples</text>
+<rect x="88" y="252" width="1024" height="390" rx="18" fill="#F1EEE8"/>
+<g stroke="#326D7D" stroke-width="7"><circle cx="480" cy="360" r="105" fill="#B8DCE2"/><circle cx="600" cy="360" r="105" fill="#D4E9E8"/><circle cx="720" cy="360" r="105" fill="#8DBBC8"/></g><g fill="#F7F4EE" opacity=".8"><path d="M435 300 Q475 260 520 305 Q485 335 435 300Z"/><path d="M560 400 Q610 350 650 400 Q610 440 560 400Z"/><path d="M690 315 Q730 275 760 320 Q730 350 690 315Z"/></g>
+<rect x="88" y="674" width="340" height="48" rx="24" fill="#4E8FA3" opacity=".16"/>
+<text x="258" y="705" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#292724">DOCUMENTAL / CONCEPTUAL</text>
+<text x="455" y="692" font-family="Arial,sans-serif" font-size="16" fill="#38342F">Lámina de muestras terminadas documentales; no muestra manipulación de resina sin curar.</text>
+<text x="455" y="718" font-family="Arial,sans-serif" font-size="15" fill="#6D665E">Finished-sample documentation plate; no uncured resin handling is shown.</text>
+<path d="M88 744 H1112" stroke="#D8D1C6" stroke-width="2"/>
+<text x="88" y="765" font-family="Arial,sans-serif" font-size="13" fill="#6D665E">ES / EN · ORIGINAL VECTOR ART · NOT A TEST OR CERTIFICATION</text>
+<text x="1112" y="765" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#6D665E">PROJECT ID: resins-project-1</text></svg>
