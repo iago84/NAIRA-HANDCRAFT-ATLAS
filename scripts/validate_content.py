@@ -8,6 +8,7 @@ AGGREGATE_SCHEMAS = {
     "data/evidence-manifest.json": "schemas/evidence-manifest.schema.json",
     "data/prototype-validation/batch-10-tranche-01.json": "schemas/prototype-validation.schema.json",
     "data/products/editorial-product-map.json": "schemas/editorial-product-map.schema.json",
+    "data/curation-registry.json": "schemas/curation-registry.schema.json",
 }
 
 def validate_record(record, schema):
@@ -20,7 +21,7 @@ def validate_record(record, schema):
 
 def validate_directory(directory, schema):
     errors, seen = [], {}
-    excluded = {"manifest.json", "shared-sources.json", "safety-matrix.json", "cross-discipline-proposals.json", "search-index.json"}
+    excluded = {"manifest.json", "shared-sources.json", "safety-matrix.json", "cross-discipline-proposals.json", "search-index.json", "curation-registry.json"}
     for path in sorted(Path(directory).rglob("*.json")):
         if path.name in excluded or path.as_posix().endswith(tuple(AGGREGATE_SCHEMAS)):
             continue

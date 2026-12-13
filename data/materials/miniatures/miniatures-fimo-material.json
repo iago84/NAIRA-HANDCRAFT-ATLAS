@@ -1,0 +1,64 @@
+{
+  "id": "miniatures-fimo-polymer-clay",
+  "record_type": "material",
+  "title": {
+    "es": "Arcilla polimérica FIMO (STAEDTLER)",
+    "en": "FIMO polymer clay (STAEDTLER)"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": ["es", "en"],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "artefimo",
+      "title": "Comprar Fimo, Sculpey, Premo, Arcilla Polimerica - Tienda - Manualidades Artefimo",
+      "creator": "Artefimo",
+      "url": "https://www.artefimo.com/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "greenstuffworld-fimo",
+      "title": "Arcillas Poliméricas | Pasta Polimerica para modelar - GSW",
+      "creator": "Green Stuff World",
+      "url": "https://www.greenstuffworld.com/es/25-arcillas-polimericas",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Arcilla polimérica (PVC + plastificante) que se endurece en horno doméstico a 130-160 °C. Variantes Soft, Professional, Effect.",
+    "en": "Polymer clay (PVC + plasticiser) curing in domestic oven at 130-160 °C. Soft, Professional, Effect variants."
+  },
+  "material_category": "polymer-clay",
+  "content": {
+    "selection": {
+      "es": "No se seca al aire; requiere horneado. Fimo Soft para principiantes, Professional para detalles avanzados.",
+      "en": "Does not air-dry; requires oven baking. Fimo Soft for beginners, Professional for advanced details."
+    },
+    "storage": {
+      "es": "Conservar en lugar fresco, envuelto en papel o film, lejos del calor y la luz solar.",
+      "en": "Store cool, wrapped in paper or film, away from heat and direct sunlight."
+    },
+    "safety": {
+      "es": "Hornear según instrucciones del fabricante. Ventilar durante el curado. No exceder temperatura recomendada (vapores).",
+      "en": "Bake per manufacturer instructions. Ventilate during curing. Do not exceed recommended temperature (fumes)."
+    }
+  }
+}

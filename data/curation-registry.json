@@ -1,0 +1,1063 @@
+{
+  "registry_schema_version": "1.0.0",
+  "generated_at": "2026-12-13",
+  "curator": "pending_human_assignment",
+  "disciplines": [
+    {
+      "discipline": "wirework",
+      "tutorial_target": 5,
+      "tutorials_curated": 0,
+      "tutorials": [
+        {
+          "resource_id": "resource-beadaholique-simple-loop",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato existente en data/resources/wirework. Pendiente de revisión humana para confirmar estándar de 5 criterios y derechos."
+        },
+        {
+          "resource_id": "resource-beadaholique-wrapped-loop",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato existente en data/resources/wirework. Pendiente de revisión humana."
+        },
+        {
+          "resource_id": "resource-beadaholique-wirewrapping-class",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato existente en data/resources/wirework. Pendiente de revisión humana."
+        },
+        {
+          "resource_id": "resource-rio-wire-guide",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Guía de fabricante Rio Grande. Es documentación de producto, no tutorial práctico; no cuenta como tutorial individual válido según el estándar."
+        },
+        {
+          "resource_id": "resource-rio-hardness",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Documentación de dureza de metal de Rio Grande. No es tutorial práctico; no cuenta como tutorial individual válido."
+        }
+      ],
+      "sds_tds_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "product_skus": [],
+        "documents_found": [],
+        "gate_passed": false
+      },
+      "expert_review": {
+        "status": "not_requested",
+        "reviewer": null,
+        "review_scope": null,
+        "reviewed_at": null,
+        "gate_passed": false
+      },
+      "rights_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "assets_cleared": [],
+        "gate_passed": false
+      },
+      "accessibility_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "wcag_level": "not_assessed",
+        "gate_passed": false
+      },
+      "gate_status": "blocked",
+      "notes": "Wirework es el primer flagship. Necesita 5 tutoriales individuales aprobados (no documentación de fabricante), SDS/TDS de aleaciones de alambre, revisión experta, derechos y accesibilidad antes de considerar PDF comercial."
+    },
+    {
+      "discipline": "cold-porcelain",
+      "tutorial_target": 5,
+      "tutorials_curated": 0,
+      "tutorials": [
+        {
+          "resource_id": "cold-porcelain-staedtler-fimoair-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: STAEDTLER FIMOair tutorial español (staedtler.com/es/es/productos/.../fimoair/). Pendiente de inspección humana y verificación de derechos."
+        },
+        {
+          "resource_id": "cold-porcelain-das-clay-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: DAS air-drying clay (bellesartsferran.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "cold-porcelain-jovi-clay-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: JOVI air-hardening modelling clay SDS (sftp-digital-assets.s3.amazonaws.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "cold-porcelain-sio2-clay-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: SIO-2 ceramic clays (sio-2.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "cold-porcelain-i-clay-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: i-Clay distribuidor España (kapasylco/lacasadelaarcilla.es). Pendiente de inspección humana."
+        }
+      ],
+      "sds_tds_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "product_skus": [],
+        "documents_found": [],
+        "gate_passed": false
+      },
+      "expert_review": {
+        "status": "not_requested",
+        "reviewer": null,
+        "review_scope": null,
+        "reviewed_at": null,
+        "gate_passed": false
+      },
+      "rights_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "assets_cleared": [],
+        "gate_passed": false
+      },
+      "accessibility_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "wcag_level": "not_assessed",
+        "gate_passed": false
+      },
+      "gate_status": "blocked",
+      "notes": "Candidatos de STAEDTLER FIMOair, DAS, JOVI, SIO-2 e i-Clay. Ninguno revisado ni aprobado por humano."
+    },
+    {
+      "discipline": "masks",
+      "tutorial_target": 5,
+      "tutorials_curated": 0,
+      "tutorials": [
+        {
+          "resource_id": "masks-worbla-formx-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Worbla Finest Art guía FormX (formx.es). Pendiente de inspección humana y verificación de derechos del fabricante."
+        },
+        {
+          "resource_id": "masks-worbla-artipistilos-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Termoplásticos Worbla Artipistilos (artipistilos.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "masks-eva-foam-tiposdemascaras",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Máscaras de Cosplay guía EVA/Worbla (tiposdemascaras.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "masks-eva-foam-feroca",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Materiales cosplay Feroca (feroca.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "masks-artipistilos-termoplasticos",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Artipistilos termoplásticos (artipistilos.com/es/800-termoplasticos). Pendiente de inspección humana."
+        }
+      ],
+      "sds_tds_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "product_skus": [],
+        "documents_found": [],
+        "gate_passed": false
+      },
+      "expert_review": {
+        "status": "not_requested",
+        "reviewer": null,
+        "review_scope": null,
+        "reviewed_at": null,
+        "gate_passed": false
+      },
+      "rights_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "assets_cleared": [],
+        "gate_passed": false
+      },
+      "accessibility_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "wcag_level": "not_assessed",
+        "gate_passed": false
+      },
+      "gate_status": "blocked",
+      "notes": "Máscaras: Worbla, EVA foam. Distinguir decoración de uso facial. Revisar visión, respiración, ajuste. Ningún candidato aprobado."
+    },
+    {
+      "discipline": "candles",
+      "tutorial_target": 5,
+      "tutorials_curated": 0,
+      "tutorials": [
+        {
+          "resource_id": "candles-naturcera-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Naturcera cera de soja (naturcera.com). Documentación de fabricante, no tutorial práctico. Pendiente de revisión humana."
+        },
+        {
+          "resource_id": "candles-candleval-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Candleval insumos velas (candleval.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "candles-wax-wicks-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Wax & Wicks ceras y mechas (wax-wicks.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "candles-saviawax-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: SaviaWax ceras vegetales (saviawax.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "candles-echa-clp-2025",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Guía CLP velas ECHA (estándar legal, no tutorial práctico). No cuenta como tutorial individual válido."
+        }
+      ],
+      "sds_tds_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "product_skus": [],
+        "documents_found": [],
+        "gate_passed": false
+      },
+      "expert_review": {
+        "status": "not_requested",
+        "reviewer": null,
+        "review_scope": null,
+        "reviewed_at": null,
+        "gate_passed": false
+      },
+      "rights_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "assets_cleared": [],
+        "gate_passed": false
+      },
+      "accessibility_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "wcag_level": "not_assessed",
+        "gate_passed": false
+      },
+      "gate_status": "blocked",
+      "notes": "ALTO RIESGO (combustión). Requiere SDS/TDS exactos, pruebas de combustión, CLP/REACH y revisión cualificada antes de cualquier instrucción o venta."
+    },
+    {
+      "discipline": "soap",
+      "tutorial_target": 5,
+      "tutorials_curated": 0,
+      "tutorials": [
+        {
+          "resource_id": "soap-jabonarium-naoh-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Jabonarium sosa cáustica NaOH (jabonariumshop.com). Documentación de producto, no tutorial práctico. Pendiente de revisión humana."
+        },
+        {
+          "resource_id": "soap-fqs-raw-materials-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: FQS materias primas jabón (farmaquimicasur.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "soap-alcortesoap-glycerin-base",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Alcortesoap bases glicerina (alcortesoap.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "soap-glicerina-es-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: glicerina.es bases jabón (glicerina.es). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "soap-handymade-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Handymade bases jabón melt&pour (handymade.es). Pendiente de inspección humana."
+        }
+      ],
+      "sds_tds_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "product_skus": [],
+        "documents_found": [],
+        "gate_passed": false
+      },
+      "expert_review": {
+        "status": "not_requested",
+        "reviewer": null,
+        "review_scope": null,
+        "reviewed_at": null,
+        "gate_passed": false
+      },
+      "rights_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "assets_cleared": [],
+        "gate_passed": false
+      },
+      "accessibility_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "wcag_level": "not_assessed",
+        "gate_passed": false
+      },
+      "gate_status": "blocked",
+      "notes": "ALTO RIESGO (cosmética/lejía). Requiere SDS/TDS exactos, Reglamento Cosmético UE 1223/2009, CPNP, revisión cualificada antes de instrucción o venta."
+    },
+    {
+      "discipline": "perfumery",
+      "tutorial_target": 5,
+      "tutorials_curated": 0,
+      "tutorials": [
+        {
+          "resource_id": "perfumery-ifra-standards",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Estándar IFRA (ifrafragrance.org). Documentación legal/industrial, no tutorial práctico. Pendiente de revisión humana."
+        },
+        {
+          "resource_id": "perfumery-eu-cosmetics-1223-2009",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Reglamento Cosmético UE 1223/2009 (EUR-Lex). Marco legal, no tutorial. Pendiente de revisión humana."
+        },
+        {
+          "resource_id": "perfumery-edqm-essential-oils",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "EDQM 2024 guía aceites esenciales. Documentación de referencia, no tutorial práctico."
+        },
+        {
+          "resource_id": "perfumery-cosy-owl-lemon-lavender",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Cosy Owl Lemon & Lavender IFRA certificate (histórico 51ª enmienda). Pendiente de verificación actual."
+        },
+        {
+          "resource_id": "perfumery-vwr-ethanol",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "VWR ethanol 96% Ph.Eur. SDS. Reagente químico, no disolvente de consumo. Pendiente de revisión humana."
+        }
+      ],
+      "sds_tds_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "product_skus": [],
+        "documents_found": [],
+        "gate_passed": false
+      },
+      "expert_review": {
+        "status": "not_requested",
+        "reviewer": null,
+        "review_scope": null,
+        "reviewed_at": null,
+        "gate_passed": false
+      },
+      "rights_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "assets_cleared": [],
+        "gate_passed": false
+      },
+      "accessibility_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "wcag_level": "not_assessed",
+        "gate_passed": false
+      },
+      "gate_status": "blocked",
+      "notes": "ALTO RIESGO (contacto cutáneo/alérgenos). Requiere SDS/TDS, IFRA categoría específica, revisión cosmética cualificada antes de instrucción o venta."
+    },
+    {
+      "discipline": "incense",
+      "tutorial_target": 5,
+      "tutorials_curated": 0,
+      "tutorials": [
+        {
+          "resource_id": "incense-nippon-kodo-process",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Nippon Kodo proceso documentación (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "incense-baieido-makko-822",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Baieido Makko item #822 (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "incense-review-smoke-exposure",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Review de exposición a humo de incienso (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "incense-uk-indoor-air-guidance",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Guía aire interior UK (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "incense-incense-smoke-review",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Review publicada de incenso/humo (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        }
+      ],
+      "sds_tds_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "product_skus": [],
+        "documents_found": [],
+        "gate_passed": false
+      },
+      "expert_review": {
+        "status": "not_requested",
+        "reviewer": null,
+        "review_scope": null,
+        "reviewed_at": null,
+        "gate_passed": false
+      },
+      "rights_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "assets_cleared": [],
+        "gate_passed": false
+      },
+      "accessibility_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "wcag_level": "not_assessed",
+        "gate_passed": false
+      },
+      "gate_status": "blocked",
+      "notes": "ALTO RIESGO (combustión/inhalación respiratoria). Requiere identidad botánica exacta, pruebas de emisiones, ventilación y revisión cualificada."
+    },
+    {
+      "discipline": "recycling",
+      "tutorial_target": 5,
+      "tutorials_curated": 0,
+      "tutorials": [
+        {
+          "resource_id": "recycling-epa-recycling-overview",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "US EPA recycling-system overview. Documentación de contexto sistémico, no tutorial práctico individual."
+        },
+        {
+          "resource_id": "recycling-harvard-project-zero-cardboard",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Harvard Project Zero modular cardboard construction. Concepto de baja carga, no capacidad estructural declarada."
+        },
+        {
+          "resource_id": "recycling-spanish-waste-stream-rules",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Reglas de residuos español/gallegas (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "recycling-cleaning-cutting-finishing-safety",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Seguridad limpieza/corte/acabado materiales reciclados (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "recycling-upcycling-catalogue",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Catálogo de upcycling genérico (pendiente de localizar URL exacta). No cuenta como tutorial individual válido si es solo índice/colección."
+        }
+      ],
+      "sds_tds_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "product_skus": [],
+        "documents_found": [],
+        "gate_passed": false
+      },
+      "expert_review": {
+        "status": "not_requested",
+        "reviewer": null,
+        "review_scope": null,
+        "reviewed_at": null,
+        "gate_passed": false
+      },
+      "rights_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "assets_cleared": [],
+        "gate_passed": false
+      },
+      "accessibility_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "wcag_level": "not_assessed",
+        "gate_passed": false
+      },
+      "gate_status": "blocked",
+      "notes": "Reciclaje/upcycling. Reglas locales de residuos, limpieza/corte/acabado. Ningún candidato aprobado aún."
+    },
+    {
+      "discipline": "textile",
+      "tutorial_target": 5,
+      "tutorials_curated": 0,
+      "tutorials": [
+        {
+          "resource_id": "textile-gutermann-coselotodo-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Gütermann Coselotodo hilo universal (consumer.guetermann.com). Documentación de fabricante, no tutorial práctico individual."
+        },
+        {
+          "resource_id": "textile-sarahs-hand-embroidery-running-stitch",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Sarah's Hand Embroidery running stitch (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "textile-hse-sewing-machine-safety",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "HSE sewing machine machinery safety guidance. Documentación de seguridad, no tutorial práctico."
+        },
+        {
+          "resource_id": "textile-gutermann-mara-thread",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Gütermann Mara article 707694 (burifil.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "textile-spanish-embroidery-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Tutorial bordado español (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        }
+      ],
+      "sds_tds_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "product_skus": [],
+        "documents_found": [],
+        "gate_passed": false
+      },
+      "expert_review": {
+        "status": "not_requested",
+        "reviewer": null,
+        "review_scope": null,
+        "reviewed_at": null,
+        "gate_passed": false
+      },
+      "rights_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "assets_cleared": [],
+        "gate_passed": false
+      },
+      "accessibility_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "wcag_level": "not_assessed",
+        "gate_passed": false
+      },
+      "gate_status": "blocked",
+      "notes": "Textil. Gütermann hilos, bordado español. Ningún tutorial individual aprobado aún."
+    },
+    {
+      "discipline": "resins",
+      "tutorial_target": 5,
+      "tutorials_curated": 0,
+      "tutorials": [
+        {
+          "resource_id": "resins-resoltech-tds-sds",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Resoltech WWA/WWAS TDS y SDS (castrocompositesshop.com). Documentación de fabricante, no tutorial práctico."
+        },
+        {
+          "resource_id": "resins-resinpro-uv-tds",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: ResinPro TDS Resina UV (resinpro.es). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "resins-resinpro-sds-tds-portal",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: ResinPro portal SDS/TDS (resinpro.es/documentiacion-sds-tds/). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "resins-cemher-epoxy-sds",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Cemher Epoxy Casting SDS (cemher.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "resins-epoxy-europe-safety-guidance",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Epoxy Europe safety guidance (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        }
+      ],
+      "sds_tds_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "product_skus": [],
+        "documents_found": [],
+        "gate_passed": false
+      },
+      "expert_review": {
+        "status": "not_requested",
+        "reviewer": null,
+        "review_scope": null,
+        "reviewed_at": null,
+        "gate_passed": false
+      },
+      "rights_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "assets_cleared": [],
+        "gate_passed": false
+      },
+      "accessibility_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "wcag_level": "not_assessed",
+        "gate_passed": false
+      },
+      "gate_status": "blocked",
+      "notes": "ALTO RIESGO (sensibilización/químicos). Requiere SDS/TDS regionales, controles de exposición, EPI y residuos. Ningún candidato aprobado."
+    },
+    {
+      "discipline": "miniatures",
+      "tutorial_target": 5,
+      "tutorials_curated": 0,
+      "tutorials": [
+        {
+          "resource_id": "miniatures-fimo-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: FIMO arcilla polimérica (artefimo.com, greenstuffworld.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "miniatures-sculpey-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Sculpey arcilla polimérica (materialesbellasartes.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "miniatures-cernit-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Cernit arcilla polimérica (arcillart.com). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "miniatures-games-workshop-dry-brushing",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Games Workshop dry brushing booklet (idioma alemán, revisión de traducción requerida). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "miniatures-irexartesania-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Irexartesanía arcilla polimérica (irexartesania.com). Pendiente de inspección humana."
+        }
+      ],
+      "sds_tds_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "product_skus": [],
+        "documents_found": [],
+        "gate_passed": false
+      },
+      "expert_review": {
+        "status": "not_requested",
+        "reviewer": null,
+        "review_scope": null,
+        "reviewed_at": null,
+        "gate_passed": false
+      },
+      "rights_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "assets_cleared": [],
+        "gate_passed": false
+      },
+      "accessibility_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "wcag_level": "not_assessed",
+        "gate_passed": false
+      },
+      "gate_status": "blocked",
+      "notes": "Miniaturas. FIMO, Sculpey, Cernit, Games Workshop. Ningún tutorial individual aprobado aún."
+    },
+    {
+      "discipline": "decor",
+      "tutorial_target": 5,
+      "tutorials_curated": 0,
+      "tutorials": [
+        {
+          "resource_id": "decor-mod-podge-rocks-guide",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Mod Podge Rocks layered decoupage (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "decor-plaid-mod-podge-sds",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Candidato: Plaid Mod Podge Matte product page and 2022 SDS (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "decor-spanish-decoupage-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Tutorial decoupage español (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "decor-decorative-painting-tutorial",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Tutorial pintura decorativa (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        },
+        {
+          "resource_id": "decor-mixed-media-guide",
+          "curator_name": null,
+          "curated_at": null,
+          "review_status": "pending",
+          "meets_curation_standard": false,
+          "rights_verified": false,
+          "embedding_permission": "not_checked",
+          "reviewer_note": "Guía técnicas mixtas (pendiente de localizar URL exacta). Pendiente de inspección humana."
+        }
+      ],
+      "sds_tds_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "product_skus": [],
+        "documents_found": [],
+        "gate_passed": false
+      },
+      "expert_review": {
+        "status": "not_requested",
+        "reviewer": null,
+        "review_scope": null,
+        "reviewed_at": null,
+        "gate_passed": false
+      },
+      "rights_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "assets_cleared": [],
+        "gate_passed": false
+      },
+      "accessibility_review": {
+        "status": "not_started",
+        "reviewer": null,
+        "reviewed_at": null,
+        "wcag_level": "not_assessed",
+        "gate_passed": false
+      },
+      "gate_status": "blocked",
+      "notes": "Decor/mixed media. Mod Podge, découpage. Ningún tutorial individual aprobado aún."
+    }
+  ]
+}

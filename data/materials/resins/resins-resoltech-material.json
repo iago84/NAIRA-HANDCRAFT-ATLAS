@@ -1,0 +1,64 @@
+{
+  "id": "resins-resoltech-epoxy",
+  "record_type": "material",
+  "title": {
+    "es": "Resoltech WWA/WWAS epoxi (Castro Composites)",
+    "en": "Resoltech WWA/WWAS epoxy (Castro Composites)"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "high",
+  "languages": ["es", "en"],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "castro-resoltech-wwa",
+      "title": "Resoltech WWA ECO / WWB4 Clear Casting Epoxy Resin | Castro Composites",
+      "creator": "Resinas Castro S.L.",
+      "url": "https://www.castrocompositesshop.com/en/resins/3207-resoltech-wwa-eco-wwb4-clear-casting-epoxy-resin.html",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "castro-resoltech-wwas",
+      "title": "Resina epoxi transparente Resoltech WWAS/WWB4 | Castro Composites",
+      "creator": "Resinas Castro S.L.",
+      "url": "https://www.castrocompositesshop.com/es/resinas/2984-resoltech-wwas-wwb4-resina-epoxi-transparente-de-colada-nueva-f%C3%B3rmula.html",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Sistema epoxi transparente para colada decorativa, relación 100/40 o 100/90 en peso, TDS y SDS disponibles.",
+    "en": "Clear epoxy casting system, mix ratio 100/40 or 100/90 by weight, TDS and SDS available."
+  },
+  "material_category": "epoxy-resin",
+  "content": {
+    "selection": {
+      "es": "Nunca transferir proporción de mezcla o datos de curado a sistemas epoxi no relacionados. Mezclar bien en envase limpio y trasvasar.",
+      "en": "Never transfer mix ratio or cure data to unrelated epoxy systems. Mix well in clean container and transfer."
+    },
+    "storage": {
+      "es": "Envase hermético, lugar fresco y seco, evitar humedad y luz solar directa.",
+      "en": "Airtight container, cool dry place, avoid moisture and direct sunlight."
+    },
+    "safety": {
+      "es": "ALTO RIESGO (sensibilización cutánea). Requiere SDS/TDS regionales, controles de exposición, EPI compatible y gestión de residuos. No mezclar en vidrio o espuma (calor exotérmico).",
+      "en": "HIGH RISK (skin sensitisation). Requires regional SDS/TDS, exposure controls, compatible PPE and waste management. Do not mix in glass or foam containers (exothermic heat)."
+    }
+  }
+}

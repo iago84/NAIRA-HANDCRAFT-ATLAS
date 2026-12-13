@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NAIRA Atlas Curation Registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["registry_schema_version", "generated_at", "curator", "disciplines"],
+  "properties": {
+    "registry_schema_version": { "const": "1.0.0" },
+    "generated_at": { "type": "string", "format": "date" },
+    "curator": { "type": "string", "minLength": 2 },
+    "disciplines": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["discipline", "tutorial_target", "tutorials_curated", "tutorials", "sds_tds_review", "expert_review", "rights_review", "accessibility_review", "gate_status", "notes"],
+        "properties": {
+          "discipline": { "enum": ["wirework","cold-porcelain","masks","candles","soap","perfumery","incense","recycling","textile","resins","miniatures","decor"] },
+          "tutorial_target": { "const": 5 },
+          "tutorials_curated": { "type": "integer", "minimum": 0, "maximum": 5 },
+          "tutorials": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["resource_id", "curator_name", "curated_at", "review_status", "meets_curation_standard", "rights_verified", "embedding_permission", "reviewer_note"],
+              "properties": {
+                "resource_id": { "type": "string", "minLength": 3 },
+              "curator_name": { "type": ["string","null"], "minLength": 2 },
+              "curated_at": { "type": ["string","null"], "format": "date" },
+                "review_status": { "enum": ["pending","approved","rejected","needs_revision"] },
+                "meets_curation_standard": { "type": "boolean" },
+                "rights_verified": { "type": "boolean" },
+                "embedding_permission": { "enum": ["granted","denied","not_applicable","not_checked"] },
+                "reviewer_note": { "type": "string", "minLength": 10 }
+              }
+            }
+          },
+          "sds_tds_review": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["status","reviewer","reviewed_at","product_skus","documents_found","gate_passed"],
+            "properties": {
+              "status": { "enum": ["not_started","in_progress","passed","failed","not_applicable"] },
+              "reviewer": { "type": ["string","null"], "minLength": 2 },
+              "reviewed_at": { "type": ["string","null"], "format": "date" },
+              "product_skus": { "type": "array", "items": { "type": "string" } },
+              "documents_found": { "type": "array", "items": { "type": "string" } },
+              "gate_passed": { "type": "boolean" }
+            }
+          },
+          "expert_review": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["status","reviewer","review_scope","reviewed_at","gate_passed"],
+            "properties": {
+              "status": { "enum": ["not_requested","pending","completed","rejected"] },
+              "reviewer": { "type": ["string","null"], "minLength": 2 },
+              "review_scope": { "type": ["string","null"] },
+              "reviewed_at": { "type": ["string","null"], "format": "date" },
+              "gate_passed": { "type": "boolean" }
+            }
+          },
+          "rights_review": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["status","reviewer","reviewed_at","assets_cleared","gate_passed"],
+            "properties": {
+              "status": { "enum": ["not_started","in_progress","passed","failed"] },
+              "reviewer": { "type": ["string","null"], "minLength": 2 },
+              "reviewed_at": { "type": ["string","null"], "format": "date" },
+              "assets_cleared": { "type": "array", "items": { "type": "string" } },
+              "gate_passed": { "type": "boolean" }
+            }
+          },
+          "accessibility_review": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["status","reviewer","reviewed_at","wcag_level","gate_passed"],
+            "properties": {
+              "status": { "enum": ["not_started","in_progress","passed","failed"] },
+              "reviewer": { "type": ["string","null"], "minLength": 2 },
+              "reviewed_at": { "type": ["string","null"], "format": "date" },
+              "wcag_level": { "enum": ["A","AA","AAA","not_assessed"] },
+              "gate_passed": { "type": "boolean" }
+            }
+          },
+          "gate_status": { "enum": ["open","blocked","passed"] },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

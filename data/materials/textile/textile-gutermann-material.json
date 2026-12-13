@@ -1,0 +1,64 @@
+{
+  "id": "textile-gutermann-coselotodo",
+  "record_type": "material",
+  "title": {
+    "es": "Hilo Gütermann Coselotodo 100 % poliéster",
+    "en": "Gütermann Coselotodo thread 100% polyester"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": ["es", "en"],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "gutermann-coselotodo",
+      "title": "Sew-all Thread | Gütermann",
+      "creator": "Gütermann GmbH",
+      "url": "https://consumer.guetermann.com/en/products/sew-all_thread/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "guetermann-es",
+      "title": "Hilos de coser de alta calidad | Gütermann creativ",
+      "creator": "Gütermann GmbH",
+      "url": "https://consumer.guetermann.com/es/productos/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Hilo de coser universal 100 % poliéster, grosor No. 100, aguja NM 70-90, 400+ tonos.",
+    "en": "Universal sewing thread 100% polyester, ticket No. 100, needle NM 70-90, 400+ shades."
+  },
+  "material_category": "thread",
+  "content": {
+    "selection": {
+      "es": "Hilo universal para máquina y mano, todos los tejidos. Lavable hasta 95 °C, planchable a alta temperatura.",
+      "en": "Universal thread for machine and hand, all fabrics. Washable up to 95 °C, ironable at high temperature."
+    },
+    "storage": {
+      "es": "Conservar en lugar seco, protegido de la luz solar directa.",
+      "en": "Store dry, protected from direct sunlight."
+    },
+    "safety": {
+      "es": "Riesgo bajo (aguja y máquina de coser). Usar protección ocular y aislado eléctrico al cambiar agujas.",
+      "en": "Low risk (needle and sewing machine). Use eye protection and power isolation when changing needles."
+    }
+  }
+}

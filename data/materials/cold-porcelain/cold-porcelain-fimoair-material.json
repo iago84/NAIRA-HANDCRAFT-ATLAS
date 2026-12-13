@@ -1,0 +1,64 @@
+{
+  "id": "cold-porcelain-fimoair-basic",
+  "record_type": "material",
+  "title": {
+    "es": "FIMOair Basic (STAEDTLER)",
+    "en": "FIMOair Basic (STAEDTLER)"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": ["es", "en"],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "staedtler-fimoair",
+      "title": "FIMOair: pasta para modelar de secado al aire | STAEDTLER",
+      "creator": "STAEDTLER",
+      "url": "https://www.staedtler.com/es/es/productos/pasta-para-modelar-y-accesorios-fimo/fimoair/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "staedtler-fimoair-8101",
+      "title": "FIMO®air 8101 - Arcilla para modelar que se seca al aire | STAEDTLER",
+      "creator": "STAEDTLER",
+      "url": "https://www.staedtler.com/es/es/productos/pasta-para-modelar-y-accesorios-fimo/fimoair/fimoair-8101-arcilla-para-modelar-que-se-seca-al-aire-m8101/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Pasta de modelar de secado al aire en variantes basic, light y natural. No requiere horno.",
+    "en": "Air-drying modelling clay in basic, light and natural variants. No oven required."
+  },
+  "material_category": "modelling-clay",
+  "content": {
+    "selection": {
+      "es": "FIMOair se seca al aire; el tiempo varía con el grosor. No usar secador ni luz solar directa (puede agrietarse).",
+      "en": "FIMOair air-dries; time varies with thickness. Do not accelerate with hairdryer or direct sunlight (may crack)."
+    },
+    "storage": {
+      "es": "Conservar en el envase de aluminio original para evitar que se seque.",
+      "en": "Keep in original aluminium packaging to prevent drying out."
+    },
+    "safety": {
+      "es": "Testado por toxicólogos independientes y dermatológicamente. Verificar ficha técnica del producto exacto.",
+      "en": "Independently toxicologist-tested and dermatologically tested. Verify exact product TDS/SDS."
+    }
+  }
+}

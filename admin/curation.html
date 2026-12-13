@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NAIRA Atlas — Panel de Curación (Administrador)</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/css/styles.css"><style>
+:root{--ink:#17251f;--muted:#66736b;--cream:#f4f1e9;--paper:#fbfaf6;--line:#deded3;--orange:#ca6d43;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+* {box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 var(--sans)}
+.admin-header{border-bottom:1px solid var(--line);background:var(--paper);padding:16px 6%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:20}
+.admin-brand{display:flex;align-items:center;gap:12px;font:600 13px var(--sans);letter-spacing:.13em}
+.admin-brand b{display:block;font-size:9px;letter-spacing:.2em;color:var(--muted);font-weight:500}
+.admin-nav a{margin-left:24px;font-size:12px;color:var(--muted);text-decoration:none}
+.admin-nav a:hover{color:var(--orange)}
+main{padding:32px 6%;max-width:1400px;margin:0 auto}
+.admin-eyebrow{text-transform:uppercase;font-size:9px;letter-spacing:.23em;font-weight:700;color:var(--orange);margin:0 0 8px}
+.admin-title{font:500 34px/1.1 var(--serif);letter-spacing:-.03em;margin:0 0 6px}
+.admin-sub{font-size:13px;color:var(--muted);margin:0 0 28px}
+.status-pill{display:inline-block;font:600 9px var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:4px}
+.status-open{background:#f7f5ef;color:#66574c}
+.status-blocked{background:#fbeeee;color:#8a4b4b}
+.status-passed{background:#eef5ee;color:#3b6b4b}
+.discipline-card{border:1px solid var(--line);background:#fff;border-radius:8px;margin:0 0 20px;overflow:hidden;display:flex;flex-direction:flex;flex-direction:column}
+.discipline-header{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--line);background:#f4f1e9}
+.discipline-title{font:600 16px/1.3 var(--serif);margin:0}
+.discipline-meta{display:flex;gap:10px;font-size:11px}
+.progress-bar{height:8px;background:#deded3;border-radius:4px;overflow:hidden;margin-top:8px}
+.progress-fill{height:100%;background:var(--orange);width:0%;transition:width .3s}
+.tutorial-list{padding:16px 20px;display:grid;gap:10px}
+.tutorial-row{display:grid;grid-template-columns:220px 1fr 160px 140px 120px;gap:10px;align-items:center;border:1px solid var(--line);background:#fff;padding:10px 14px;border-radius:6px;font-size:12px}
+.tutorial-row.empty{background:#fbfaf6;border-style:dashed;color:var(--muted);text-align:center}
+.btn{border:1px solid var(--line);background:#fff;padding:6px 10px;font:600 10px var(--sans);cursor:pointer;border-radius:4px}
+.btn:hover{color:var(--orange);border-color:var(--orange)}
+.btn-primary{background:var(--orange);color:#fff;border-color:var(--orange)}
+.btn-primary:hover{opacity:.9}
+.btn-danger{color:#8a4b4b;border-color:#8a4b4b}
+.btn-danger:hover{background:#8a4b4b;color:#fff}
+.dialog-overlay{position:fixed;inset:0;background:rgba(23,37,31,.45);display:none;align-items:center;justify-content:center;z-index:100;padding:24px}
+.dialog{background:#fff;border:1px solid var(--line);border-radius:10px;width:min(700px,92vw);max-height:85vh;overflow:auto;display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:101;padding:24px}
+.dialog-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.dialog-title{font:600 18px/1.25 var(--serif);margin:0}
+.dialog-close{background:none;border:none;font:600 20px var(--sans);color:var(--muted);cursor:pointer}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-field{display:flex;flex-direction:column;gap:6px}
+.form-field label{font:600 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.form-field input,.form-field select,.form-field textarea{padding:8px 10px;border:1px solid var(--line);background:#fff;font:12px var(--sans);border-radius:4px}
+.form-field textarea{min-height:80px;resize:vertical}
+.form-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}
+.checkbox-row{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:12px}
+.checkbox-row input{width:16px;height:16px}
+.gate-section{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.gate-title{font:600 12px var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 8px}
+.export-bar{display:flex;gap:12px;align-items:center;margin:24px 0;padding:16px;background:#f4f1e9;border:1px solid var(--line);border-radius:8px}
+.note{font-size:11px;color:var(--muted);font-style:italic}
+.hidden{display:none}
+@media(max-width:900px){.tutorial-row{grid-template-columns:1fr;font-size:11px;padding:8px 10px}}
+</style></head><body>
+<header class="admin-header"><div class="admin-brand"><span class="brand-mark">N</span><span>NAIRA <b>HANDCRAFT ATLAS</b></span></div><div class="admin-nav"><a href="../index.html">Volver al sitio</a><a href="#" onclick="exportRegistry()">Exportar JSON</a></div></header>
+<main><p class="admin-eyebrow">Panel de curación y revisión editorial</p><h1 class="admin-title">Curación de tutoriales y gates de release</h1><p class="admin-sub">Este panel es una herramienta para curadores humanos. Ninguna curación, revisión SDS/TDS, revisión experta ni gate se marca como completada sin evidencia documentada. El registro se guarda en <code>data/curation-registry.json</code>.</p>
+<div class="export-bar"><span class="note">12 disciplinas · objetivo: 5 tutoriales curados por disciplina · todos los gates bloqueados hasta revisión humana</span></div>
+<div id="disciplinesContainer"></div>
+<footer style="padding:32px 6%;border-top:1px solid var(--line);color:var(--muted);font-size:11px;text-align:center">NAIRA Studio · Panel de curación v1.0 · Solo para uso editorial interno</footer>
+
+<div class="dialog-overlay" id="overlay"></div>
+<div class="dialog" id="curationDialog">
+  <div class="dialog-header"><h2 class="dialog-title" id="dialogTitle">Curar tutorial</h2><button class="dialog-close" id="dialogClose">×</button></div>
+  <form id="curationForm">
+    <input type="hidden" id="fieldDiscipline">
+    <input type="hidden" id="fieldResourceId">
+    <div class="form-grid">
+      <div class="form-field"><label>Recurso (ID)</label><input type="text" id="fieldResourceIdDisplay" readonly></div>
+      <div class="form-field"><label>Curador (nombre)</label><input type="text" id="fieldCuratorName" required></div>
+      <div class="form-field"><label>Fecha de curación</label><input type="date" id="fieldCuratedAt" required></div>
+      <div class="form-field"><label>Estado de revisión</label><select id="fieldReviewStatus"><option value="pending">Pendiente</option><option value="approved">Aprobado</option><option value="rejected">Rechazado</option><option value="needs_revision">Necesita revisión</option></select></div>
+    </div>
+    <div class="checkbox-row"><input type="checkbox" id="fieldMeetsStandard"><label for="fieldMeetsStandard">Cumple el estándar de curación (5 criterios del production research gates)</label></div>
+    <div class="checkbox-row"><input type="checkbox" id="fieldRightsVerified"><label for="fieldRightsVerified">Derechos verificados (link_only por defecto)</label></div>
+    <div class="form-field"><label>Permiso de incrustación</label><select id="fieldEmbedding"><option value="not_checked">No verificado</option><option value="granted">Concedido</option><option value="denied">Denegado</option><option value="not_applicable">No aplica</option></select></div>
+    <div class="form-field"><label>Nota del revisor (mínimo 10 caracteres)</label><textarea id="fieldReviewerNote" required></textarea></div>
+    <div class="form-actions"><button type="button" class="btn" onclick="closeDialog()">Cancelar</button><button type="submit" class="btn btn-primary">Guardar curación</button></div>
+  </form>
+</div>
+<script src="../assets/js/curation-admin.js"></script></body></html>

@@ -1,0 +1,122 @@
+# Checklist — NAIRA HANDCRAFT ATLAS
+
+Generado: 2026-12-13. Rama: main. Commit: 9ee4dba. Tests: 31 aprobados. CI verde en commits 2a53e9e y 285b02e.
+
+Fuentes consultadas: `AGENTS.md`, `README.md`, `docs/ROADMAP.md`, `docs/CRAFT_BATCH_PRODUCTION_STATUS.md`, `docs/CRAFT_BATCH_PRODUCTION_PLAN.md`, `docs/EDITORIAL_CHARTER.md`, `docs/PRODUCTION_RESEARCH_GATES.md`, `docs/PRODUCT_PIPELINE_STATUS.md`, `docs/WORKFLOWS_AND_GATES.md`, `tests/`.
+
+## 1. Tareas pendientes (gates abiertos / batches incompletos)
+
+### Fase 1 — MVP público
+- [ ] Certificación PWA en navegadores y dispositivos reales (browser/device PWA certification)
+- [x] Revisión de procedencia de imágenes (image provenance review) — completado: SVGs propios en lugar de Unsplash
+
+### Fase 2 — Biblioteca de investigación
+- [ ] Alcanzar 5 tutoriales individuales inspeccionados por disciplina (los 113 registros compartidos no son todos tutoriales prácticos)
+- [ ] Completar páginas de técnica individuales más allá de los anclajes de sección de disciplina
+
+### Fase 3 — Taller práctico
+- [ ] Añadir más diagramas de proceso originales y secuencias visuales accesibles en todas las disciplinas
+- [ ] Completar revisiones humana, técnica, de seguridad y de derechos
+- [ ] Registrar prototipos físicos y evidencia de prueba cuando esa fase esté autorizada (actualmente fuera de alcance: Batch 10 es solo documental/virtual)
+- [ ] Añadir filtros avanzados por material, tipo de proyecto y coste verificado
+
+### Fase 4 — Puente NAIRA Content Platform
+- [ ] Completar registros de fuentes aprobados, activos originales de proyecto, revisión de derechos y seguridad
+- [ ] Generar y corregir pruebas de PDFs comerciales ES/EN solo después de que el readiness pase
+- [ ] Empaquetar patrones originales, hojas de práctica y archivos complementarios
+
+### Fase 5 — Operaciones de investigación y entrega a agentes externos
+- [ ] Ejecutar revisión humana de navegador del flujo de candidatos de fuente en páginas representativas de Pinterest, YouTube y fabricantes
+- [ ] Continuar curación de tutoriales multidisciplinares y investigación de evidencia técnica
+
+### Batch por batch (estado restante según `docs/CRAFT_BATCH_PRODUCTION_STATUS.md`)
+- [x] Batch 00 Taxonomía: completa; mantener al expandir disciplinas
+- [ ] Batch 01 Investigación base: fortalecer fuentes primarias y cobertura de procesos en 12 disciplinas
+- [ ] Batch 02 Materiales: verificar productos exactos, propiedades técnicas y enlaces de fuente
+- [ ] Batch 03 Herramientas: añadir límites de uso, mantenimiento y referencias de fabricante fiables
+- [ ] Batch 04 Técnicas: continuar verificación de fuentes, variantes detalladas y modos de fallo específicos de disciplina (77 registros de técnica estructurados)
+- [ ] Batch 05 Diseños originales: añadir patrones específicos de proyecto y completar revisión de derechos/similitud (144 briefs conceptuales)
+- [ ] Batch 06 Tutoriales: curar 5 tutoriales individuales calificados por disciplina; verificar enlaces, idioma, calidad y derechos
+- [ ] Batch 07 Seguridad: cerrar evidencia de producto/tarea y gates de revisión cualificada donde sea necesario (8 disciplinas pendientes)
+- [ ] Batch 08 Proyectos: completar BOM respaldado por fuente, justificación de dimensiones y hojas de coste (36 briefs bilingües, sin construir ni probar)
+- [ ] Batch 09 Producción visual: mapear visuales a proyectos, mejorar cobertura visual y realizar revisión editorial humana (sistema visual, 12 láminas de disciplina, 20 diagramas de construcción)
+- [ ] Batch 10: completar revisiones de escritorio por proyecto (compatibilidad, dimensión, visual, coste); sin construcción física (18 registros de protocolo documental)
+- [ ] Batch 11: completar revisión de reclamos/fuente, seguridad, derechos, traducción y accesibilidad en todos los registros; obtener revisión experta donde se requiera
+- [ ] Batch 12: completar manuscritos respaldados por fuente, activos originales, gates de derechos/seguridad, costeado y QA de PDF (12 esquemas de producto bilingües; sin PDFs listos para venta)
+
+### Wirework — primer flagship (prioridad en `AGENTS.md`)
+- [ ] Investigar documentación de fabricante para aleaciones, calibre, temple y límites de herramientas de alambre
+- [ ] Curar recursos adicionales de instrucción en español e inspeccionar contenido de vídeo original
+- [ ] Expandir registros de técnica a los 10 temas del brief de producto premium
+- [ ] Prototipar y documentar el primer proyecto de práctica original; registrar medidas y fotografías reales
+- [ ] Crear diagramas originales y activos de proyecto; completar registro de derechos
+- [ ] Obtener revisión competente donde seguridad o cumplimiento de producto lo requiera
+- [ ] Reevaluar el manifiesto de producto y solo entonces generar ediciones PDF en español e inglés
+
+## 2. Bloqueado deliberadamente (no iniciar sin evidencia)
+
+- [ ] PDF comercial de la Guía de iniciación al alambrismo (bilingüe): bloqueado hasta pruebas físicas documentadas, fotografías de proyectos propios, revisión técnica y aprobación de derechos
+- [ ] Ninguna disciplina de alto riesgo (velas, jabones, perfumería, incienso, resinas) para publicación instruccional/comercial sin SDS/TDS exactos y revisión cualificada
+
+## 3. Ampliaciones a largo plazo (continuables en el tiempo)
+
+- [ ] Ampliar tutoriales individuales más allá del mínimo de 5 por disciplina
+- [ ] Añadir técnicas avanzadas y modos de fallo por disciplina
+- [ ] Ampliar biblioteca de diseños originales con nuevas familias visuales
+- [ ] Filtros avanzados: material, tipo de proyecto, coste verificado
+- [ ] Nuevos productos editoriales para NAIRA CONTENT PLATFORM más allá de los 12 esquemas
+- [ ] Indexación y búsqueda mejorada (favoritos guardados localmente solo tras diseño de privacidad y retención de datos)
+- [ ] Certificación PWA y prueba en dispositivos reales
+
+## 4. Validación obligatoria antes de cualquier PR/merge (`AGENTS.md`)
+
+- [x] `python -m pip install -r requirements-dev.txt`
+- [x] `python -m unittest discover -s tests -v` (31 tests aprobados)
+- [x] `python scripts/validate_content.py` (234 documentos validados)
+- [x] `python scripts/build_search_index.py` (data/search-index.json generado)
+- [x] `python scripts/build_wirework_page.py` (página generada correctamente)
+- [x] `python scripts/build_discipline_pages.py` (12 páginas generadas correctamente)
+- [x] `python scripts/build_product_pdf.py --check-readiness` (bloqueado correctamente — esperado hasta que pasen los gates editoriales)
+- [x] `python scripts/validate_content.py` incluye `data/curation-registry.json` (243 documentos validados en total)
+
+## 6. Investigación completada (candidatos, sin aprobación humana)
+
+- [x] 8 registros de materiales/tools nuevos creados (`research/unverified`, sin aprobar):
+  - cold-porcelain: fimoair-basic, das-clay
+  - candles: naturcera-soy-wax
+  - soap: jabonarium-naoh
+  - resins: resoltech-epoxy
+  - masks: worbla-finest-art
+  - textile: gutermann-coselotodo
+  - miniatures: fimo-polymer-clay
+- [x] `data/curation-registry.json` poblado con 60 candidatos de tutoriales (5 por disciplina, todos `pending`, sin aprobar)
+- [x] `schemas/curation-registry.schema.json` creado
+- [x] `admin/curation.html` + `assets/js/curation-admin.js` creados (interfaz de curador)
+
+## 7. Pendiente exclusivamente humano (no se puede fabricar evidencia)
+
+- Asignar curador real en `data/curation-registry.json` (campo `curator`)
+- Revisar y aprobar/rechazar los 60 candidatos de tutoriales en `admin/curation.html`
+- Completar gates SDS/TDS, experto, derechos y accesibilidad con nombres/fechas reales
+- Cuando los 5 gates de una disciplina pasen, `gate_status` pasa a `passed`
+- Solo entonces reevaluar PDF comercial de Wirework y productos NAIRA CONTENT PLATFORM
+
+
+### Problemas bloqueantes de interfaz
+- [x] `data/search-index.json` no existía → generado con `python scripts/build_search_index.py`; la búsqueda global ahora funciona
+- [x] `assets/css/styles.css` no tenía reglas para `category-grid`, `category-card`, `category-dialog`, `method-section`, `resources-section`, `resource-card`, `footer`, `empty-state`, etc. → estilos agregados
+- [x] `catalog.js` cargaba imágenes de Unsplash en caliente (hotlinked) → reemplazadas por SVGs propios de `assets/visual-system/discipline-plates/`
+- [x] Las páginas de disciplina generadas (`disciplines/<id>/`) son build artifacts por diseño (`AGENTS.md`: no se editan ni commitean a mano). Se generan con `build_discipline_pages.py`.
+
+### Mejoras de contenido y navegación
+- [ ] Completar los 5 tutoriales individuales calificados por disciplina (actualmente no se cumple; miniatures aún sin tutorial calificado en tranche 01).
+- [ ] Añadir páginas de técnica individuales más allá de los anclajes de sección de disciplina.
+- [ ] Revisar y completar filtros avanzados por material, tipo de proyecto y coste verificado.
+- [ ] Revisar accesibilidad: foco visible, alt text significativo, etiquetas de formulario, contraste.
+
+### Notas del operador
+
+- Trabajo actual: solo documental; no fabricación física, compras ni fotografía de prototipos (Batch 10 fuera de alcance hasta nueva decisión del propietario).
+- Nunca marcar material investigado como probado; las puertas de seguridad son release blockers.
+- Trabajar en rama `feat/<scope>`; no commitear directamente a main sin instrucción del propietario.
+- Nunca sobrescribir trabajo de otro agente sin confirmar `git status` y el registro de reservas.

@@ -1,0 +1,64 @@
+{
+  "id": "soap-jabonarium-naoh",
+  "record_type": "material",
+  "title": {
+    "es": "Sosa cáustica NaOH (Jabonarium)",
+    "en": "Caustic soda NaOH (Jabonarium)"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "high",
+  "languages": ["es", "en"],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "jabonarium-naoh",
+      "title": "Sosa cáustica para jabón - Comprar - Jabonarium Cosmética Natural",
+      "creator": "Jabonariumshop",
+      "url": "https://www.jabonariumshop.com/hidroxido-de-sodio",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "fqs-naoh",
+      "title": "Raw materials for handmade soap: lye, butters, oils | FQS",
+      "creator": "FarmaQuímicaSur (FQS)",
+      "url": "https://farmaquimicasur.com/en/soap-making-raw-materials-spain/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Hidróxido de sodio (sosa cáustica) para saponificación, INCI sodium hydroxide, CAS 1310-73-2. Producto corrosivo.",
+    "en": "Caustic soda for saponification, INCI sodium hydroxide, CAS 1310-73-2. Corrosive product."
+  },
+  "material_category": "alkali",
+  "content": {
+    "selection": {
+      "es": "Calcular dosis exacta por estequiometría (índice de saponificación, pureza, agua, sobreengrasado). Nunca aplicar directamente sobre piel.",
+      "en": "Calculate exact dose by stoichiometry (saponification index, purity, water, superfatting). Never apply directly to skin."
+    },
+    "storage": {
+      "es": "Envase hermético, lugar fresco y seco, fuera del alcance de niños.",
+      "en": "Airtight container, cool dry place, out of reach of children."
+    },
+    "safety": {
+      "es": "ALTO RIESGO. Requiere EPI (guantes, mascarilla, gafas), ventilación, control de calentamiento exotérmico y revisión cualificada bajo Reglamento Cosmético UE 1223/2009 y CPNP.",
+      "en": "HIGH RISK. Requires PPE (gloves, mask, goggles), ventilation, exothermic heat control and qualified review under EU Cosmetics Regulation 1223/2009 and CPNP."
+    }
+  }
+}

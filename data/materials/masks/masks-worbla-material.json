@@ -1,0 +1,64 @@
+{
+  "id": "masks-worbla-finest-art",
+  "record_type": "material",
+  "title": {
+    "es": "Worbla Finest Art (termoplástico)",
+    "en": "Worbla Finest Art (thermoplastic)"
+  },
+  "status": "draft",
+  "evidence_level": "researched",
+  "risk_level": "low",
+  "languages": ["es", "en"],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "formx-worbla",
+      "title": "Worbla Finest Art | FormX",
+      "creator": "FormX",
+      "url": "https://www.formx.es/p/product/worbla-finest-art/WorblaSheet1~2/",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    },
+    {
+      "id": "artipistilos-worbla",
+      "title": "Termoplásticos: Worbla, Fosshape, Wonderflex | Artipistilos",
+      "creator": "Artipistilos",
+      "url": "https://www.artipistilos.com/es/800-termoplasticos",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_applicable"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Lámina termoplástica que se ablanda a ~90 °C, autoadhesiva, reutilizable. Para máscaras, armaduras y accesorios de cosplay.",
+    "en": "Thermoplastic sheet softening at ~90 °C, self-adhesive, reusable. For masks, armour and cosplay accessories."
+  },
+  "material_category": "thermoplastic",
+  "content": {
+    "selection": {
+      "es": "Se activa con pistola de calor a ~90 °C. Las capas calientes se unen entre sí sin pegamento adicional. Los recortes se reaprovechan.",
+      "en": "Activated with heat gun at ~90 °C. Heated layers self-bond without additional glue. Offcuts are reusable."
+    },
+    "storage": {
+      "es": "Conservar en lugar seco y plano, lejos de fuentes de calor.",
+      "en": "Store flat and dry, away from heat sources."
+    },
+    "safety": {
+      "es": "Máscara decorativa, no uso facial médico. Verificar visión, respiración y ajuste. Peligro de quemaduras por pistola de calor.",
+      "en": "Decorative mask only, not for medical facial use. Verify vision, breathing and fit. Burn risk from heat gun."
+    }
+  }
+}
