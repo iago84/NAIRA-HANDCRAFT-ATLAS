@@ -218,7 +218,7 @@ def render_page(discipline: dict, materials: list[dict], tools: list[dict],
 <p class="eyebrow">DISCIPLINA / DISCIPLINE · {esc(discipline_id.upper())}</p>
 <h1 data-es="{esc(title_es)}" data-en="{esc(title_en)}">{esc(title_es)}</h1>
 <p data-es="Biblioteca de materiales, herramientas, técnicas, diseños y proyectos. El estado de cada ficha indica el nivel real de investigación." data-en="A library of materials, tools, techniques, designs and projects. Each record displays its actual research status.">Biblioteca de materiales, herramientas, técnicas, diseños y proyectos. El estado de cada ficha indica el nivel real de investigación.</p>
-<div class="page-actions"><a href="../../">← Volver al Atlas / Back to Atlas</a>{'<a href="../../wirework/">Biblioteca de alambrismo / Wirework library ↗</a>' if discipline_id == "wirework" else ""}</div>
+<div class="page-actions"><a href="../../">← Volver al Atlas / Back to Atlas</a>{'<a href="../../wirework/">Biblioteca de alambrismo / Wirework library ↗</a><a href="../../assets/diagrams/wirework/">Diagramas originales / Original diagrams ↗</a><a href="../../docs/WIREWORK_DEEP_DIVE.md">Dossier técnico / Technical dossier ↗</a>' if discipline_id == "wirework" else ""}</div>
 </section>
 <div class="page-content">
 <p class="notice">Las fichas en estado research/unverified son candidatas de investigación, no instrucciones verificadas. Los diseños son conceptos y los proyectos no están construidos ni probados. / Research/unverified records are research candidates, not verified instructions. Designs are concepts; projects are unbuilt and untested.</p>
