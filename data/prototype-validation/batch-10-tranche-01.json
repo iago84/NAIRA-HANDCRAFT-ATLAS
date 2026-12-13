@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0.0",
   "updated": "2026-12-13",
-  "title": "NAIRA HANDCRAFT ATLAS — Batch 10 prototype validation, Tranche 01",
-  "status": "protocols_prepared_not_built",
-  "disclaimer": "This dataset contains proposed workshop protocols only. No project in this tranche is represented as built, measured, tested, repeatable, safe-certified or commercially cleared. Proposed dimensions are planning targets, not observed measurements.",
+  "title": "NAIRA HANDCRAFT ATLAS — Batch 10 documentary and virtual validation, Tranche 01",
+  "status": "documentary_preparation_only",
+  "disclaimer": "This tranche is documentary and virtual only. No physical fabrication, purchase, workshop test or prototype photography is required or claimed. Existing diagrams are conceptual and are not proof of construction. Dimensions are proposals, costs are unpriced until supplier quotations are recorded, and technical compatibility remains subject to exact product documentation.",
   "scope": [
     "wirework",
     "cold-porcelain",
@@ -21,7 +21,7 @@
         "es": "Cadena de lazos de práctica",
         "en": "Practice loop chain"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -77,14 +77,51 @@
       ],
       "acceptance_criteria": "10 links with consistent loops, closed joins and no sharp ends.",
       "quality_checks": "Loop consistency, closed connections, sharp-end inspection.",
-      "repeatability_plan": "Make 10 links in one batch; measure each link and compare the first, fifth and tenth. Repeat a second 10-link batch only if the first is safe and consistent.",
       "safety_constraints": "Eye protection for cutting; control wire offcuts; inspect and smooth every end. Do not claim skin-contact suitability without material composition evidence.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make 10 links in one batch; measure each link and compare the first, fifth and tenth. Repeat a second 10-link batch only if the first is safe and consistent.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -94,7 +131,7 @@
         "es": "Colgante de marco sencillo",
         "en": "Framed pendant"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -150,14 +187,51 @@
       ],
       "acceptance_criteria": "Focal element retained, frame balanced, no sharp edges or loose connections.",
       "quality_checks": "Focal retention, edges, balance and connection integrity.",
-      "repeatability_plan": "Build one pendant, then repeat the frame only if the first has no sharp ends or loose focal element; compare frame dimensions and retention.",
       "safety_constraints": "Eye protection for cutting; control wire offcuts; inspect and smooth every end. Do not claim skin-contact suitability without material composition evidence.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Build one pendant, then repeat the frame only if the first has no sharp ends or loose focal element; compare frame dimensions and retention.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -167,7 +241,7 @@
         "es": "Pendientes de lazo simétrico",
         "en": "Symmetrical loop earrings"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -223,14 +297,51 @@
       ],
       "acceptance_criteria": "Pair is matched in length and weight; ear wires and connections are secure and smooth.",
       "quality_checks": "Pair symmetry, smooth contact surfaces, component declarations.",
-      "repeatability_plan": "Make a matched pair; measure both independently and compare height, mass and contact-point finish.",
       "safety_constraints": "Eye protection for cutting; control wire offcuts; inspect and smooth every end. Do not claim skin-contact suitability without material composition evidence.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make a matched pair; measure both independently and compare height, mass and contact-point finish.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -240,7 +351,7 @@
         "es": "Set de flores decorativas",
         "en": "Decorative flower set"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -296,14 +407,51 @@
       ],
       "acceptance_criteria": "Three fully dried flower forms with notes on cracking and deformation.",
       "quality_checks": "Brand-specific conditioning, shrinkage, drying, adhesion and varnish compatibility.",
-      "repeatability_plan": "Make the three specified sizes from the same product/lot; repeat one size to compare shrinkage and cracking.",
       "safety_constraints": "Use non-food tools; follow exact product label/SDS and drying instructions; avoid unapproved heat and food-contact claims.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make the three specified sizes from the same product/lot; repeat one size to compare shrinkage and cracking.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -313,7 +461,7 @@
         "es": "Miniatura botánica en maceta",
         "en": "Botanical miniature"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -369,14 +517,51 @@
       ],
       "acceptance_criteria": "Miniature remains attached and balanced after full drying; cracks and shrinkage recorded.",
       "quality_checks": "Weight, balance, cracks and attachment after full drying.",
-      "repeatability_plan": "Build one miniature; repeat one representative leaf/flower element to compare shape and drying behaviour.",
       "safety_constraints": "Use non-food tools; follow exact product label/SDS and drying instructions; avoid unapproved heat and food-contact claims.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Build one miniature; repeat one representative leaf/flower element to compare shape and drying behaviour.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -386,7 +571,7 @@
         "es": "Placa texturizada",
         "en": "Textured tile"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -442,14 +627,51 @@
       ],
       "acceptance_criteria": "Three samples show repeatable texture with limited warping and documented drying.",
       "quality_checks": "Thickness, warping, texture reproduction and finish adhesion.",
-      "repeatability_plan": "Make three texture samples; repeat one texture to assess whether the result can be reproduced.",
       "safety_constraints": "Use non-food tools; follow exact product label/SDS and drying instructions; avoid unapproved heat and food-contact claims.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make three texture samples; repeat one texture to assess whether the result can be reproduced.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -459,7 +681,7 @@
         "es": "Máscara decorativa de cartón",
         "en": "Cardboard mask"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -515,14 +737,51 @@
       ],
       "acceptance_criteria": "Stable wall display, smooth edges and documented materials.",
       "quality_checks": "Visibility, breathing clearance, fit, edges and strap attachment.",
-      "repeatability_plan": "Make one display piece; repeat one cardboard joint/layer on a scrap coupon before final assembly.",
       "safety_constraints": "Cut on a mat away from the body; follow adhesive/paint ventilation guidance. Display/costume prop only, never PPE; preserve vision and breathing clearance where relevant.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make one display piece; repeat one cardboard joint/layer on a scrap coupon before final assembly.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -532,7 +791,7 @@
         "es": "Máscara de papel maché",
         "en": "Paper-mâché mask"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -588,14 +847,51 @@
       ],
       "acceptance_criteria": "Fully dry shell releases cleanly from form, holds shape and has smooth display edges.",
       "quality_checks": "Drying, mould release, warping, ventilation and finish.",
-      "repeatability_plan": "Make one shell; repeat a small layered coupon using the same paper/paste and drying conditions.",
       "safety_constraints": "Cut on a mat away from the body; follow adhesive/paint ventilation guidance. Display/costume prop only, never PPE; preserve vision and breathing clearance where relevant.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make one shell; repeat a small layered coupon using the same paper/paste and drying conditions.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -605,7 +901,7 @@
         "es": "Máscara EVA de cosplay",
         "en": "EVA cosplay mask"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -661,14 +957,51 @@
       ],
       "acceptance_criteria": "Edges are smooth, assembly holds, eye openings and breathing clearance remain unobstructed.",
       "quality_checks": "Heat controls, fumes, vision, breathability, fit and edge finish.",
-      "repeatability_plan": "Make one cold-cut costume prop; repeat one adhesive joint on an offcut coupon before assembly.",
       "safety_constraints": "Cut on a mat away from the body; follow adhesive/paint ventilation guidance. Display/costume prop only, never PPE; preserve vision and breathing clearance where relevant.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make one cold-cut costume prop; repeat one adhesive joint on an offcut coupon before assembly.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -678,7 +1011,7 @@
         "es": "Organizador de cartón recuperado",
         "en": "Cardboard organiser"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -734,14 +1067,51 @@
       ],
       "acceptance_criteria": "Stable organiser for lightweight desk items with recorded dimensions.",
       "quality_checks": "Cleanliness, moisture, stability, sharp edges and adhesive compatibility.",
-      "repeatability_plan": "Make one organiser; repeat one divider joint on scrap cardboard and compare fit.",
       "safety_constraints": "Use clean, dry, known-origin materials; reject mouldy/contaminated feedstock. No breaking ceramic at home. Electrical lamp remains an unpowered mock-up in this tranche.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make one organiser; repeat one divider joint on scrap cardboard and compare fit.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -751,7 +1121,7 @@
         "es": "Mosaico con fragmentos cerámicos",
         "en": "Ceramic mosaic board"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -807,14 +1177,51 @@
       ],
       "acceptance_criteria": "Fragments are firmly bonded, edges are not exposed/sharp and substrate remains flat.",
       "quality_checks": "Sharp edges, dust, substrate strength, SDS and intended environment.",
-      "repeatability_plan": "Make one small sample board; repeat one bond on a spare pre-finished fragment and check edges after cure.",
       "safety_constraints": "Use clean, dry, known-origin materials; reject mouldy/contaminated feedstock. No breaking ceramic at home. Electrical lamp remains an unpowered mock-up in this tranche.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make one small sample board; repeat one bond on a spare pre-finished fragment and check edges after cure.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -824,7 +1231,7 @@
         "es": "Lámpara decorativa de reutilización",
         "en": "Upcycled lamp concept"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -880,14 +1287,51 @@
       ],
       "acceptance_criteria": "Housing is stable, wiring enclosed, kit remains within maker limits and no exposed conductor or overheating is observed.",
       "quality_checks": "Electrical safety, heat clearance, stability and fire risk.",
-      "repeatability_plan": "Make one unpowered mock-up; repeat only the housing geometry on a paper/cardboard template. No electrical repeatability test.",
       "safety_constraints": "Use clean, dry, known-origin materials; reject mouldy/contaminated feedstock. No breaking ceramic at home. Electrical lamp remains an unpowered mock-up in this tranche.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make one unpowered mock-up; repeat only the housing geometry on a paper/cardboard template. No electrical repeatability test.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -897,7 +1341,7 @@
         "es": "Muestrario de puntadas",
         "en": "Stitch sampler"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -953,14 +1397,51 @@
       ],
       "acceptance_criteria": "Labelled sampler with neat, repeatable stitches.",
       "quality_checks": "Stitch consistency, fabric/thread match and needle handling.",
-      "repeatability_plan": "Complete the 4 × 4 sampler; repeat at least five examples of each selected stitch and compare spacing/tension.",
       "safety_constraints": "Needle and scissor control; safe lighting. If using a machine, follow its manual and disconnect power before changing the needle. Iron only per fabric label.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Complete the 4 × 4 sampler; repeat at least five examples of each selected stitch and compare spacing/tension.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -970,7 +1451,7 @@
         "es": "Bolsa reutilizable sencilla",
         "en": "Reusable tote"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -1026,14 +1507,51 @@
       ],
       "acceptance_criteria": "Handles and seams are secure; bag dimensions and any wash-test observations recorded.",
       "quality_checks": "Seam strength, handle attachment, dimensions, wash and colour transfer.",
-      "repeatability_plan": "Make one tote; repeat the handle attachment on a fabric coupon before sewing the final bag.",
       "safety_constraints": "Needle and scissor control; safe lighting. If using a machine, follow its manual and disconnect power before changing the needle. Iron only per fabric label.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make one tote; repeat the handle attachment on a fabric coupon before sewing the final bag.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -1043,7 +1561,7 @@
         "es": "Panel de macramé decorativo",
         "en": "Macramé panel"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -1099,14 +1617,51 @@
       ],
       "acceptance_criteria": "Knot pattern is consistent, panel hangs level and cord length/material are documented.",
       "quality_checks": "Knot consistency, fibre shedding, load and hanging attachment.",
-      "repeatability_plan": "Make one panel; repeat a 100 mm section of the selected knot sequence and compare spacing.",
       "safety_constraints": "Needle and scissor control; safe lighting. If using a machine, follow its manual and disconnect power before changing the needle. Iron only per fabric label.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make one panel; repeat a 100 mm section of the selected knot sequence and compare spacing.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -1116,7 +1671,7 @@
         "es": "Diorama de escena sencilla",
         "en": "Simple scene diorama"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -1172,14 +1727,51 @@
       ],
       "acceptance_criteria": "Stable display scene with scale and material notes.",
       "quality_checks": "Scale, adhesive/paint ventilation, dust and sharp tools.",
-      "repeatability_plan": "Make one diorama; repeat one terrain/adhesive test on a spare base coupon.",
       "safety_constraints": "Use hand-brush paints only in this tranche; follow labels/SDS and ventilation, avoid dust/aerosols, manage blades and small parts. LED scene remains unpowered mock-up.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make one diorama; repeat one terrain/adhesive test on a spare base coupon.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -1189,7 +1781,7 @@
         "es": "Figura imprimada y pintada",
         "en": "Primed and painted miniature"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -1245,14 +1837,51 @@
       ],
       "acceptance_criteria": "Coverage is even, details remain visible and product/lot information recorded.",
       "quality_checks": "Surface prep, primer compatibility, paint handling and small-parts risk.",
-      "repeatability_plan": "Paint one figure; repeat one paint-layer sequence on a spare test piece or concealed base area if compatible.",
       "safety_constraints": "Use hand-brush paints only in this tranche; follow labels/SDS and ventilation, avoid dust/aerosols, manage blades and small parts. LED scene remains unpowered mock-up.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Paint one figure; repeat one paint-layer sequence on a spare test piece or concealed base area if compatible.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     },
     {
@@ -1262,7 +1891,7 @@
         "es": "Escena con iluminación LED de baja tensión",
         "en": "Low-voltage LED scene"
       },
-      "protocol_status": "planned_not_built",
+      "protocol_status": "documentary_review_prepared_not_built",
       "material_selection": {
         "status": "pending_exact_selection",
         "exact_products": [],
@@ -1318,15 +1947,64 @@
       ],
       "acceptance_criteria": "LEDs operate within kit specifications, wiring is secured and no abnormal heating occurs during supervised use.",
       "quality_checks": "Kit voltage/current limits; strain relief; heat and battery access.",
-      "repeatability_plan": "Make one unpowered scene mock-up; repeat the kit-space layout on a paper template. No electrical testing.",
       "safety_constraints": "Use hand-brush paints only in this tranche; follow labels/SDS and ventilation, avoid dust/aerosols, manage blades and small parts. LED scene remains unpowered mock-up.",
       "evidence_state": {
-        "physical_build": "not_started",
-        "photos": "not_provided",
-        "measurements": "not_taken",
-        "repeatability": "not_tested",
+        "documentary_structure": "checked",
+        "material_compatibility": "pending",
+        "visual_review": "pending",
+        "cost_estimate": "not_priced",
+        "physical_build": "not_requested_in_current_phase",
+        "photos": "not_required_in_current_phase",
+        "measurements": "proposed_only",
+        "repeatability": "not_requested_in_current_phase",
         "commercial_clearance": "not_cleared"
+      },
+      "future_optional_repeatability": "Make one unpowered scene mock-up; repeat the kit-space layout on a paper template. No electrical testing.",
+      "documentary_review": {
+        "structural_completeness": "checked_complete",
+        "bilingual_steps": "5_es_5_en_present",
+        "material_compatibility": "pending_exact_products_and_current_supplier_documents",
+        "dimensions": "planning_proposal_only; requires source or design rationale before product release",
+        "visual_assets": {
+          "status": "discipline_level_concept_assets_available_project_mapping_pending",
+          "repository_paths": "assets/visual-system/discipline-plates/ and assets/visual-system/construction-diagrams/",
+          "human_visual_review": "not_performed",
+          "technical_drawing_status": "conceptual_not_to_scale_unless_explicitly_dimensioned"
+        },
+        "cost_estimate": {
+          "status": "not_priced",
+          "currency": "EUR",
+          "line_items": [],
+          "method": "Record exact supplier, SKU, pack size, quantity used, observed unit price, VAT status, shipping allocation and quotation date. Calculate material subtotal from recorded inputs; do not infer current market prices.",
+          "exclusions": [
+            "labour",
+            "overheads",
+            "packaging",
+            "platform fees",
+            "taxes",
+            "shipping unless separately recorded"
+          ]
+        },
+        "open_questions": [
+          "Select exact materials and document compatibility for the intended use.",
+          "Justify proposed dimensions against the selected design, source or product constraints.",
+          "Map the appropriate existing conceptual visual to this exact project and complete human visual review.",
+          "Populate cost line items from dated supplier evidence.",
+          "Complete rights, safety and commercial review before any product release."
+        ]
       }
     }
-  ]
+  ],
+  "execution_mode": "documentary_virtual_only",
+  "physical_fabrication": "out_of_scope_for_current_phase",
+  "review_summary": {
+    "structural_completeness": "checked_against_existing_project_briefs",
+    "bilingual_steps": "18 of 18 projects contain five Spanish and five English steps",
+    "materials_compatibility": "pending_exact_product_and_supplier_documentation",
+    "dimensions": "proposal_only_not_engineering_or_tested_tolerances",
+    "visual_validation": "conceptual_visuals_exist_at_discipline_level; project_level_mapping_and_human_visual_review_pending",
+    "cost_estimation": "cost_template_prepared; no supplier prices or quotes asserted",
+    "physical_testing": "not_requested_in_current_phase",
+    "commercial_clearance": "not_granted"
+  }
 }
