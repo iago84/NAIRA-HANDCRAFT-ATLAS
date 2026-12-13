@@ -115,6 +115,15 @@ class DisciplinePageTests(unittest.TestCase):
             self.assertIn("not_cleared", html)
             self.assertIn("not priced", html.lower())
 
+    def test_real_atlas_generates_all_twelve_pages(self):
+        root = Path(__file__).resolve().parents[1]
+        outputs = build_pages(root)
+        self.assertEqual(len(outputs), 12)
+        for discipline in DISCIPLINES:
+            page = root / "disciplines" / discipline / "index.html"
+            self.assertTrue(page.exists(), discipline)
+            self.assertIn("NAIRA HANDCRAFT ATLAS", page.read_text(encoding="utf-8"))
+
     def test_empty_disciplines_still_get_valid_pages(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
