@@ -97,7 +97,7 @@ def record_card(record: dict, fallback_kind: str) -> str:
         '</div>'
     )
     return (
-        '<article class="card">'
+        f'<article class="card" id="{esc(record.get("id", ""))}">'
         f'{title}{summary}{meta}{"".join(details)}'
         f'{safe_sources(record.get("sources", []))}'
         '</article>'
@@ -111,7 +111,7 @@ def resource_card(resource: dict) -> str:
         else esc(resource.get("title", "Untitled resource"))
     )
     return (
-        '<article class="card resource">'
+        f'<article class="card resource" id="{esc(resource.get("id", ""))}">'
         f'<h3>{link}</h3>'
         f'<div class="meta"><span>{esc(resource.get("resource_type", "reference"))}</span>'
         f'<span>{esc(resource.get("language", "unknown"))}</span>'
@@ -123,7 +123,7 @@ def resource_card(resource: dict) -> str:
 
 def design_card(record: dict) -> str:
     return (
-        '<article class="card concept">'
+        f'<article class="card concept" id="{esc(record.get("id", ""))}">'
         f'{dual(record.get("title", {}), "h3")}'
         f'<div class="meta"><span>Familia / Family: {esc(record.get("family", ""))}</span>'
         f'<span>Estado / Status: concept</span><span>Evidencia / Evidence: concept_only</span></div>'
@@ -145,7 +145,7 @@ def project_card(project: dict) -> str:
             f'<li><span data-es="{esc(es)}" data-en="{esc(en)}">{esc(es)}</span></li>'
         )
     return (
-        '<article class="card project">'
+        f'<article class="card project" id="{esc(project.get("id", ""))}">'
         f'{dual(project.get("title", {}), "h3")}'
         f'<div class="meta"><span>Estado / Status: {esc(project.get("status", "idea"))}</span>'
         f'<span>Evidencia / Evidence: {esc(project.get("evidence_level", "unverified"))}</span>'
@@ -163,11 +163,11 @@ def project_card(project: dict) -> str:
         + '</article>'
     )
 
-def section(title: str, cards: list[str]) -> str:
+def section(title: str, cards: list[str], section_id: str = "") -> str:
     body = "".join(cards) if cards else (
         '<p class="empty">Todavía no hay registros en esta sección. / No records in this section yet.</p>'
     )
-    return f'<section class="section"><h2>{title}</h2><div class="grid">{body}</div></section>'
+    return f'<section class="section" id="{esc(section_id)}"><h2>{title}</h2><div class="grid">{body}</div></section>'
 
 def render_page(discipline: dict, materials: list[dict], tools: list[dict],
                 techniques: list[dict], designs: list[dict], projects: list[dict],
@@ -222,12 +222,12 @@ def render_page(discipline: dict, materials: list[dict], tools: list[dict],
 </section>
 <div class="page-content">
 <p class="notice">Las fichas en estado research/unverified son candidatas de investigación, no instrucciones verificadas. Los diseños son conceptos y los proyectos no están construidos ni probados. / Research/unverified records are research candidates, not verified instructions. Designs are concepts; projects are unbuilt and untested.</p>
-{section("Materiales / Materials", [record_card(x, "material") for x in materials])}
-{section("Herramientas / Tools", [record_card(x, "tool") for x in tools])}
-{section("Técnicas / Techniques", [record_card(x, "technique") for x in techniques])}
-{section("Tutoriales y fuentes / Tutorials and references", [resource_card(x) for x in resources])}
-{section("Diseños originales / Original designs", [design_card(x) for x in designs])}
-{section("Proyectos / Projects", [project_card(x) for x in projects])}
+{section("Materiales / Materials", [record_card(x, "material") for x in materials], "materials")}
+{section("Herramientas / Tools", [record_card(x, "tool") for x in tools], "tools")}
+{section("Técnicas / Techniques", [record_card(x, "technique") for x in techniques], "techniques")}
+{section("Tutoriales y fuentes / Tutorials and references", [resource_card(x) for x in resources], "resources")}
+{section("Diseños originales / Original designs", [design_card(x) for x in designs], "designs")}
+{section("Proyectos / Projects", [project_card(x) for x in projects], "projects")}
 </div>
 </main>
 <footer class="site-footer"><p>© 2026 NAIRA STUDIO · OPEN KNOWLEDGE, RESPECTFUL CRAFT</p></footer>
