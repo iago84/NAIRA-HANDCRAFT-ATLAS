@@ -43,3 +43,8 @@ Use three evidence depths:
 - **Specialist:** exact product documents, relevant regulation and competent review where chemical, combustion, cosmetic, electrical or other elevated-risk activity requires it.
 
 Do not require PDF archiving or SHA-256 for ordinary external tutorial links. Preserve original supplier documents and traceability where they materially affect safety, regulatory compliance or product claims. Never claim a project is tested, safe for all uses or commercially approved unless the relevant checks have actually been completed. Keep high-risk projects bounded to non-skin-contact, non-combustion or display-only learning activities until specialist review is complete.
+
+
+## Batch 09 — visual production clarification — 2026-12-13
+
+Batch 09 establishes the visual system and reusable assets described in docs/VISUAL_PRODUCTION_SYSTEM.md. The plan's older batch numbering is retained for historical continuity; the current execution log uses Batch 09 for visual production following the 36 project briefs. The first tranche covers all 12 discipline visual directions and one editable template plus one wirework schematic. Remaining discipline-specific plates and reviewed diagrams continue in later tranches.
