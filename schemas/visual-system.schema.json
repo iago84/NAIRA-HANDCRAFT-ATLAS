@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NAIRA Visual System Aggregate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "updated",
+    "status",
+    "evidence_level",
+    "disciplines",
+    "global_rules"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "const": "design_direction"
+    },
+    "evidence_level": {
+      "const": "concept_only"
+    },
+    "disciplines": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "discipline_id",
+          "accent_name",
+          "accent_hex",
+          "motif",
+          "visual_status",
+          "not_a_safety_or_quality_claim"
+        ],
+        "properties": {
+          "discipline_id": {
+            "type": "string"
+          },
+          "accent_name": {
+            "type": "string",
+            "minLength": 2
+          },
+          "accent_hex": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "motif": {
+            "type": "string",
+            "minLength": 5
+          },
+          "visual_status": {
+            "const": "concept_direction"
+          },
+          "not_a_safety_or_quality_claim": {
+            "const": true
+          }
+        }
+      }
+    },
+    "global_rules": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "string",
+        "minLength": 10
+      }
+    }
+  }
+}
