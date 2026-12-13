@@ -79,3 +79,8 @@ Evidence labels are states, not decorative ratings. Only use a state supported b
 
 ## Current limitations
 This tranche establishes the system and first examples only. It does not complete the visual library for all 36 projects, does not include physical prototype photographs, and does not close technical, safety, rights or commercial release gates.
+
+
+## Tranche 02 discipline plates
+
+The first project of each discipline now has an editable SVG concept plate under assets/visual-system/discipline-plates/. A static gallery is available at assets/visual-system/discipline-plates/index.html. These plates are concept/documentary visuals, not prototype photography, tested procedures or commercial approvals. See docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_02.md for the discipline-by-discipline limitations.
