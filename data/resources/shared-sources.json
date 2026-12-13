@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-13",
-  "version": 2,
+  "version": 3,
   "rights_default": "link_only",
   "records": [
     {
@@ -1813,6 +1813,118 @@
       },
       "relevance": "Product-specific source reviewed for Batch 07 evidence extraction.",
       "limitations": "Wick chart is a starting point only; supplier advises burn testing because wax, diameter, fragrance, dye and additives change wick performance."
+    },
+    {
+      "id": "stephenson-crystal-st-sds-v12-2025",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "CRYSTAL ST SDS Version 12, 24/07/2025, Article WCR0089",
+      "creator": "Stephenson",
+      "url": "https://stephenson.lon1.cdn.digitaloceanspaces.com/CRYSTAL-ST-%28EN%29---SDS-V12.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product document or current supplier documentation route reviewed for Batch 07.",
+      "limitations": "Latest located supplier SDS. Identifies cosmetic/personal-care use and states mixture not classified dangerous; UK supplier emergency contacts. Confirm EU-market applicability and exact supplied article/batch."
+    },
+    {
+      "id": "naturcera-technical-documentation-portal-2026",
+      "discipline_scope": [
+        "candles",
+        "perfumery"
+      ],
+      "title": "Naturcera technical documentation portal: product TDS/SDS, fragrance IFRA/allergen files",
+      "creator": "Naturcera",
+      "url": "https://naturcera.com/pages/documentacion-tecnica",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product document or current supplier documentation route reviewed for Batch 07.",
+      "limitations": "Portal lists product-specific wax TDS/SDS and fragrance SDS/IFRA/allergen PDFs; binary files and revision dates still need extraction and archival."
+    },
+    {
+      "id": "kerax-kerasoy-container-tds-v5-2020",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "KeraSoy Container TDS Version 5.0, revised 26/08/2020",
+      "creator": "Kerax",
+      "url": "https://kitlumanari.ro/wp-content/uploads/2025/09/KeraSoy4130_TDS.pdf",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product document or current supplier documentation route reviewed for Batch 07.",
+      "limitations": "Supplier-origin Kerax PDF mirrored by reseller. Prepared 28/02/2017, revised 26/08/2020, v5.0. Obtain canonical current copy from Kerax/distributor before use."
+    },
+    {
+      "id": "ifra-52nd-amendment-status-2026",
+      "discipline_scope": [
+        "perfumery",
+        "candles",
+        "soap",
+        "incense"
+      ],
+      "title": "IFRA 52nd Amendment status and end-of-consultation update",
+      "creator": "IFRA",
+      "url": "https://ifrafragrance.org/latest-updates/ifra-news/ifra-publishes-end-of-consultation-letter-for-the-52nd-amendment-to-the-ifra-standards",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product document or current supplier documentation route reviewed for Batch 07.",
+      "limitations": "As of 13/12/2026, final 52nd Amendment notification expected January 2027; consultation completed, not yet final notified. Recheck before any future certificate/use limits."
+    },
+    {
+      "id": "candlescience-wick-guide-current",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "CandleScience wick selection guide and testing information",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/wick-guide/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product document or current supplier documentation route reviewed for Batch 07.",
+      "limitations": "Recommendations are starting estimates, not validation; supplier explicitly requires burn tests before sale."
+    },
+    {
+      "id": "candlescience-container-burn-test",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "How to conduct a basic candle burn test",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/how-to-conduct-a-burn-test/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Exact product document or current supplier documentation route reviewed for Batch 07.",
+      "limitations": "Educational test protocol from supplier; not EN conformity assessment or third-party certification."
     }
   ]
 }
