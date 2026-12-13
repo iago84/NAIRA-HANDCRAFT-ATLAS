@@ -793,6 +793,186 @@
       },
       "relevance": "Manufacturer product page describes a water-based matte glue/sealer/finish and its stated surface uses. Manufacturer-hosted SDS is dated 2022-06-02 and identifies the Matte product family and multiple SKUs.",
       "limitations": "SDS is US-format and dated 2022; confirm whether it applies to the exact SKU and whether an EU/Spanish CLP SDS exists. Manufacturer states original Matte is not waterproof and full cure is approximately 28 days; conditions vary with thickness and humidity."
+    },
+    {
+      "id": "beadaholique-simple-loop-tutorial",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "How to Create a Simple Wire Loop",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/blogs/techniques-guides/how-to-create-a-simple-wire-loop",
+      "resource_type": "tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Step-by-step written and video-supported simple loop tutorial with photographs and tool sequence.",
+      "limitations": "Specific to basic beading wire-loop work; does not establish suitability of every wire alloy, gauge or temper.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "beadaholique-wrapped-loop-tutorial",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "How to Make a Wrapped Wire Loop",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/blogs/techniques-guides/how-to-make-a-wrapped-wire-loop",
+      "resource_type": "tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Written steps and visual/video support for a wrapped loop, including trimming and tucking the tail.",
+      "limitations": "Wire and tool examples are specific; inspect sharp ends and work-hardening during practice.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "beadaholique-jump-rings-video-library",
+      "discipline_scope": [
+        "wirework"
+      ],
+      "title": "Essential Jewelry Making Videos",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/collections/essential-jewelry-making-videos",
+      "resource_type": "tutorial_collection",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Curated collection includes opening/closing jump rings and simple/wrapped wire-loop videos.",
+      "limitations": "Collection page is a discovery index, not five individually counted tutorials; select and review each lesson separately.",
+      "curation_status": "discovery_only"
+    },
+    {
+      "id": "candlescience-beginner-candle-tutorial",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "How To Make A Candle",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/how-to-make-a-candle/",
+      "resource_type": "tutorial",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Beginner step-by-step container candle tutorial with a named wax, vessel, wick and small-batch workflow.",
+      "limitations": "US supplier-specific materials and process; not proof of safe wick/vessel/fragrance pairing or EU CLP compliance. Finished candles need burn testing.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "candlescience-candle-video-guides",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Candle Making Videos",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/candle-making-videos/",
+      "resource_type": "tutorial_collection",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Video guides include soy candles, wax melts and wick selection.",
+      "limitations": "Collection page is a discovery index; each video must be individually reviewed and product-specific safety evidence added.",
+      "curation_status": "discovery_only"
+    },
+    {
+      "id": "west-system-epoxy-basics",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Epoxy Basics",
+      "creator": "WEST SYSTEM",
+      "url": "https://www.westsystem.com/eu/instruction/epoxy-basics/",
+      "resource_type": "tutorial_collection",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer instruction series covering dispensing, mixing, surface preparation, bonding, coating and cleanup for WEST SYSTEM products.",
+      "limitations": "Marine epoxy system; do not transfer ratios, cure times or PPE to unrelated craft resins. Exact regional SDS/TDS required.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "west-system-epoxy-tutorials",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Epoxy Tutorials",
+      "creator": "WEST SYSTEM",
+      "url": "https://www.westsystem.com/eu/tutorials/",
+      "resource_type": "tutorial_collection",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Step-by-step manufacturer tutorials for surface preparation, epoxy application and fibreglass reinforcement.",
+      "limitations": "Focused on WEST SYSTEM marine applications, not jewellery casting or decorative resin moulding.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "poisoncontrol-soapmaking-guide",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Is it safe to make soap at home?",
+      "creator": "Poison Control",
+      "url": "https://www.poison.org/articles/is-it-safe-to-make-soap",
+      "resource_type": "safety_guide",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Explains caustic lye hazards and identifies pre-made melt-and-pour bases as a lower-risk alternative for home crafts.",
+      "limitations": "US consumer-health guidance, not a validated recipe or EU cosmetics compliance guide; cold-process work requires exact SDS and competent controls.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "ifra-spanish-standards-videos",
+      "discipline_scope": [
+        "perfumery"
+      ],
+      "title": "IFRA guidance and standards video resources",
+      "creator": "International Fragrance Association",
+      "url": "https://ifrafragrance.org/es/ayuda-y-consultas/preguntas-frecuentes-y-consultas",
+      "resource_type": "educational_resource",
+      "language": "es",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish-language FAQ points to IFRA short video series and current standards resources.",
+      "limitations": "Educational and regulatory orientation, not a perfume formulation tutorial or cosmetic safety assessment.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "hse-sewing-machine-safety-guide",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Sewing machines: machinery safety",
+      "creator": "UK Health and Safety Executive",
+      "url": "https://www.hse.gov.uk/textiles/machinery/sewing-machines.htm",
+      "resource_type": "safety_guide",
+      "language": "en",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Practical guidance on guarding, needle hazards, lighting, maintenance and safe isolation.",
+      "limitations": "Workplace machinery safety guidance, not a beginner sewing lesson; adapt to exact machine manual and task risk assessment.",
+      "curation_status": "candidate_reviewed"
     }
   ]
 }
