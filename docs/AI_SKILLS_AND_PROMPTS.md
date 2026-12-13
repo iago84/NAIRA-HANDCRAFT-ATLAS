@@ -56,3 +56,8 @@ Required output: [schema/template]
 Follow docs/EDITORIAL_CHARTER.md, docs/CONTENT_MODEL.md and docs/WORKFLOWS_AND_GATES.md.
 Do not invent evidence. Separate confirmed facts, interpretations, estimates and unknowns.
 Return validation status and human review actions.
+
+
+## External discovery and metadata extraction
+
+Use `research/README.md` and `research/SEARCH_STRATEGIES.md` for platform-specific discovery. The optional helper `scripts/research/extract_source_metadata.py` extracts metadata only from public pages and YouTube oEmbed, respects robots.txt, rejects non-public URLs and emits candidate-only JSON. It never imports records automatically. Human inspection of the original tutorial, creator attribution, language, steps, safety omissions, link status and rights is mandatory before curation. Pinterest search pages and boards are discovery paths, not qualifying tutorials. See `schemas/source-candidate.schema.json`.
