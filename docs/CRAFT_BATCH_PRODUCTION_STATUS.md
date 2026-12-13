@@ -162,3 +162,8 @@ GitHub Actions run #84 (`49096667721`) on commit `285b02e27113eecbb2b51ad8d7deda
 ## Batch 10 — documentary and virtual validation, Tranche 01 — 2026-12-13
 
 **Operating decision:** physical fabrication, workshop testing, purchasing and prototype photography are out of scope in the current phase. The 18 protocols have been reframed as documentary/virtual review records. Their existing bilingual steps and core fields were checked for structural completeness (18/18 have five ES and five EN steps, materials, tools, acceptance criteria and safety notes). Exact product compatibility, dimension rationale, project-level visual matching, human visual review and supplier-based costs remain pending. Costs are not invented; the dataset now contains a dated-quote worksheet method. No physical testing, repeatability or commercial clearance is claimed. See `docs/BATCH_10_PROTOTYPE_VALIDATION_TRANCHE_01.md` and `data/prototype-validation/batch-10-tranche-01.json`.
+
+
+## Cross-discipline public pages — first tranche
+
+A generator now builds one bilingual static page for each of the twelve disciplines from canonical JSON records. The pages expose material, tool, technique, original design and project sections with evidence/status/risk labels and HTTPS-only source links. Homepage discipline dialogs link to the corresponding full page. This is a public navigation/content foundation; it does not mean all twelve libraries meet the final research, tutorial, review or commercial-release targets. The generated `disciplines/` directory is a build artifact, not a source of truth.
