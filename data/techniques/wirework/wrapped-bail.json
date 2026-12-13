@@ -1,0 +1,93 @@
+{
+  "id": "wirework-wrapped-bail",
+  "record_type": "technique",
+  "title": {
+    "es": "Asa decorativa envuelta",
+    "en": "Decorative wire-wrapped bail"
+  },
+  "status": "research",
+  "evidence_level": "researched",
+  "risk_level": "medium",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "beadaholique-wire-wrapped-bail",
+      "title": "How to Create a Wire Wrapped Bail",
+      "creator": "Beadaholique",
+      "url": "https://beadaholique.com/products/how-to-create-a-wire-wrapped-bail",
+      "resource_type": "video",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Construcción de una anilla superior decorativa mediante lazos y vueltas de alambre para colgar un colgante.",
+    "en": "A decorative upper loop built from wire loops and wraps to suspend a pendant."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar el alcance y las limitaciones de la técnica.",
+      "en": "Identify the technique's scope and limitations."
+    },
+    {
+      "es": "Reconocer qué documentación falta antes de convertirla en una guía publicable.",
+      "en": "Recognise which evidence is missing before turning it into a publishable guide."
+    }
+  ],
+  "content": {
+    "scope": {
+      "es": "Técnica de unión y suspensión decorativa basada en un tutorial concreto; no establece una resistencia de carga universal.",
+      "en": "A decorative suspension and connection technique based on one tutorial; it does not establish a universal load rating."
+    },
+    "prerequisites": {
+      "es": "Revisar la ficha del material y las herramientas exactas antes de redactar instrucciones de ejecución.",
+      "en": "Review the exact material and tool documentation before writing execution instructions."
+    },
+    "application": {
+      "es": "Útil para colgantes y piezas focales; las dimensiones y el calibre dependen del componente y del alambre exactos.",
+      "en": "Useful for pendants and focal pieces; dimensions and gauge depend on the exact component and wire."
+    },
+    "steps": [
+      {
+        "es": "Identifica la pieza que se va a suspender y comprueba que dispone de un punto de paso compatible.",
+        "en": "Identify the focal piece and confirm it has a compatible attachment point."
+      },
+      {
+        "es": "Selecciona alambre con composición, diámetro y dureza documentados para el diseño previsto.",
+        "en": "Select wire with documented composition, diameter and temper for the intended design."
+      },
+      {
+        "es": "Planifica el recorrido del alambre y la posición de las vueltas antes de formar la pieza.",
+        "en": "Plan the wire path and wrap positions before forming the piece."
+      },
+      {
+        "es": "Consulta el tutorial para la secuencia de lazos apilados y vueltas de cierre; no extrapoles su calibre a otros diseños.",
+        "en": "Use the tutorial for the sequence of stacked loops and closing wraps; do not generalise its gauge to other designs."
+      },
+      {
+        "es": "Define una inspección de simetría, extremos, uniones y compatibilidad del componente de suspensión.",
+        "en": "Define an inspection for symmetry, ends, joins and compatibility of the suspension component."
+      }
+    ],
+    "safety": {
+      "es": "Protección ocular al cortar; controlar los extremos; verificar la composición antes de cualquier contacto cutáneo. No hay prueba de carga ni validación física.",
+      "en": "Wear eye protection when cutting and control offcuts; verify composition before skin contact. No load test or physical validation is claimed."
+    },
+    "editorial_boundary": {
+      "es": "Contenido investigado y documental. No se afirma prueba física, revisión experta ni autorización comercial.",
+      "en": "Researched documentary content. No physical test, expert review or commercial clearance is claimed."
+    }
+  }
+}
