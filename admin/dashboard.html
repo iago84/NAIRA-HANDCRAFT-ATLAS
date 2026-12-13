@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NAIRA Atlas — Admin Curación</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/css/styles.css"><style>
+:root{--ink:#17251f;--muted:#66736b;--cream:#f4f1e9;--paper:#fbfaf6;--line:#deded3;--orange:#ca6d43;--green:#2e7d32;--red:#c62828;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 var(--sans)}
+.login{height:100vh;display:flex;align-items:center;justify-content:center;background:var(--ink);color:#f7f3ea}
+.login-card{background:#fbfaf6;color:var(--ink);padding:40px;border-radius:12px;width:min(420px,90vw);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.login-card h1{font:500 28px/1.15 var(--serif);margin:0 0 8px}
+.login-card p{font-size:12px;color:var(--muted);margin:0 0 24px}
+.login-form{display:flex;flex-direction:column;gap:14px}
+.login-form label{font:600 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.login-form input{padding:10px 12px;border:1px solid var(--line);background:#fff;border-radius:6px;font:14px var(--sans)}
+.btn{border:1px solid var(--line);background:#fff;padding:8px 14px;font:600 11px var(--sans);cursor:pointer;border-radius:6px}
+.btn:hover{color:var(--orange);border-color:var(--orange)}
+.btn-primary{background:var(--orange);color:#fff;border-color:var(--orange)}
+.btn-primary:hover{opacity:.9}
+.btn-danger{color:var(--red);border-color:var(--red)}
+.btn-danger:hover{background:var(--red);color:#fff}
+.btn-success{color:var(--green);border-color:var(--green)}
+.btn-success:hover{background:var(--green);color:#fff}
+.app{display:none}
+.admin-header{border-bottom:1px solid var(--line);background:var(--paper);padding:14px 6%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:20}
+.admin-brand{display:flex;align-items:center;gap:12px;font:600 13px var(--sans);letter-spacing:.13em}
+.admin-brand b{display:block;font-size:9px;letter-spacing:.2em;color:var(--muted);font-weight:500}
+.admin-actions{display:flex;gap:10px}
+main{padding:24px 6%;max-width:1600px;margin:0 auto}
+.admin-eyebrow{text-transform:uppercase;font-size:9px;letter-spacing:.23em;font-weight:700;color:var(--orange);margin:0 0 8px}
+.admin-title{font:500 30px/1.15 var(--serif);letter-spacing:-.03em;margin:0 0 6px}
+.admin-sub{font-size:13px;color:var(--muted);margin:0 0 24px}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 24px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px}
+.kpi .kpi-label{font:600 9px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.kpi .kpi-value{font:600 24px/1.2 var(--serif);color:var(--ink)}
+.kpi .kpi-value.bad{color:var(--red)}.kpi .kpi-value.ok{color:var(--green)}.kpi .kpi-value.warn{color:#b26a00}
+.status-pill{display:inline-block;font:600 8px var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border-radius:4px}
+.status-open{background:#f7f5ef;color:#66574c}
+.status-blocked{background:#fbeeee;color:var(--red)}
+.status-passed{background:#eef5ee;color:var(--green)}
+.status-pending{background:#fff4e6;color:#b26a00}
+.discipline-card{border:1px solid var(--line);background:#fff;border-radius:8px;margin:0 0 16px;overflow:hidden;display:flex;flex-direction:column}
+.discipline-header{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--line);background:#f4f1e9}
+.discipline-title{font:600 15px/1.3 var(--serif);margin:0}
+.discipline-meta{display:flex;gap:8px;font-size:10px}
+.discipline-body{padding:12px 18px 16px}
+.tutorial-list{display:grid;gap:8px}
+.tutorial-row{display:grid;grid-template-columns:46px 1fr 150px 130px 110px 90px;gap:8px;align-items:center;border:1px solid var(--line);background:#fff;padding:10px 14px;border-radius:6px;font-size:12px}
+.tutorial-thumb{width:46px;height:46px;border-radius:4px;background:#deded3;display:flex;align-items:center;justify-content:center;font:600 9px var(--sans);color:var(--muted);overflow:hidden}
+.tutorial-info .tutorial-title{font:600 12px/1.3 var(--sans);margin:0 0 2px}
+.tutorial-info .tutorial-meta{font-size:10px;color:var(--muted)}
+.tutorial-url{font-size:9px;color:var(--orange);word-break:break-all}
+.preview-card{border:1px solid var(--line);background:#fff;border-radius:8px;padding:16px;margin-top:12px;display:none}
+.preview-card h3{font:600 16px/1.3 var(--serif);margin:0 0 8px}
+.preview-meta{display:flex;gap:12px;font-size:11px;color:var(--muted);margin-bottom:10px}
+.preview-body{font-size:13px;line-height:1.6;color:var(--ink);margin-bottom:12px}
+.preview-actions{display:flex;gap:8px}
+.gate-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:14px}
+.gate-card{border:1px solid var(--line);background:#fff;border-radius:8px;padding:12px}
+.gate-card .gate-label{font:600 9px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.gate-card .gate-value{font:13px var(--sans);margin:0 0 6px}
+.gate-actions{display:flex;gap:6px}
+.overlay{position:fixed;inset:0;background:rgba(23,37,31,.55);display:none;align-items:center;justify-content:center;z-index:100;padding:24px}
+.dialog{background:#fff;border:1px solid var(--line);border-radius:10px;width:min(700px,94vw);max-height:90vh;overflow:auto;display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:101;padding:24px}
+.dialog-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.dialog-title{font:600 18px/1.25 var(--serif);margin:0}
+.dialog-close{background:none;border:none;font:600 20px var(--sans);color:var(--muted);cursor:pointer}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-field{display:flex;flex-direction:column;gap:6px}
+.form-field label{font:600 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.form-field input,.form-field select,.form-field textarea{padding:8px 10px;border:1px solid var(--line);background:#fff;font:12px var(--sans);border-radius:4px}
+.form-field textarea{min-height:70px;resize:vertical}
+.checkbox-row{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:12px}
+.checkbox-row input{width:16px;height:16px}
+.form-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}
+.toast{position:fixed;bottom:24px;right:24px;background:var(--ink);color:#fff;padding:12px 18px;border-radius:6px;font:12px var(--sans);display:none;z-index:200}
+.note{font-size:11px;color:var(--muted);font-style:italic}
+.empty-state{text-align:center;padding:40px;color:var(--muted)}
+@media(max-width=900px){.tutorial-row{grid-template-columns:46px 1fr 120px 100px;gap:6px;font-size:11px;padding:8px 10px}.tutorial-url{display:none}}
+</style></head><body>
+
+<!-- Login -->
+<div class="login" id="loginScreen">
+  <div class="login-card">
+    <h1>NAIRA <b>HANDCRAFT ATLAS</b></h1>
+    <p>Panel de curación editorial — acceso restringido a curadores autorizados.</p>
+    <div class="login-form">
+      <label>Contraseña de administración</label>
+      <input type="password" id="adminPassword" placeholder="········">
+      <div class="note">Introduce la contraseña maestra configurada.</div>
+      <button class="btn btn-primary" onclick="login()">Acceder</button>
+    </div>
+    <div id="loginError" style="color:var(--red);font-size:12px;margin-top:10px;display:none">Contraseña incorrecta.</div>
+  </div>
+</div>
+
+<!-- App -->
+<div class="app" id="appScreen">
+  <header class="admin-header">
+    <div class="admin-brand"><span class="brand-mark">N</span><span>NAIRA <b>HANDCRAFT ATLAS</b></span></div>
+    <div class="admin-actions">
+      <span id="curatorBadge" style="font:600 11px var(--sans);color:var(--muted);background:#f4f1e9;padding:6px 10px;border-radius:4px">Curador: —</span>
+      <button class="btn" onclick="exportRegistry()">Exportar JSON</button>
+      <button class="btn btn-danger" onclick="logout()">Cerrar sesión</button>
+    </div>
+  </header>
+  <main>
+    <p class="admin-eyebrow">Dashboard de curación y gates de release</p>
+    <h1 class="admin-title">Revisar, aprobar o rechazar tutoriales</h1>
+    <p class="admin-sub">Ninguna aprobación es válida sin evidencia humana real. Revisa cada tutorial antes de marcarlo como aprobado.</p>
+    <div class="kpi-row" id="kpiRow"></div>
+    <div id="disciplinesContainer"></div>
+  </main>
+  <footer style="padding:24px 6%;border-top:1px solid var(--line);color:var(--muted);font-size:11px;text-align:center">NAIRA Studio · Admin Curación · Solo uso editorial interno</footer>
+
+  <div class="overlay" id="overlay"></div>
+  <div class="dialog" id="previewDialog">
+    <div class="dialog-header"><h2 class="dialog-title" id="previewTitle">Vista previa</h2><button class="dialog-close" id="previewClose">×</button></div>
+    <div id="previewContent"></div>
+  </div>
+  <div class="dialog" id="curationDialog">
+    <div class="dialog-header"><h2 class="dialog-title" id="curationTitle">Aprobar / Rechazar</h2><button class="dialog-close" id="curationClose">×</button></div>
+    <form id="curationForm">
+      <input type="hidden" id="fieldDiscipline">
+      <input type="hidden" id="fieldResourceId">
+      <div class="form-field"><label>Recurso</label><input type="text" id="fieldResourceLabel" readonly></div>
+      <div class="form-field"><label>Curador (nombre real)</label><input type="text" id="fieldCuratorName" required></div>
+      <div class="form-field"><label>Fecha</label><input type="date" id="fieldCuratedAt" required></div>
+      <div class="form-field"><label>Decisión</label><select id="fieldReviewStatus"><option value="approved">Aprobar</option><option value="rejected">Rechazar</option><option value="needs_revision">Necesita revisión</option></select></div>
+      <div class="checkbox-row"><input type="checkbox" id="fieldMeetsStandard"><label for="fieldMeetsStandard">Cumple estándar de curación (5 criterios production research gates)</label></div>
+      <div class="checkbox-row"><input type="checkbox" id="fieldRightsVerified"><label for="fieldRightsVerified">Derechos verificados (link_only por defecto)</label></div>
+      <div class="form-field"><label>Permiso incrustación</label><select id="fieldEmbedding"><option value="not_checked">No verificado</option><option value="granted">Concedido</option><option value="denied">Denegado</option><option value="not_applicable">No aplica</option></select></div>
+      <div class="form-field"><label>Nota del revisor (mínimo 10 caracteres)</label><textarea id="fieldReviewerNote" required></textarea></div>
+      <div class="form-actions"><button type="button" class="btn" onclick="closeCurationDialog()">Cancelar</button><button type="submit" class="btn btn-primary" id="curationSubmitBtn">Guardar decisión</button></div>
+    </form>
+  </div>
+  <div class="dialog" id="gateDialog">
+    <div class="dialog-header"><h2 class="dialog-title" id="gateTitle">Gates de disciplina</h2><button class="dialog-close" id="gateClose">×</button></div>
+    <div id="gateContent"></div>
+    <div class="form-actions" style="margin-top:16px"><button type="button" class="btn" onclick="closeGateDialog()">Cancelar</button><button type="button" class="btn btn-primary" onclick="saveGates()">Guardar gates</button></div>
+  </div>
+  <div class="toast" id="toast"></div>
+</div>
+
+<script>
+const ADMIN_PASSWORD_HASH = "5e884898da28047151d0e52f8d85c210"; // sha256 de "password" (solo ejemplo, cámbialo)
+const REGISTRY_URL="data/curation-registry.json";
+const SOURCES_URL="data/resources/shared-sources.json";
+let registry=null, sourcesById={}, sourcesByDiscipline={};
+let currentUser=null;
+const DISCIPLINES=["wirework","cold-porcelain","masks","candles","soap","perfumery","incense","recycling","textile","resins","miniatures","decor"];
+const DISCIPLINE_LABELS={es:{wirework:"Alambrismo", "cold-porcelain":"Porcelana fría",masks:"Máscaras",candles:"Velas",soap:"Jabonería",perfumery:"Perfumería",incense:"Incienso",recycling:"Reciclaje",textile:"Textil",resins:"Resinas",miniatures:"Miniaturas",decor:"Decoración"}};
+const highRisk=new Set(["candles","soap","perfumery","incense","resins"]);
+
+function sha256(str){const buf=new TextEncoder().encode(str);return crypto.subtle.digest("SHA-256",buf).then(h=>{const a=Array.from(new Uint8Array(h));return a.map(b=>b.toString(16).padStart(2,"0")).join("");});}
+
+async function login(){
+ const pw=el("adminPassword").value;if(!pw)return;
+ const hash=await sha256(pw);
+ if(hash===ADMIN_PASSWORD_HASH){currentUser="curador";el("loginScreen").style.display="none";el("appScreen").style.display="block";load();}
+ else{el("loginError").style.display="block";}
+}
+function logout(){currentUser=null;el("appScreen").style.display="none";el("loginScreen").style.display="block";el("adminPassword").value="";el("loginError").style.display="none";location.reload();}
+const el=id=>document.getElementById(id);
+
+async function load(){
+ try{
+  const reg=await fetch(REGISTRY_URL).then(r=>r.json());registry=reg;
+  const src=await fetch(SOURCES_URL).then(r=>r.json());
+  for(const rec of src.records||[]){sourcesById[rec.id]=rec;for(const d of rec.discipline_scope||[]){if(!sourcesByDiscipline[d])sourcesByDiscipline[d]=[];sourcesByDiscipline[d].push(rec);}}
+  el("curatorBadge").textContent="Curador: "+registry.curator;
+  renderKpis();render();
+ }catch(e){document.body.innerHTML=`<div style="padding:40px;color:var(--red);font-family:sans-serif">Error cargando registro: ${e.message}</div>`;}
+}
+
+function statusPill(status){const map={open:{label:"Abierto",cls:"status-open"},blocked:{label:"Bloqueado",cls:"status-blocked"},passed:{label:"Aprobado",cls:"status-passed"}};const m=map[status]||map.open;return `<span class="status-pill ${m.cls}">${m.label}</span>`;}
+function decisionPill(s){const m={pending:{label:"Pendiente",cls:"status-pending"},approved:{label:"Aprobado",cls:"status-passed"},rejected:{label:"Rechazado",cls:"status-blocked"},needs_revision:{label:"Revisar",cls:"status-blocked"}};const x=m[s]||m.pending;return `<span class="status-pill ${x.cls}">${x.label}</span>`;}
+
+function renderKpis(){
+ const totalDisciplines=registry.disciplines.length;
+ let totalCurated=0,totalTarget=0,passed=0,blocked=0;
+ for(const d of registry.disciplines){totalCurated+=d.tutorials_curated;totalTarget+=d.tutorial_target;if(d.gate_status==="passed")passed++;else blocked++;}
+ const kpis=[{label:"Disciplinas",value:totalDisciplines},{label:"Tutoriales curados",value:totalCurated+"/"+totalTarget},{label:"Gates aprobados",value:passed+"/"+totalDisciplines,cls:passed===totalDisciplines?"ok":"bad"},{label:"Gates bloqueados",value:blocked,cls:blocked>0?"bad":"ok"}];
+ const html=kpis.map(k=>`<div class="kpi"><span class="kpi-label">${k.label}</span><span class="kpi-value ${k.cls||''}">${k.value}</span></div>`).join("");
+ el("kpiRow").innerHTML=html;
+}
+
+function render(){
+ const container=el("disciplinesContainer");container.innerHTML="";
+ for(const d of registry.disciplines){
+  const pct=Math.round((d.tutorials_curated/d.tutorial_target)*100);
+  const isHighRisk=highRisk.has(d.discipline);
+  const label=DISCIPLINE_LABELS.es[d.discipline]||d.discipline;
+  const card=document.createElement("article");card.className="discipline-card";
+  card.innerHTML=`
+   <div class="discipline-header">
+    <div><div class="discipline-title">${label} ${isHighRisk?'<span style="font-weight:500;font-size:11px;color:var(--red);margin-left:8px">ALTO RIESGO</span>'":""}</div><div class="discipline-meta">${statusPill(d.gate_status)} · ${d.tutorials_curated}/${d.tutorial_target} tutoriales</div></div>
+    <div style="display:flex;gap:8px"><button class="btn btn-primary" onclick="openGates('${d.discipline}')">Gates</button><button class="btn" onclick="exportDiscipline('${d.discipline}')">Exportar</button></div>
+   </div>
+   <div class="discipline-body">
+    <div style="background:#f4f1e9;border-radius:6px;height:8px;width:${pct}%"></div>
+    <div class="tutorial-list">
+     ${d.tutorials.length?d.tutorials.map(t=>renderTutorialRow(d.discipline,t)).join(""):`<div class="empty-state" style="padding:16px">Sin candidatos aún. Añade uno con "Nuevo tutorial".</div>`}
+    </div>
+    <div style="margin-top:12px;display:flex;gap:8px"><button class="btn btn-primary" onclick="openCurationDialog('${d.discipline}','')">+ Nuevo tutorial</button></div>
+   </div>
+   <div style="padding:10px 18px 14px;font-size:11px;color:var(--muted);border-top:1px solid var(--line)">${d.notes||"Sin notas"}</div>
+  `;
+  container.appendChild(card);
+ }
+}
+
+function renderTutorialRow(discipline,t){
+ const src=sourcesById[t.resource_id]||{title:t.resource_id,creator:"—",url:"",resource_type:"",language:""};
+ const thumbLetter=src.title?src.title[0].toUpperCase():"?";
+ return `<div class="tutorial-row">
+  <div class="tutorial-thumb">${thumbLetter}</div>
+  <div class="tutorial-info"><div class="tutorial-title" title="${esc(src.title)}">${esc(src.title)}</div><div class="tutorial-meta">${esc(src.creator)} · ${esc(src.resource_type)} · ${esc(src.language)}</div></div>
+  <div class="tutorial-url">${src.url?esc(src.url):"—"}</div>
+  <div>${decisionPill(t.review_status)}</div>
+  <div>${t.meets_curation_standard?"Estándar OK":"Estándar pendiente"}</div>
+  <div style="display:flex;gap:4px"><button class="btn btn-success" style="padding:4px 8px;font-size:10px" onclick="previewTutorial('${discipline}','${t.resource_id}')">Ver</button><button class="btn btn-primary" style="padding:4px 8px;font-size:10px" onclick="openCurationDialog('${discipline}','${t.resource_id}')">Decidir</button></div>
+ </div>`;
+}
+
+function previewTutorial(discipline,resourceId){
+ const src=sourcesById[resourceId];const t=registry.disciplines.find(x=>x.discipline===discipline).tutorials.find(x=>x.resource_id===resourceId);
+ const content=`
+  <div class="preview-meta"><span><b>Disciplina:</b> ${discipline}</span><span><b>Tipo:</b> ${src.resource_type}</span><span><b>Idioma:</b> ${src.language}</span><span><b>Revisado:</b> ${src.reviewed_at||"—"}</span></div>
+  <div class="preview-body"><b>Título:</b> ${esc(src.title)}<br><b>Creador:</b> ${esc(src.creator)}<br><b>Relevancia:</b> ${esc(src.relevance||"—")}<br><b>Limitaciones:</b> ${esc(src.limitations||"—")}</div>
+  <div style="margin-top:10px"><b>URL fuente:</b> <a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.url)}</a></div>
+  <div style="margin-top:10px"><b>Derechos:</b> ${JSON.stringify(src.rights||{})}<br><b>Embebido:</b> ${src.rights&&src.rights.embedding||"—"}</div>
+  <div style="margin-top:12px;font-size:11px;color:var(--muted)"><b>Nota del curador:</b> ${esc(t.reviewer_note||"Sin nota")}</div>
+ `;
+ el("previewContent").innerHTML=content;el("previewTitle").textContent=src.title;el("overlay").style.display="flex";el("previewDialog").style.display="block";
+}
+
+function openCurationDialog(discipline,resourceId){
+ const d=registry.disciplines.find(x=>x.discipline===discipline);
+ const t=resourceId?d.tutorials.find(x=>x.resource_id===resourceId):null;
+ const src=sourcesById[resourceId]||{title:"(nuevo)",creator:"",url:""};
+ el("fieldDiscipline").value=discipline;el("fieldResourceId").value=resourceId;el("fieldResourceLabel").value=src.title;
+ el("curationTitle").textContent=resourceId?`Decisión — ${src.title}`:"Nuevo tutorial — "+discipline;
+ el("fieldCuratorName").value=registry.curator||"";el("fieldCuratedAt").value=new Date().toISOString().slice(0,10);
+ el("fieldReviewStatus").value=t?t.review_status:"pending";el("fieldMeetsStandard").checked=t?t.meets_curation_standard:false;el("fieldRightsVerified").checked=t?t.rights_verified:false;el("fieldEmbedding").value=t?t.embedding_permission:"not_checked";el("fieldReviewerNote").value=t?t.reviewer_note:"";
+ el("overlay").style.display="flex";el("curationDialog").style.display="block";
+ el("curationForm").onsubmit=saveCuration;
+}
+
+function saveCuration(e){
+ e.preventDefault();
+ const discipline=el("fieldDiscipline").value;const resourceId=el("fieldResourceId").value;
+ const note=el("fieldReviewerNote").value.trim();if(note.length<10){alert("La nota del revisor debe tener al menos 10 caracteres");return;}
+ const entry={resource_id:resourceId,curator_name:el("fieldCuratorName").value,curated_at:el("fieldCuratedAt").value,review_status:el("fieldReviewStatus").value,meets_curation_standard:el("fieldMeetsStandard").checked,rights_verified:el("fieldRightsVerified").checked,embedding_permission:el("fieldEmbedding").value,reviewer_note:note};
+ const d=registry.disciplines.find(x=>x.discipline===discipline);
+ const idx=d.tutorials.findIndex(x=>x.resource_id===resourceId);if(idx>=0)d.tutorials[idx]=entry;else d.tutorials.push(entry);
+ d.tutorials_curated=d.tutorials.filter(x=>x.meets_curation_standard).length;
+ d.gate_status=(d.tutorials_curated>=d.tutorial_target && d.sds_tds_review.gate_passed && d.expert_review.gate_passed && d.rights_review.gate_passed && d.accessibility_review.gate_passed)?"passed":"blocked";
+ closeCurationDialog();render();renderKpis();showToast("Decisión guardada");
+}
+
+function openGates(discipline){
+ const d=registry.disciplines.find(x=>x.discipline===discipline);
+ el("gateTitle").textContent="Gates — "+discipline;
+ const html=`
+ <div class="gate-grid">
+  <div class="gate-card"><div class="gate-label">SDS/TDS — estado</div><div class="gate-value">${d.sds_tds_review.status}</div><div class="gate-label">Revisor</div><input type="text" id="gSdsReviewer" value="${esc(d.sds_tds_review.reviewer||"")}"><div class="gate-label">Fecha</div><input type="date" id="gSdsDate" value="${esc(d.sds_tds_review.reviewed_at||"")}"><div class="gate-label">SKUs (coma)</div><input type="text" id="gSdsSkus" style="width:100%" value="${esc(d.sds_tds_review.product_skus.join(", "))}"><div class="gate-label">Documentos (coma)</div><input type="text" id="gSdsDocs" style="width:100%" value="${esc(d.sds_tds_review.documents_found.join(", "))}"><div class="checkbox-row"><input type="checkbox" id="gSdsPassed"${d.sds_tds_review.gate_passed?" checked":""}> Gate SDS/TDS aprobado</div></div>
+  <div class="gate-card"><div class="gate-label">Experto — estado</div><div class="gate-value">${d.expert_review.status}</div><div class="gate-label">Revisor</div><input type="text" id="gExpertReviewer" value="${esc(d.expert_review.reviewer||"")}"><div class="gate-label">Alcance</div><input type="text" id="gExpertScope" style="width:100%" value="${esc(d.expert_review.review_scope||"")}"><div class="gate-label">Fecha</div><input type="date" id="gExpertDate" value="${esc(d.expert_review.reviewed_at||"")}"><div class="checkbox-row"><input type="checkbox" id="gExpertPassed"${d.expert_review.gate_passed?" checked":""}> Gate experto aprobado</div></div>
+  <div class="gate-card"><div class="gate-label">Derechos — estado</div><div class="gate-value">${d.rights_review.status}</div><div class="gate-label">Revisor</div><input type="text" id="gRightsReviewer" value="${esc(d.rights_review.reviewer||"")}"><div class="gate-label">Fecha</div><input type="date" id="gRightsDate" value="${esc(d.rights_review.reviewed_at||"")}"><div class="gate-label">Activos (coma)</div><input type="text" id="gRightsAssets" style="width:100%" value="${esc(d.rights_review.assets_cleared.join(", "))}"><div class="checkbox-row"><input type="checkbox" id="gRightsPassed"${d.rights_review.gate_passed?" checked":""}> Gate derechos aprobado</div></div>
+  <div class="gate-card"><div class="gate-label">Accesibilidad — estado</div><div class="gate-value">${d.accessibility_review.status}</div><div class="gate-label">Revisor</div><input type="text" id="gA11yReviewer" value="${esc(d.accessibility_review.reviewer||"")}"><div class="gate-label">Fecha</div><input type="date" id="gA11yDate" value="${esc(d.accessibility_review.reviewed_at||"")}"><div class="gate-label">Nivel WCAG</div><select id="gA11yLevel"><option value="not_assessed">No evaluado</option><option value="A">A</option><option value="AA">AA</option><option value="AAA">AAA</option></select><div class="checkbox-row"><input type="checkbox" id="gA11yPassed"${d.accessibility_review.gate_passed?" checked":""}> Gate accesibilidad aprobado</div></div>
+ </div>
+ <div style="margin-top:14px"><div class="gate-label">Notas</div><textarea id="gNotes" style="width:100%;padding:8px;border:1px solid var(--line);border-radius:4px">${d.notes||""}</textarea></div>
+ `;
+ el("gateContent").innerHTML=html;el("gA11yLevel").value=d.accessibility_review.wcag_level;el("overlay").style.display="flex";el("gateDialog").style.display="block";
+}
+
+function saveGates(){
+ const discipline=el("gateTitle").textContent.replace("Gates — ","");const d=registry.disciplines.find(x=>x.discipline===discipline);
+ const skus=el("gSdsSkus").value.split(",").map(s=>s.trim()).filter(Boolean);const docs=el("gSdsDocs").value.split(",").map(s=>s.trim()).filter(Boolean);const assets=el("gRightsAssets").value.split(",").map(s=>s.trim()).filter(Boolean);
+ // simplified: read statuses from inputs - reuse existing status unless changed
+ d.sds_tds_review.reviewer=el("gSdsReviewer").value;d.sds_tds_review.reviewed_at=el("gSdsDate").value;d.sds_tds_review.product_skus=skus;d.sds_tds_review.documents_found=docs;d.sds_tds_review.gate_passed=el("gSdsPassed").checked;
+ d.expert_review.reviewer=el("gExpertReviewer").value;d.expert_review.review_scope=el("gExpertScope").value;d.expert_review.reviewed_at=el("gExpertDate").value;d.expert_review.gate_passed=el("gExpertPassed").checked;
+ d.rights_review.reviewer=el("gRightsReviewer").value;d.rights_review.reviewed_at=el("gRightsDate").value;d.rights_review.assets_cleared=assets;d.rights_review.gate_passed=el("gRightsPassed").checked;
+ d.accessibility_review.reviewer=el("gA11yReviewer").value;d.accessibility_review.reviewed_at=el("gA11yDate").value;d.accessibility_review.wcag_level=el("gA11yLevel").value;d.accessibility_review.gate_passed=el("gA11yPassed").checked;
+ d.notes=el("gNotes").value;
+ d.gate_status=(d.tutorials_curated>=d.tutorial_target && d.sds_tds_review.gate_passed && d.expert_review.gate_passed && d.rights_review.gate_passed && d.accessibility_review.gate_passed)?"passed":"blocked";
+ closeGateDialog();render();renderKpis();showToast("Gates guardados");
+}
+
+function closeCurationDialog(){el("overlay").style.display="none";el("curationDialog").style.display="none";}
+function closeGateDialog(){el("overlay").style.display="none";el("gateDialog").style.display="none";}
+el("previewClose").onclick=()=>{el("overlay").style.display="none";el("previewDialog").style.display="none";};
+el("curationClose").onclick=closeCurationDialog;el("gateClose").onclick=closeGateDialog;
+el("overlay").onclick=e=>{if(e.target===el("overlay")){el("overlay").style.display="none";el("previewDialog").style.display="none";el("curationDialog").style.display="none";el("gateDialog").style.display="none";}};
+
+function exportRegistry(){registry.generated_at=new Date().toISOString().slice(0,10);const blob=new Blob([JSON.stringify(registry,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="curation-registry.json";a.click();URL.revokeObjectURL(url);showToast("JSON exportado");}
+function exportDiscipline(discipline){const d=registry.disciplines.find(x=>x.discipline===discipline);const blob=new Blob([JSON.stringify(d,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=`curation-${discipline}.json`;a.click();URL.revokeObjectURL(url);}
+
+function showToast(msg){const t=el("toast");t.textContent=msg;t.style.display="block";setTimeout(()=>t.style.display="none",2500);}
+function esc(s){return String(s??="").replace(/[&<>"']/g,c=>({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+
+load();
+</script></body></html>
