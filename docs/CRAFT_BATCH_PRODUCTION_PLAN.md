@@ -58,3 +58,8 @@ The construction-diagram tranche adds eight editable SVG assets and a gallery, c
 ## Batch 09 — Tranche 04 completion note
 
 The visual library now includes a first project-view plate for each of the 12 disciplines, alongside the initial anatomy and low-risk sequence diagrams. Treat these as conceptual, not-to-scale design plates; do not imply physical validation. High-risk disciplines remain documentary-only. The aggregate JSON validation contract has been repaired with dedicated schemas and tests; verify GitHub Actions before claiming CI-green. See `docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_04.md`.
+
+
+## Batch 10 — prototype validation, Tranche 01
+
+The first practical tranche covers 18 protocols across six lower-risk disciplines: wirework, cold porcelain, masks, recycling, textile and miniatures. Use `data/prototype-validation/batch-10-tranche-01.json` as the operational register and `docs/BATCH_10_PROTOTYPE_VALIDATION_TRANCHE_01.md` as the field guide. Select exact products and record their references before building. Proposed dimensions are starting targets only; measure the real object. Capture original process/result photos, deviations, incidents and acceptance checks. Repeat a representative operation or second sample where the protocol calls for it. Never upgrade evidence to tested without a real build and documented observations. Electrical concepts in this tranche remain unpowered mock-ups; high-risk disciplines remain outside physical prototyping until their product-specific safety gates are met.
