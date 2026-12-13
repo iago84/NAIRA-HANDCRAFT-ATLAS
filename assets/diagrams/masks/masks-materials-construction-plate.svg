@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Mask construction &amp; materials plate</title><desc id="desc">Original educational diagram showing mask-making materials, thermoplastics, and safety considerations for decorative and costume masks.</desc>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="70" y="82" font-family="Georgia,serif" font-size="42" fill="#17251f">MÁSCARAS: MATERIALES Y CONSTRUCCIÓN</text>
+<text x="72" y="120" font-family="Arial,sans-serif" font-size="18" fill="#68736a">NAIRA HANDCRAFT ATLAS · PLATILLO DE INVESTIGACIÓN ORIGINAL · LISTA CONCEPTUAL</text>
+<g fill="#fff" stroke="#d7d8ce" stroke-width="2">
+<rect x="70" y="175" width="320" height="170" rx="18"/>
+<rect x="440" y="175" width="320" height="170" rx="18"/>
+<rect x="810" y="175" width="320" height="170" rx="18"/>
+<rect x="70" y="390" width="320" height="170" rx="18"/>
+<rect x="440" y="390" width="320" height="170" rx="18"/>
+<rect x="810" y="390" width="320" height="170" rx="18"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#17251f">
+<g font-size="25" font-weight="bold">
+<text x="100" y="225">01 · TERMOPLÁSTICOS</text>
+<text x="470" y="225">02 · PAPEL MACHÉ</text>
+<text x="840" y="225">03 · FORMA BASE</text>
+<text x="100" y="440">04 · ACABADO</text>
+<text x="470" y="440">05 · AJUSTE</text>
+<text x="840" y="440">06 · SEGURIDAD</text>
+</g>
+<g font-size="19" fill="#58645b">
+<text x="100" y="270">Worbla, EVA foam, Fosshape.</text>
+<text x="100" y="300">Activar con calor ~90 °C.</text>
+<text x="470" y="270">Capas, soporte, secado.</text>
+<text x="470" y="300">Refuerzo y pintura.</text>
+<text x="840" y="270">Molde, escaneo, escultura.</text>
+<text x="840" y="300">Molde de desmolde.</text>
+<text x="100" y="485">Pintura, veladura, pátina.</text>
+<text x="100" y="515">Sellado y barnizado.</text>
+<text x="470" y="485">Ojos, respiración, sujeción.</text>
+<text x="470" y="515">Probar uso prolongado.</text>
+<text x="840" y="485">Pistola de calor = quemaduras.</text>
+<text x="840" y="300">Ventilación al pintar.</text>
+</g></g>
+<rect x="70" y="615" width="1060" height="82" rx="14" fill="#17251f"/>
+<text x="100" y="665" font-family="Arial,sans-serif" font-size="22" fill="#fff">Rule: decorative mask only — not for medical use. Verify vision, breathing and fit. Burn risk from heat gun.</text>
+</svg>

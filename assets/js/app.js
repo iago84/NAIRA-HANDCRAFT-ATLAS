@@ -84,24 +84,39 @@ dict.en.types.resource="Resource";
 
 const DISCIPLINES=Object.keys(dict.es.disciplines);
 const RESOURCE_DATA_URL="data/resources/shared-sources.json";
-let lang="es", resources=[], searchRecords=[];
+const MATERIALS_BASE_URL="data/materials";
+const PROJECTS_DATA_URL="data/projects/cross-discipline-proposals.json";
+let lang="es", resources=[], searchRecords=[], materialsByCategory={}, disciplinesWithVerifiedCost=new Set();
 const el=id=>document.getElementById(id);
 const esc=value=>String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
 const safeUrl=value=>{try{const u=new URL(value);return u.protocol==="https:"?u.href:null;}catch{return null;}};
 const text=(key)=>dict[lang][key]||key;
 const normalise=value=>String(value||"").toLocaleLowerCase(lang).normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 function renderDisciplines(){
- const q=normalise(el("searchInput").value.trim()),level=el("difficultyFilter").value;
- const items=NAIRA_CATALOG.filter(c=>{
-  const corpus=normalise([c.title[lang],c.description[lang],...c.techniques.flatMap(t=>[t[lang],t["desc_"+lang]])].join(" "));
-  return corpus.includes(q)&&(level==="all"||c.techniques.some(t=>t.level===level));
- });
- el("categoryGrid").innerHTML=items.map(c=>{
-  const count=level==="all"?c.techniques.length:c.techniques.filter(t=>t.level===level).length;
-  return '<button class="category-card" type="button" data-id="'+esc(c.id)+'"><div class="category-image" style="background-image:url('+JSON.stringify(c.image)+')"><span class="category-number">'+esc(c.number)+' / 12</span></div><div class="category-info"><h3>'+esc(c.title[lang])+'</h3><p>'+esc(c.description[lang])+'</p><div class="card-meta"><span>'+count+(lang==="es"?" técnicas":" techniques")+'</span><span>↗</span></div></div></button>';
- }).join("");
- el("emptyState").hidden=items.length>0;
- el("categoryGrid").querySelectorAll("[data-id]").forEach(b=>b.addEventListener("click",()=>openCategory(b.dataset.id)));
+  const q=normalise(el("searchInput").value.trim()),level=el("difficultyFilter").value;
+  const material=el("materialFilter").value;
+  const cost=el("costFilter").value;
+  const items=NAIRA_CATALOG.filter(c=>{
+    const corpus=normalise([c.title[lang],c.description[lang],...c.techniques.flatMap(t=>[t[lang],t["desc_"+lang]])].join(" "));
+    const levelMatch=level==="all"||c.techniques.some(t=>t.level===level);
+    if(!corpus.includes(q)||!levelMatch)return false;
+    if(material!=="all"){
+      const matsForDisc=window._materialsByDisc&&window._materialsByDisc[c.id]||new Set();
+      if(!matsForDisc.has(material))return false;
+    }
+    if(cost!=="all"){
+      const hasVerifiedCost=disciplinesWithVerifiedCost.has(c.id);
+      if(cost==="verified"&&!hasVerifiedCost)return false;
+      if(cost==="pending"&&hasVerifiedCost)return false;
+    }
+    return true;
+  });
+  el("categoryGrid").innerHTML=items.map(c=>{
+    const count=level==="all"?c.techniques.length:c.techniques.filter(t=>t.level===level).length;
+    return '<button class="category-card" type="button" data-id="'+esc(c.id)+'"><div class="category-image" role="img" aria-label="'+esc(c.title[lang])+'" style="background-image:url('+JSON.stringify(c.image)+')"><span class="category-number">'+esc(c.number)+' / 12</span></div><div class="category-info"><h3>'+esc(c.title[lang])+'</h3><p>'+esc(c.description[lang])+'</p><div class="card-meta"><span>'+count+(lang==="es"?" técnicas":" techniques")+'</span><span>↗</span></div></div></button>';
+  }).join("");
+  el("emptyState").hidden=items.length>0;
+  el("categoryGrid").querySelectorAll("[data-id]").forEach(b=>b.addEventListener("click",()=>openCategory(b.dataset.id)));
 }
 function openCategory(id){
  const c=NAIRA_CATALOG.find(x=>x.id===id);if(!c)return;
@@ -184,6 +199,38 @@ async function loadResources(){
   el("tutorialEmpty").hidden=false;
  }
 }
+function loadMaterials(){
+  const catsByDisc={};
+  searchRecords.forEach(r=>{
+    if(r.type==="material"&&r.discipline){
+      if(!catsByDisc[r.discipline])catsByDisc[r.discipline]=new Set();
+      // Extract category from id (e.g. wirework-copper-wire -> copper-wire) or use title
+      const cat=r.id.split("-").slice(1).join("-");
+      catsByDisc[r.discipline].add(cat);
+    }
+  });
+  const allCats=new Set();
+  Object.values(catsByDisc).forEach(s=>s.forEach(c=>allCats.add(c)));
+  const sel=el("materialFilter");
+  [...allCats].sort().forEach(m=>{
+    sel.innerHTML+='<option value="'+esc(m)+'">'+esc(m.replaceAll("-"," "))+'</option>';
+  });
+  window._materialsByDisc=catsByDisc;
+}
+async function loadProjects(){
+  try{
+    const response=await fetch(PROJECTS_DATA_URL,{cache:"no-cache"});
+    if(!response.ok)return;
+    const payload=await response.json();
+    if(!payload||!payload.disciplines)return;
+    Object.entries(payload.disciplines).forEach(([d,group])=>{
+      if(!group||!group.projects)return;
+      group.projects.forEach(p=>{
+        if(p&&p.estimated_cost&&p.estimated_cost.toLowerCase().includes("verificado"))disciplinesWithVerifiedCost.add(d);
+      });
+    });
+  }catch(_){}
+}
 function setLang(next){
  lang=next;document.documentElement.lang=next;
  document.querySelectorAll("[data-i18n]").forEach(node=>{const value=dict[next][node.dataset.i18n];if(value)node.innerHTML=value;});
@@ -195,11 +242,13 @@ el("searchInput").addEventListener("input",renderDisciplines);
 el("globalSearchInput").addEventListener("input",renderGlobalSearch);
 el("globalSearchType").addEventListener("change",renderGlobalSearch);
 el("difficultyFilter").addEventListener("change",renderDisciplines);
+el("materialFilter").addEventListener("change",renderDisciplines);
+el("costFilter").addEventListener("change",renderDisciplines);
 ["tutorialSearch","tutorialDiscipline","tutorialType","tutorialLanguage"].forEach(id=>el(id).addEventListener(id==="tutorialSearch"?"input":"change",renderResources));
 el("languageToggle").addEventListener("click",()=>setLang(lang==="es"?"en":"es"));
 el("menuToggle").addEventListener("click",()=>document.querySelector(".desktop-nav").classList.toggle("open"));
 el("dialogClose").addEventListener("click",()=>el("categoryDialog").close());
 el("categoryDialog").addEventListener("click",event=>{if(event.target===el("categoryDialog"))el("categoryDialog").close();});
 document.querySelectorAll(".desktop-nav a").forEach(a=>a.addEventListener("click",()=>document.querySelector(".desktop-nav").classList.remove("open")));
-renderDisciplines();loadResources();loadSearchIndex();
+renderDisciplines();loadResources();loadSearchIndex().then(()=>{loadMaterials();loadProjects();renderDisciplines();});
 })();

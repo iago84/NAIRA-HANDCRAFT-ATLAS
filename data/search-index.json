@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "generated_from": "data/**/*.json",
-  "record_count": 518,
+  "record_count": 526,
   "records": [
     {
       "id": "candles-design-geometric",
@@ -330,6 +330,29 @@
         "https://www.candlescience.com/learning/how-to-conduct-a-burn-test/"
       ],
       "search_text": "candles-material-01 material candles Cera de soja (grado y proveedor especificados) Soy wax (specified grade and supplier) KeraSoy Container 4130: corregida la identificación documental. La copia de TDS localizada es versión 5.0, preparada 28/02/2017 y revisada 26/08/2020 (no v1.0); es copia alojada por un distribuidor, por lo que se requiere copia canónica/confirmación de Kerax. Naturcera Premium Soy Wax SKU NC-CER-017-001KG tiene ficha de producto con uso en vaso, fusión 50–55 °C, carga de fragancia indicada ≤8 % y vertido 60 °C; el portal oficial lista TDS y SDS específicas, pero aún falta descargar/extraer los PDFs. KeraSoy Container 4130 document identification corrected: located TDS copy is version 5.0, prepared 28/02/2017 and revised 26/08/2020 (not v1.0); reseller-hosted copy, so obtain canonical Kerax copy/confirmation. Naturcera Premium Soy Wax SKU NC-CER-017-001KG product page identifies container use, 50–55 °C melt, stated fragrance load ≤8% and 60 °C pour; official portal lists product TDS and SDS, but PDFs still need downloading/extraction. La TDS Kerax encontrada en copia alojada por distribuidor indica v5.0, preparada 28/02/2017 y revisada 26/08/2020. Corrige la anterior referencia a v1.0/2017. Especifica KeraSoy Container para velas en recipiente; el fabricante declara carga de fragancia hasta 10–12% y advierte que fragancia, color y configuración afectan la mecha. No tratar los datos como vigentes sin confirmación directa de Kerax. Naturcera identifica SKU NC-CER-017-001KG y publica portal de documentación con TDS y SDS para Cera de soja premium; la página comercial declara fusión 50–55°C, fragancia ≤8% y vertido 60°C. Valores comerciales no sustituyen la TDS exacta. The Kerax TDS copy hosted by a reseller identifies v5.0, prepared 28/02/2017 and revised 26/08/2020. This corrects the previous v1.0/2017 reference. It specifies KeraSoy Container for container candles; manufacturer states fragrance load up to 10–12% and warns fragrance, dye and configuration affect wick selection. Do not treat data as current without direct Kerax confirmation. Naturcera identifies SKU NC-CER-017-001KG and its portal lists TDS and SDS for Premium Soy Wax; product page states 50–55°C melt, fragrance ≤8% and 60°C pour. Product-page values do not replace exact TDS. Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes. Verify manufacturer, reference/SKU, composition or specification, technical data sheet and SDS where applicable. Do not assume equivalence across brands or variants. La aplicación debe documentarse para la variante exacta. Este registro no constituye una instrucción validada ni una recomendación universal. Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation. Las tablas de mechas son estimaciones iniciales. CandleScience indica que cada fórmula terminada debe someterse a ensayo de combustión, registrando la vela completa desde el primer encendido hasta el final. No hay recipiente concreto seleccionado ni ficha térmica del vidrio, y no existe ensayo Atlas. La carga de fragancia debe mantenerse dentro de la TDS vigente y de la clasificación CLP de la mezcla final; el 8% comercial de Naturcera no es validación universal. Wick charts are initial estimates. CandleScience states each finished formula should be burn-tested through its entire life. No specific vessel or glass thermal specification has been selected, and no Atlas test exists. Fragrance load must comply with current wax TDS and finished-mixture CLP classification; Naturcera's stated 8% is not universal validation. KeraSoy_TDS_v5_2020_found_reseller_copy_supplier_confirmation_pending; Naturcera_exact_SKU_and_official_TDS_SDS_portal_located_PDF_extraction_pending; wick_and_vessel_specifications_and_full_system_tests_pending Solicitar a Kerax TDS canónica v5 o posterior y confirmar vigencia/formulación; descargar y archivar TDS/SDS Naturcera para SKU NC-CER-017-001KG con revisión; seleccionar recipiente de fabricante identificado y mecha exacta; obtener SDS/CLP/IFRA de fragancia; documentar pruebas completas repetidas de combustión. Request canonical v5-or-later Kerax TDS and formulation/currentness confirmation; download and archive Naturcera TDS/SDS for SKU NC-CER-017-001KG with revision; select identified vessel manufacturer and exact wick; obtain fragrance SDS/CLP/IFRA; document repeated full-life burn tests. No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización. Not claimed as tested, physically validated, safe for all uses, or commercially eligible.  "
+    },
+    {
+      "id": "candles-naturcera-soy-wax",
+      "type": "material",
+      "discipline": "candles",
+      "title": {
+        "es": "Cera de soja Naturcera",
+        "en": "Naturcera soy wax"
+      },
+      "summary": "Cera de soja para velas, fabricante en la UE desde 1995, Barcelona. Proporciona SDS e IFRA. Soy wax for candles, EU manufacturer since 1995, Barcelona. Provides SDS and IFRA certificates.",
+      "status": "draft",
+      "evidence_level": "researched",
+      "risk_level": "medium",
+      "skill_level": "",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "url": "disciplines/candles/#candles-naturcera-soy-wax",
+      "source_urls": [
+        "https://naturcera.com/en-eu"
+      ],
+      "search_text": "candles-naturcera-soy-wax material candles Cera de soja Naturcera Naturcera soy wax Cera de soja para velas, fabricante en la UE desde 1995, Barcelona. Proporciona SDS e IFRA. Soy wax for candles, EU manufacturer since 1995, Barcelona. Provides SDS and IFRA certificates. Cada combinación envase/cera/tinte/fragancia/mecha debe probarse; las tablas de mechas son estimaciones. Every vessel/wax/dye/fragrance/wick combination must be tested; wick charts are estimates. Conservar en lugar fresco y seco, envase cerrado. Store in a cool, dry place, container closed. Disciplina de alto riesgo (combustión). Requiere SDS/TDS exactos, pruebas de combustión y revisión cualificada antes de instrucción o venta. High-risk discipline (combustion). Requires exact SDS/TDS, burn testing and qualified review before instruction or sale.  "
     },
     {
       "id": "candles-material-05",
@@ -1476,6 +1499,53 @@
         "https://e.staedtlercdn.com/fileadmin/user_upload/Product/PDF/STAEDTLER-Creative-ideas-Modelling-catalogue-2025-EN.pdf"
       ],
       "search_text": "cold-porcelain-material-05 material cold-porcelain Barnices compatibles Compatible varnishes Candidato de material pendiente de verificación de variante, especificación y uso. material candidate pending verification of variant, specification and use. Registro candidato para investigación técnica. Confirmar variante, composición, fabricante y uso previsto antes de recomendarlo. Candidate record for technical research. Confirm variant, composition, manufacturer and intended use before recommendation. Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes. Verify manufacturer, reference/SKU, composition or specification, technical data sheet and SDS where applicable. Do not assume equivalence across brands or variants. La aplicación debe documentarse para la variante exacta. Este registro no constituye una instrucción validada ni una recomendación universal. Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation. Evaluar riesgos de la tarea y del producto exacto. Consultar SDS/TDS y manual del fabricante; aplicar controles específicos. Assess hazards for the exact task and product. Consult SDS/TDS and manufacturer instructions; apply product-specific controls. candidate_record_created_source_review_pending Registrar SKU y proveedor; extraer propiedades de la fuente primaria; verificar compatibilidades y límites; comprobar normativa/seguridad aplicable; revisión técnica bilingüe. Record SKU and supplier; extract properties from primary source; verify compatibility and limits; check applicable safety/regulatory requirements; bilingual technical review. No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización. Not claimed as tested, physically validated, safe for all uses, or commercially eligible.  "
+    },
+    {
+      "id": "cold-porcelain-das-clay",
+      "type": "material",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "DAS masa de secado al aire",
+        "en": "DAS air-drying modelling clay"
+      },
+      "summary": "Masa de secado al aire sin cocción, variantes madera, terracota y piedra. Air-drying modelling clay, no firing required. Wood, terracotta and stone effect variants.",
+      "status": "draft",
+      "evidence_level": "researched",
+      "risk_level": "low",
+      "skill_level": "",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "url": "disciplines/cold-porcelain/#cold-porcelain-das-clay",
+      "source_urls": [
+        "https://bellesartsferran.com/gb/7394-air-drying-clays"
+      ],
+      "search_text": "cold-porcelain-das-clay material cold-porcelain DAS masa de secado al aire DAS air-drying modelling clay Masa de secado al aire sin cocción, variantes madera, terracota y piedra. Air-drying modelling clay, no firing required. Wood, terracotta and stone effect variants. Listo para usar, se seca al aire. Variantes en color madera, terracota y piedra. Ready to use, air-dries. Wood, terracotta and stone effect variants. Conservar bien cerrado para evitar que se seque. Keep tightly closed to prevent drying out. Verificar ficha de seguridad del producto exacto antes de uso. Verify product SDS before use.  "
+    },
+    {
+      "id": "cold-porcelain-fimoair-basic",
+      "type": "material",
+      "discipline": "cold-porcelain",
+      "title": {
+        "es": "FIMOair Basic (STAEDTLER)",
+        "en": "FIMOair Basic (STAEDTLER)"
+      },
+      "summary": "Pasta de modelar de secado al aire en variantes basic, light y natural. No requiere horno. Air-drying modelling clay in basic, light and natural variants. No oven required.",
+      "status": "draft",
+      "evidence_level": "researched",
+      "risk_level": "low",
+      "skill_level": "",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "url": "disciplines/cold-porcelain/#cold-porcelain-fimoair-basic",
+      "source_urls": [
+        "https://www.staedtler.com/es/es/productos/pasta-para-modelar-y-accesorios-fimo/fimoair/",
+        "https://www.staedtler.com/es/es/productos/pasta-para-modelar-y-accesorios-fimo/fimoair/fimoair-8101-arcilla-para-modelar-que-se-seca-al-aire-m8101/"
+      ],
+      "search_text": "cold-porcelain-fimoair-basic material cold-porcelain FIMOair Basic (STAEDTLER) FIMOair Basic (STAEDTLER) Pasta de modelar de secado al aire en variantes basic, light y natural. No requiere horno. Air-drying modelling clay in basic, light and natural variants. No oven required. FIMOair se seca al aire; el tiempo varía con el grosor. No usar secador ni luz solar directa (puede agrietarse). FIMOair air-dries; time varies with thickness. Do not accelerate with hairdryer or direct sunlight (may crack). Conservar en el envase de aluminio original para evitar que se seque. Keep in original aluminium packaging to prevent drying out. Testado por toxicólogos independientes y dermatológicamente. Verificar ficha técnica del producto exacto. Independently toxicologist-tested and dermatologically tested. Verify exact product TDS/SDS.  "
     },
     {
       "id": "cold-porcelain-material-03",
@@ -4162,6 +4232,30 @@
       "search_text": "masks-material-05 material masks Recubrimiento flexible Flexible coating Candidato de material pendiente de verificación de variante, especificación y uso. material candidate pending verification of variant, specification and use. Registro candidato para investigación técnica. Confirmar variante, composición, fabricante y uso previsto antes de recomendarlo. Candidate record for technical research. Confirm variant, composition, manufacturer and intended use before recommendation. Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes. Verify manufacturer, reference/SKU, composition or specification, technical data sheet and SDS where applicable. Do not assume equivalence across brands or variants. La aplicación debe documentarse para la variante exacta. Este registro no constituye una instrucción validada ni una recomendación universal. Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation. Evaluar riesgos de la tarea y del producto exacto. Consultar SDS/TDS y manual del fabricante; aplicar controles específicos. Assess hazards for the exact task and product. Consult SDS/TDS and manufacturer instructions; apply product-specific controls. candidate_record_created_source_review_pending Registrar SKU y proveedor; extraer propiedades de la fuente primaria; verificar compatibilidades y límites; comprobar normativa/seguridad aplicable; revisión técnica bilingüe. Record SKU and supplier; extract properties from primary source; verify compatibility and limits; check applicable safety/regulatory requirements; bilingual technical review. No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización. Not claimed as tested, physically validated, safe for all uses, or commercially eligible.  "
     },
     {
+      "id": "masks-worbla-finest-art",
+      "type": "material",
+      "discipline": "masks",
+      "title": {
+        "es": "Worbla Finest Art (termoplástico)",
+        "en": "Worbla Finest Art (thermoplastic)"
+      },
+      "summary": "Lámina termoplástica que se ablanda a ~90 °C, autoadhesiva, reutilizable. Para máscaras, armaduras y accesorios de cosplay. Thermoplastic sheet softening at ~90 °C, self-adhesive, reusable. For masks, armour and cosplay accessories.",
+      "status": "draft",
+      "evidence_level": "researched",
+      "risk_level": "low",
+      "skill_level": "",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "url": "disciplines/masks/#masks-worbla-finest-art",
+      "source_urls": [
+        "https://www.formx.es/p/product/worbla-finest-art/WorblaSheet1~2/",
+        "https://www.artipistilos.com/es/800-termoplasticos"
+      ],
+      "search_text": "masks-worbla-finest-art material masks Worbla Finest Art (termoplástico) Worbla Finest Art (thermoplastic) Lámina termoplástica que se ablanda a ~90 °C, autoadhesiva, reutilizable. Para máscaras, armaduras y accesorios de cosplay. Thermoplastic sheet softening at ~90 °C, self-adhesive, reusable. For masks, armour and cosplay accessories. Se activa con pistola de calor a ~90 °C. Las capas calientes se unen entre sí sin pegamento adicional. Los recortes se reaprovechan. Activated with heat gun at ~90 °C. Heated layers self-bond without additional glue. Offcuts are reusable. Conservar en lugar seco y plano, lejos de fuentes de calor. Store flat and dry, away from heat sources. Máscara decorativa, no uso facial médico. Verificar visión, respiración y ajuste. Peligro de quemaduras por pistola de calor. Decorative mask only, not for medical facial use. Verify vision, breathing and fit. Burn risk from heat gun.  "
+    },
+    {
       "id": "masks-project-2",
       "type": "project",
       "discipline": "masks",
@@ -4975,6 +5069,30 @@
         "https://www.ncbi.nlm.nih.gov/books/NBK563307/"
       ],
       "search_text": "miniatures-material-05 material miniatures Adhesivo para poliestireno Polystyrene cement Candidato de material pendiente de verificación de variante, especificación y uso. material candidate pending verification of variant, specification and use. Registro candidato para investigación técnica. Confirmar variante, composición, fabricante y uso previsto antes de recomendarlo. Candidate record for technical research. Confirm variant, composition, manufacturer and intended use before recommendation. Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes. Verify manufacturer, reference/SKU, composition or specification, technical data sheet and SDS where applicable. Do not assume equivalence across brands or variants. La aplicación debe documentarse para la variante exacta. Este registro no constituye una instrucción validada ni una recomendación universal. Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation. Evaluar riesgos de la tarea y del producto exacto. Consultar SDS/TDS y manual del fabricante; aplicar controles específicos. Assess hazards for the exact task and product. Consult SDS/TDS and manufacturer instructions; apply product-specific controls. candidate_record_created_source_review_pending Registrar SKU y proveedor; extraer propiedades de la fuente primaria; verificar compatibilidades y límites; comprobar normativa/seguridad aplicable; revisión técnica bilingüe. Record SKU and supplier; extract properties from primary source; verify compatibility and limits; check applicable safety/regulatory requirements; bilingual technical review. No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización. Not claimed as tested, physically validated, safe for all uses, or commercially eligible.  "
+    },
+    {
+      "id": "miniatures-fimo-polymer-clay",
+      "type": "material",
+      "discipline": "miniatures",
+      "title": {
+        "es": "Arcilla polimérica FIMO (STAEDTLER)",
+        "en": "FIMO polymer clay (STAEDTLER)"
+      },
+      "summary": "Arcilla polimérica (PVC + plastificante) que se endurece en horno doméstico a 130-160 °C. Variantes Soft, Professional, Effect. Polymer clay (PVC + plasticiser) curing in domestic oven at 130-160 °C. Soft, Professional, Effect variants.",
+      "status": "draft",
+      "evidence_level": "researched",
+      "risk_level": "low",
+      "skill_level": "",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "url": "disciplines/miniatures/#miniatures-fimo-polymer-clay",
+      "source_urls": [
+        "https://www.artefimo.com/",
+        "https://www.greenstuffworld.com/es/25-arcillas-polimericas"
+      ],
+      "search_text": "miniatures-fimo-polymer-clay material miniatures Arcilla polimérica FIMO (STAEDTLER) FIMO polymer clay (STAEDTLER) Arcilla polimérica (PVC + plastificante) que se endurece en horno doméstico a 130-160 °C. Variantes Soft, Professional, Effect. Polymer clay (PVC + plasticiser) curing in domestic oven at 130-160 °C. Soft, Professional, Effect variants. No se seca al aire; requiere horneado. Fimo Soft para principiantes, Professional para detalles avanzados. Does not air-dry; requires oven baking. Fimo Soft for beginners, Professional for advanced details. Conservar en lugar fresco, envuelto en papel o film, lejos del calor y la luz solar. Store cool, wrapped in paper or film, away from heat and direct sunlight. Hornear según instrucciones del fabricante. Ventilar durante el curado. No exceder temperatura recomendada (vapores). Bake per manufacturer instructions. Ventilate during curing. Do not exceed recommended temperature (fumes).  "
     },
     {
       "id": "miniatures-material-03",
@@ -7821,6 +7939,30 @@
       "search_text": "resins-material-05 material resins Pigmento compatible con ficha técnica Pigment with compatibility data sheet Candidato de material pendiente de verificación de variante, especificación y uso. material candidate pending verification of variant, specification and use. Registro candidato para investigación técnica. Confirmar variante, composición, fabricante y uso previsto antes de recomendarlo. Candidate record for technical research. Confirm variant, composition, manufacturer and intended use before recommendation. Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes. Verify manufacturer, reference/SKU, composition or specification, technical data sheet and SDS where applicable. Do not assume equivalence across brands or variants. La aplicación debe documentarse para la variante exacta. Este registro no constituye una instrucción validada ni una recomendación universal. Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation. Evaluar riesgos de la tarea y del producto exacto. Consultar SDS/TDS y manual del fabricante; aplicar controles específicos. Assess hazards for the exact task and product. Consult SDS/TDS and manufacturer instructions; apply product-specific controls. candidate_record_created_source_review_pending Registrar SKU y proveedor; extraer propiedades de la fuente primaria; verificar compatibilidades y límites; comprobar normativa/seguridad aplicable; revisión técnica bilingüe. Record SKU and supplier; extract properties from primary source; verify compatibility and limits; check applicable safety/regulatory requirements; bilingual technical review. No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización. Not claimed as tested, physically validated, safe for all uses, or commercially eligible.  "
     },
     {
+      "id": "resins-resoltech-epoxy",
+      "type": "material",
+      "discipline": "resins",
+      "title": {
+        "es": "Resoltech WWA/WWAS epoxi (Castro Composites)",
+        "en": "Resoltech WWA/WWAS epoxy (Castro Composites)"
+      },
+      "summary": "Sistema epoxi transparente para colada decorativa, relación 100/40 o 100/90 en peso, TDS y SDS disponibles. Clear epoxy casting system, mix ratio 100/40 or 100/90 by weight, TDS and SDS available.",
+      "status": "draft",
+      "evidence_level": "researched",
+      "risk_level": "high",
+      "skill_level": "",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "url": "disciplines/resins/#resins-resoltech-epoxy",
+      "source_urls": [
+        "https://www.castrocompositesshop.com/en/resins/3207-resoltech-wwa-eco-wwb4-clear-casting-epoxy-resin.html",
+        "https://www.castrocompositesshop.com/es/resinas/2984-resoltech-wwas-wwb4-resina-epoxi-transparente-de-colada-nueva-f%C3%B3rmula.html"
+      ],
+      "search_text": "resins-resoltech-epoxy material resins Resoltech WWA/WWAS epoxi (Castro Composites) Resoltech WWA/WWAS epoxy (Castro Composites) Sistema epoxi transparente para colada decorativa, relación 100/40 o 100/90 en peso, TDS y SDS disponibles. Clear epoxy casting system, mix ratio 100/40 or 100/90 by weight, TDS and SDS available. Nunca transferir proporción de mezcla o datos de curado a sistemas epoxi no relacionados. Mezclar bien en envase limpio y trasvasar. Never transfer mix ratio or cure data to unrelated epoxy systems. Mix well in clean container and transfer. Envase hermético, lugar fresco y seco, evitar humedad y luz solar directa. Airtight container, cool dry place, avoid moisture and direct sunlight. ALTO RIESGO (sensibilización cutánea). Requiere SDS/TDS regionales, controles de exposición, EPI compatible y gestión de residuos. No mezclar en vidrio o espuma (calor exotérmico). HIGH RISK (skin sensitisation). Requires regional SDS/TDS, exposure controls, compatible PPE and waste management. Do not mix in glass or foam containers (exothermic heat).  "
+    },
+    {
       "id": "resins-material-01",
       "type": "material",
       "discipline": "resins",
@@ -8885,6 +9027,30 @@
       "search_text": "soap-material-04 material soap Hidróxido de sodio con SDS Sodium hydroxide with SDS Candidato de material pendiente de verificación de variante, especificación y uso. material candidate pending verification of variant, specification and use. Registro candidato para investigación técnica. Confirmar variante, composición, fabricante y uso previsto antes de recomendarlo. Candidate record for technical research. Confirm variant, composition, manufacturer and intended use before recommendation. Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes. Verify manufacturer, reference/SKU, composition or specification, technical data sheet and SDS where applicable. Do not assume equivalence across brands or variants. La aplicación debe documentarse para la variante exacta. Este registro no constituye una instrucción validada ni una recomendación universal. Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation. Evaluar riesgos de la tarea y del producto exacto. Consultar SDS/TDS y manual del fabricante; aplicar controles específicos. Assess hazards for the exact task and product. Consult SDS/TDS and manufacturer instructions; apply product-specific controls. candidate_record_created_source_review_pending Registrar SKU y proveedor; extraer propiedades de la fuente primaria; verificar compatibilidades y límites; comprobar normativa/seguridad aplicable; revisión técnica bilingüe. Record SKU and supplier; extract properties from primary source; verify compatibility and limits; check applicable safety/regulatory requirements; bilingual technical review. No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización. Not claimed as tested, physically validated, safe for all uses, or commercially eligible.  "
     },
     {
+      "id": "soap-jabonarium-naoh",
+      "type": "material",
+      "discipline": "soap",
+      "title": {
+        "es": "Sosa cáustica NaOH (Jabonarium)",
+        "en": "Caustic soda NaOH (Jabonarium)"
+      },
+      "summary": "Hidróxido de sodio (sosa cáustica) para saponificación, INCI sodium hydroxide, CAS 1310-73-2. Producto corrosivo. Caustic soda for saponification, INCI sodium hydroxide, CAS 1310-73-2. Corrosive product.",
+      "status": "draft",
+      "evidence_level": "researched",
+      "risk_level": "high",
+      "skill_level": "",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "url": "disciplines/soap/#soap-jabonarium-naoh",
+      "source_urls": [
+        "https://www.jabonariumshop.com/hidroxido-de-sodio",
+        "https://farmaquimicasur.com/en/soap-making-raw-materials-spain/"
+      ],
+      "search_text": "soap-jabonarium-naoh material soap Sosa cáustica NaOH (Jabonarium) Caustic soda NaOH (Jabonarium) Hidróxido de sodio (sosa cáustica) para saponificación, INCI sodium hydroxide, CAS 1310-73-2. Producto corrosivo. Caustic soda for saponification, INCI sodium hydroxide, CAS 1310-73-2. Corrosive product. Calcular dosis exacta por estequiometría (índice de saponificación, pureza, agua, sobreengrasado). Nunca aplicar directamente sobre piel. Calculate exact dose by stoichiometry (saponification index, purity, water, superfatting). Never apply directly to skin. Envase hermético, lugar fresco y seco, fuera del alcance de niños. Airtight container, cool dry place, out of reach of children. ALTO RIESGO. Requiere EPI (guantes, mascarilla, gafas), ventilación, control de calentamiento exotérmico y revisión cualificada bajo Reglamento Cosmético UE 1223/2009 y CPNP. HIGH RISK. Requires PPE (gloves, mask, goggles), ventilation, exothermic heat control and qualified review under EU Cosmetics Regulation 1223/2009 and CPNP.  "
+    },
+    {
       "id": "soap-project-3",
       "type": "project",
       "discipline": "soap",
@@ -9856,6 +10022,30 @@
         "https://www.hse.gov.uk/textiles/machinery/sewing-machines.htm"
       ],
       "search_text": "textile-material-03 material textile Hilo de coser especificado Specified sewing thread Candidato de material pendiente de verificación de variante, especificación y uso. material candidate pending verification of variant, specification and use. Registro candidato para investigación técnica. Confirmar variante, composición, fabricante y uso previsto antes de recomendarlo. Candidate record for technical research. Confirm variant, composition, manufacturer and intended use before recommendation. Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes. Verify manufacturer, reference/SKU, composition or specification, technical data sheet and SDS where applicable. Do not assume equivalence across brands or variants. La aplicación debe documentarse para la variante exacta. Este registro no constituye una instrucción validada ni una recomendación universal. Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation. Evaluar riesgos de la tarea y del producto exacto. Consultar SDS/TDS y manual del fabricante; aplicar controles específicos. Assess hazards for the exact task and product. Consult SDS/TDS and manufacturer instructions; apply product-specific controls. candidate_record_created_source_review_pending Registrar SKU y proveedor; extraer propiedades de la fuente primaria; verificar compatibilidades y límites; comprobar normativa/seguridad aplicable; revisión técnica bilingüe. Record SKU and supplier; extract properties from primary source; verify compatibility and limits; check applicable safety/regulatory requirements; bilingual technical review. No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización. Not claimed as tested, physically validated, safe for all uses, or commercially eligible.  "
+    },
+    {
+      "id": "textile-gutermann-coselotodo",
+      "type": "material",
+      "discipline": "textile",
+      "title": {
+        "es": "Hilo Gütermann Coselotodo 100 % poliéster",
+        "en": "Gütermann Coselotodo thread 100% polyester"
+      },
+      "summary": "Hilo de coser universal 100 % poliéster, grosor No. 100, aguja NM 70-90, 400+ tonos. Universal sewing thread 100% polyester, ticket No. 100, needle NM 70-90, 400+ shades.",
+      "status": "draft",
+      "evidence_level": "researched",
+      "risk_level": "low",
+      "skill_level": "",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "url": "disciplines/textile/#textile-gutermann-coselotodo",
+      "source_urls": [
+        "https://consumer.guetermann.com/en/products/sew-all_thread/",
+        "https://consumer.guetermann.com/es/productos/"
+      ],
+      "search_text": "textile-gutermann-coselotodo material textile Hilo Gütermann Coselotodo 100 % poliéster Gütermann Coselotodo thread 100% polyester Hilo de coser universal 100 % poliéster, grosor No. 100, aguja NM 70-90, 400+ tonos. Universal sewing thread 100% polyester, ticket No. 100, needle NM 70-90, 400+ shades. Hilo universal para máquina y mano, todos los tejidos. Lavable hasta 95 °C, planchable a alta temperatura. Universal thread for machine and hand, all fabrics. Washable up to 95 °C, ironable at high temperature. Conservar en lugar seco, protegido de la luz solar directa. Store dry, protected from direct sunlight. Riesgo bajo (aguja y máquina de coser). Usar protección ocular y aislado eléctrico al cambiar agujas. Low risk (needle and sewing machine). Use eye protection and power isolation when changing needles.  "
     },
     {
       "id": "textile-material-01",

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Cold porcelain conditioning &amp; colour plate</title><desc id="desc">Original educational diagram showing conditioning steps and pigment mixing for cold porcelain / air-dry modelling clay.</desc>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="70" y="82" font-family="Georgia,serif" font-size="42" fill="#17251f">CONDICIONAR Y COLOREAR LA PASTA</text>
+<text x="72" y="120" font-family="Arial,sans-serif" font-size="18" fill="#68736a">NAIRA HANDCRAFT ATLAS · PLATILLO DE INVESTIGACIÓN ORIGINAL · LISTA CONCEPTUAL</text>
+<g fill="#fff" stroke="#d7d8ce" stroke-width="2">
+<rect x="70" y="175" width="260" height="170" rx="18"/>
+<rect x="380" y="175" width="260" height="170" rx="18"/>
+<rect x="690" y="175" width="260" height="170" rx="18"/>
+<rect x="1000" y="175" width="130" height="170" rx="18"/>
+<rect x="70" y="390" width="260" height="170" rx="18"/>
+<rect x="380" y="390" width="260" height="170" rx="18"/>
+<rect x="690" y="390" width="260" height="170" rx="18"/>
+<rect x="1000" y="390" width="130" height="170" rx="18"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#17251f">
+<g font-size="25" font-weight="bold">
+<text x="100" y="225">01 · AMASADO</text>
+<text x="410" y="225">02 · DESCANSO</text>
+<text x="720" y="225">03 · PIGMENTO</text>
+<text x="1030" y="225">04 · PRUEBA</text>
+<text x="100" y="440">05 · ALMACENAJE</text>
+<text x="410" y="440">06 · COLORES</text>
+<text x="720" y="440">07 · TEXTURA</text>
+<text x="1030" y="440">08 · SEGURIDAD</text>
+</g>
+<g font-size="19" fill="#58645b">
+<text x="100" y="270">Amasar hasta que esté</text>
+<text x="100" y="300">suave y elástica.</text>
+<text x="410" y="270">Dejar reposar 15-30 min.</text>
+<text x="410" y="300">Evita burbujas de aire.</text>
+<text x="720" y="270">Añadir pigmento poco a</text>
+<text x="720" y="300">poco. Mezclar bien.</text>
+<text x="1030" y="270">Probar en un trozo</text>
+<text x="1030" y="300">pequeño primero.</text>
+<text x="100" y="485">Envolver en film o papel.</text>
+<text x="100" y="515">Lugar fresco y seco.</text>
+<text x="410" y="485">Registrar proporciones de</text>
+<text x="410" y="515">color para repetirlas.</text>
+<text x="720" y="485">Textura lisa, sin grietas.</text>
+<text x="720" y="515">Secado al aire, no horno.</text>
+<text x="1030" y="485">No ingerir. Lavar manos.</text>
+<text x="1030" y="515">Ventilar el área de trabajo.</text>
+</g></g>
+<rect x="70" y="615" width="1060" height="82" rx="14" fill="#17251f"/>
+<text x="100" y="665" font-family="Arial,sans-serif" font-size="22" fill="#fff">Rule: verify the exact product SKU and SDS. Do not assume all air-dry clays are identical.</text>
+</svg>

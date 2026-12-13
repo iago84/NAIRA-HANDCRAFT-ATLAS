@@ -175,7 +175,7 @@ def main() -> None:
     index = build_index(root)
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Built {index['record_count']} search records → {output}")
+    print(f"Built {index['record_count']} search records -> {output}")
 
 if __name__ == "__main__":
     main()

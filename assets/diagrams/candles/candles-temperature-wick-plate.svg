@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Candle wax temperature &amp; wick selection plate</title><desc id="desc">Original educational diagram showing wax temperature zones and wick selection factors for handmade candles.</desc>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="70" y="82" font-family="Georgia,serif" font-size="42" fill="#17251f">TEMPERATURA DE LA CERA Y MECHA</text>
+<text x="72" y="120" font-family="Arial,sans-serif" font-size="18" fill="#68736a">NAIRA HANDCRAFT ATLAS · PLATILLO DE INVESTIGACIÓN ORIGINAL · LISTA CONCEPTUAL</text>
+<g fill="#fff" stroke="#d7d8ce" stroke-width="2">
+<rect x="70" y="175" width="320" height="170" rx="18"/>
+<rect x="440" y="175" width="320" height="170" rx="18"/>
+<rect x="810" y="175" width="320" height="170" rx="18"/>
+<rect x="70" y="390" width="320" height="170" rx="18"/>
+<rect x="440" y="390" width="320" height="170" rx="18"/>
+<rect x="810" y="390" width="320" height="170" rx="18"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#17251f">
+<g font-size="25" font-weight="bold">
+<text x="100" y="225">01 · PUNTO DE FUSIÓN</text>
+<text x="470" y="225">02 · TEMP. VERTIDO</text>
+<text x="840" y="225">03 · TEMP. FRAGANCIA</text>
+<text x="100" y="440">04 · TIPO DE MECHA</text>
+<text x="470" y="440">05 · DIÁMETRO MECHA</text>
+<text x="840" y="440">06 · PRUEBA DE QUEMA</text>
+</g>
+<g font-size="19" fill="#58645b">
+<text x="100" y="270">Cada cera tiene su punto.</text>
+<text x="100" y="300">Confirmar con el proveedor.</text>
+<text x="470" y="270">Vertido entre 50-70 °C.</text>
+<text x="470" y="300">Seguir la ficha del producto.</text>
+<text x="840" y="270">Añadir aroma a la temp.</text>
+<text x="840" y="300">recomendada, no al humo.</text>
+<text x="100" y="485">Algodón, madera, zinc.</text>
+<text x="100" y="515">Verificar composición.</text>
+<text x="470" y="485">Según diámetro del envase.</text>
+<text x="470" y="515">Demasiado grande = humo.</text>
+<text x="840" y="485">Encender y observar llama.</text>
+<text x="840" y="300">Registrar tiempo y residuo.</text>
+</g></g>
+<rect x="70" y="615" width="1060" height="82" rx="14" fill="#17251f"/>
+<text x="100" y="665" font-family="Arial,sans-serif" font-size="22" fill="#fff">ALTO RIESGO: combustión. Siempre pruebas de combustión documentadas. Never leave a burning candle unattended.</text>
+</svg>

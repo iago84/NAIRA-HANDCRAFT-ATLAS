@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Soap saponification &amp; safety plate</title><desc id="desc">Original educational diagram showing cold-process soapmaking steps and safety controls for lye handling.</desc>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="70" y="82" font-family="Georgia,serif" font-size="42" fill="#17251f">JABÓN FRÍO: SAPONIFICACIÓN Y SEGURIDAD</text>
+<text x="72" y="120" font-family="Arial,sans-serif" font-size="18" fill="#68736a">NAIRA HANDCRAFT ATLAS · PLATILLO DE INVESTIGACIÓN ORIGINAL · LISTA CONCEPTUAL</text>
+<g fill="#fff" stroke="#d7d8ce" stroke-width="2">
+<rect x="70" y="175" width="320" height="170" rx="18"/>
+<rect x="440" y="175" width="320" height="170" rx="18"/>
+<rect x="810" y="175" width="320" height="170" rx="18"/>
+<rect x="70" y="390" width="320" height="170" rx="18"/>
+<rect x="440" y="390" width="320" height="170" rx="18"/>
+<rect x="810" y="390" width="320" height="170" rx="18"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#17251f">
+<g font-size="25" font-weight="bold">
+<text x="100" y="225">01 · ACEITES Y GRASAS</text>
+<text x="470" y="225">02 · SOLUCIÓN DE SODA</text>
+<text x="840" y="225">03 · TRACEMINUTO</text>
+<text x="100" y="440">04 · MOLDE Y CURADO</text>
+<text x="470" y="440">05 · EMPAQUE Y ETIQUETA</text>
+<text x="840" y="440">06 · SEGURIDAD</text>
+</g>
+<g font-size="19" fill="#58645b">
+<text x="100" y="270">Pesar aceites con precisión.</text>
+<text x="100" y="300">Índice de saponificación.</text>
+<text x="470" y="270">Añadir soda al agua, no al revés.</text>
+<text x="470" y="300">Enfriar antes de mezclar.</text>
+<text x="840" y="270">Mezclar hasta trazaminuto.</text>
+<text x="840" y="300">La masa deja rastro.</text>
+<text x="100" y="485">Vertir, aislar 24-48 h.</text>
+<text x="100" y="515">Desmoldar y curar 4-6 semanas.</text>
+<text x="470" y="485">Cumplir Reglamento Cosmético UE.</text>
+<text x="470" y="515">Notificar CPNP si se vende.</text>
+<text x="840" y="485">Gafas, guantes, mascarilla.</text>
+<text x="840" y="300">Ventilación, vinagre a mano.</text>
+</g></g>
+<rect x="70" y="615" width="1060" height="82" rx="14" fill="#17251f"/>
+<text x="100" y="665" font-family="Arial,sans-serif" font-size="22" fill="#fff">ALTO RIESGO: la sosa cáustica es corrosiva. Requiere EPI, SDS/TDS exactos y revisión cualificada antes de cualquier venta.</text>
+</svg>
