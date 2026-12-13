@@ -86,3 +86,7 @@ The Atlas is the open discovery and knowledge layer. NAIRA CONTENT PLATFORM rema
 ## Licence
 
 Original code and editorial text are licensed under MIT unless otherwise stated. Third-party media, linked tutorials and trademarks remain under their respective owners' rights. See [Sources and Licensing](docs/SOURCES_AND_LICENSING.md).
+
+## Visual production
+
+The reusable visual system and the first 12 editable discipline concept plates are documented in [Visual Production System](docs/VISUAL_PRODUCTION_SYSTEM.md). The SVG gallery and individual discipline plates are under [assets/visual-system/discipline-plates](assets/visual-system/discipline-plates/). These assets are concept/documentary illustrations, not prototype photographs or tested instructions.
