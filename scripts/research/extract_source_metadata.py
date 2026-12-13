@@ -103,7 +103,7 @@ def check_robots(url: str) -> bool:
     parser.set_url(robots_url)
     try:
         request = urllib.request.Request(robots_url, headers={"User-Agent": USER_AGENT})
-        with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+        with safe_open(request, timeout=TIMEOUT) as response:
             parser.parse(response.read(200_000).decode("utf-8", errors="replace").splitlines())
         return parser.can_fetch(USER_AGENT, url)
     except urllib.error.HTTPError as exc:
@@ -131,7 +131,7 @@ def extract_candidate(url: str, discipline: str = "unspecified") -> dict[str, An
         if not check_robots(safe_url):
             raise PermissionError("robots.txt disallows this metadata request or could not be checked.")
         request = urllib.request.Request(safe_url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
-        with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+        with safe_open(request, timeout=TIMEOUT) as response:
             content_type = response.headers.get("Content-Type", "")
             if "text/html" not in content_type.lower():
                 raise ValueError("Only public HTML pages are supported; binary/media downloads are disabled.")
