@@ -49,7 +49,7 @@ def make_entry(record: dict, path: Path, root: Path) -> dict | None:
         discipline = record_id.removeprefix("discipline-")
         route = f"#{'explore'}"
     elif record_type == "resource":
-        route = f"disciplines/{discipline}/#resources" if discipline else "#tutorials"
+        route = "wirework/#resource" if discipline == "wirework" else (f"disciplines/{discipline}/#resources" if discipline else "#tutorials")
     else:
         route = f"disciplines/{discipline}/#{record_id}" if discipline else "#explore"
     title = record.get("title", {})
