@@ -103,6 +103,24 @@ def record_card(record: dict, fallback_kind: str) -> str:
         '</article>'
     )
 
+def resource_card(resource: dict) -> str:
+    url = resource.get("url", "")
+    link = (
+        f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(resource.get("title", "Open resource"))} ↗</a>'
+        if isinstance(url, str) and url.startswith("https://")
+        else esc(resource.get("title", "Untitled resource"))
+    )
+    return (
+        '<article class="card resource">'
+        f'<h3>{link}</h3>'
+        f'<div class="meta"><span>{esc(resource.get("resource_type", "reference"))}</span>'
+        f'<span>{esc(resource.get("language", "unknown"))}</span>'
+        f'<span>{esc(resource.get("creator", "Unknown creator"))}</span></div>'
+        f'{dual(resource.get("relevance", ""), "p", "summary")}'
+        f'<div class="detail"><b>Limitaciones / Limitations</b>{dual(resource.get("limitations", "Not assessed / Sin evaluar"), "p")}</div>'
+        '</article>'
+    )
+
 def design_card(record: dict) -> str:
     return (
         '<article class="card concept">'
@@ -152,7 +170,8 @@ def section(title: str, cards: list[str]) -> str:
     return f'<section class="section"><h2>{title}</h2><div class="grid">{body}</div></section>'
 
 def render_page(discipline: dict, materials: list[dict], tools: list[dict],
-                techniques: list[dict], designs: list[dict], projects: list[dict]) -> str:
+                techniques: list[dict], designs: list[dict], projects: list[dict],
+                resources: list[dict]) -> str:
     discipline_id = str(discipline["id"])
     title = discipline.get("title", [discipline_id, discipline_id])
     title_es = title[0] if isinstance(title, list) and title else discipline_id
@@ -206,6 +225,7 @@ def render_page(discipline: dict, materials: list[dict], tools: list[dict],
 {section("Materiales / Materials", [record_card(x, "material") for x in materials])}
 {section("Herramientas / Tools", [record_card(x, "tool") for x in tools])}
 {section("Técnicas / Techniques", [record_card(x, "technique") for x in techniques])}
+{section("Tutoriales y fuentes / Tutorials and references", [resource_card(x) for x in resources])}
 {section("Diseños originales / Original designs", [design_card(x) for x in designs])}
 {section("Proyectos / Projects", [project_card(x) for x in projects])}
 </div>
@@ -220,9 +240,11 @@ def build_pages(root: Path) -> list[Path]:
     root = Path(root)
     library = load_json(root / "data/designs/design-library-v1.json", {})
     project_data = load_json(root / "data/projects/cross-discipline-proposals.json", {})
+    resource_data = load_json(root / "data/resources/shared-sources.json", {})
     disciplines = library.get("disciplines", []) if isinstance(library, dict) else []
     design_records = library.get("records", []) if isinstance(library, dict) else []
     project_map = project_data.get("disciplines", {}) if isinstance(project_data, dict) else {}
+    resource_records = resource_data.get("records", []) if isinstance(resource_data, dict) else []
     outputs = []
     for discipline in disciplines:
         if not isinstance(discipline, dict) or not discipline.get("id"):
@@ -235,7 +257,11 @@ def build_pages(root: Path) -> list[Path]:
         projects = project_map.get(discipline_id, {}).get("projects", [])
         if not isinstance(projects, list):
             projects = []
-        html_page = render_page(discipline, materials, tools, techniques, designs, projects)
+        resources = [
+            r for r in resource_records
+            if isinstance(r, dict) and discipline_id in r.get("discipline_scope", [])
+        ]
+        html_page = render_page(discipline, materials, tools, techniques, designs, projects, resources)
         destination = root / "disciplines" / discipline_id / "index.html"
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_text(html_page, encoding="utf-8")
