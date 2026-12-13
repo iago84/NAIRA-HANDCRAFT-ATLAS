@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NAIRA Editorial Product Map",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "updated",
+    "title",
+    "status",
+    "disclaimer",
+    "products"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 10
+    },
+    "status": {
+      "const": "outline_only"
+    },
+    "disclaimer": {
+      "type": "string",
+      "minLength": 80
+    },
+    "products": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "discipline",
+          "title",
+          "format",
+          "audience",
+          "promise",
+          "status",
+          "outline",
+          "asset_plan",
+          "evidence_gates",
+          "safety_boundary",
+          "rights_boundary",
+          "commercial_readiness",
+          "price",
+          "related_techniques"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "discipline": {
+            "enum": [
+              "wirework",
+              "cold-porcelain",
+              "masks",
+              "candles",
+              "soap",
+              "perfumery",
+              "incense",
+              "recycling",
+              "textile",
+              "resins",
+              "miniatures",
+              "decor"
+            ]
+          },
+          "title": {
+            "$ref": "#/$defs/bilingual"
+          },
+          "format": {
+            "type": "string",
+            "minLength": 3
+          },
+          "audience": {
+            "$ref": "#/$defs/bilingual"
+          },
+          "promise": {
+            "$ref": "#/$defs/bilingual"
+          },
+          "status": {
+            "const": "outline_only"
+          },
+          "outline": {
+            "type": "array",
+            "minItems": 5,
+            "items": {
+              "$ref": "#/$defs/bilingual"
+            }
+          },
+          "asset_plan": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence_gates": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string"
+            }
+          },
+          "safety_boundary": {
+            "$ref": "#/$defs/bilingual"
+          },
+          "rights_boundary": {
+            "$ref": "#/$defs/bilingual"
+          },
+          "commercial_readiness": {
+            "const": "blocked_pending_review"
+          },
+          "price": {
+            "type": [
+              "null",
+              "number"
+            ]
+          },
+          "related_techniques": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "es",
+        "en"
+      ],
+      "properties": {
+        "es": {
+          "type": "string",
+          "minLength": 2
+        },
+        "en": {
+          "type": "string",
+          "minLength": 2
+        }
+      }
+    }
+  }
+}
