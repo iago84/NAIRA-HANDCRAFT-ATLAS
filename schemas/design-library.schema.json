@@ -38,8 +38,27 @@
       "minItems": 12,
       "uniqueItems": true,
       "items": {
-        "type": "string",
-        "minLength": 2
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 2
+          },
+          "title": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 2
+            }
+          }
+        }
       }
     },
     "records": {
