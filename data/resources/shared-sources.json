@@ -1401,6 +1401,234 @@
       "relevance": "Museum educational handout outlines a simple cone-making sequence: grind aromatics, combine with makko, add liquid gradually, shape and dry; includes adult-supervision warning for burning.",
       "limitations": "Educational activity sheet, not a controlled formulation, emissions test or commercial manufacturing specification; review dust exposure, ingredient identity and indoor-air risks.",
       "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "imago-miniature-painting-beginners-es",
+      "discipline_scope": [
+        "miniatures"
+      ],
+      "title": "Pintura de miniaturas para principiantes: cómo empezar paso a paso",
+      "creator": "imago",
+      "url": "https://www.imagotribe.es/pintura-de-miniaturas-para-principiantes-como-empezar-paso-a-paso",
+      "resource_type": "tutorial",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish beginner guide with an ordered workflow: model preparation, primer, base colours, wash, drybrush, details, base and varnish.",
+      "limitations": "Retailer/editorial guide that names commercial products; treat recommendations as examples, not independent comparative testing. Spray primers and varnishes require label-compliant ventilation and PPE.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "los-juegos-avatar-miniature-painting-video-es",
+      "discipline_scope": [
+        "miniatures"
+      ],
+      "title": "¿Cómo empezar a pintar miniaturas? Guía para principiantes",
+      "creator": "Los Juegos de Ávatar",
+      "url": "https://www.youtube.com/watch?v=zM83iwBTVSo",
+      "resource_type": "video_tutorial",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish-language video with chapters on beginner materials, primer, painting stages, basing and practical starting advice.",
+      "limitations": "Personal creator demonstration, not a formal technical standard; verify product-specific instructions and do not assume spray use is safe indoors.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "wargamer-miniature-painting-beginners",
+      "discipline_scope": [
+        "miniatures"
+      ],
+      "title": "Painting miniatures — the complete beginner's guide",
+      "creator": "Wargamer",
+      "url": "https://www.wargamer.com/painting-miniatures",
+      "resource_type": "tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Illustrated beginner guide from model assembly and preparation through painting techniques, tools and finishing.",
+      "limitations": "Uses examples from specific tabletop miniature brands; check current product instructions. Editorial recommendations are not independent product tests.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "candle-science-wick-selection-guide",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "How to Properly Wick Container Candles",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/wicking-container-candles/",
+      "resource_type": "technical_tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Explains how to select a wick as a starting point from wax type and container diameter, then make labelled test candles and compare wick sizes.",
+      "limitations": "Recommendations are based on CandleScience waxes and test conditions; they are not transferable guarantees for other wax, fragrance, dye or vessel combinations.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "candle-science-basic-burn-test",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "How to Conduct a Basic Burn Test",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/how-to-conduct-a-burn-test/",
+      "resource_type": "testing_protocol",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Describes whole-life candle burn testing, sample labelling, observation, repeat burn cycles and recording soot/flame behaviour.",
+      "limitations": "Supplier guidance, not a complete EU conformity assessment. Candle formulation changes require retesting; supervised controlled testing and relevant European standards still need review.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "aromawax-candle-guide-es",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Cómo hacer velas: guía para principiantes",
+      "creator": "AROMA + WAX",
+      "url": "https://aromawax.eu/es/blogs/como-hacer-velas/como-hacer-velas-una-guia-sencilla-para-principiantes",
+      "resource_type": "tutorial",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish step-by-step guide covers formula recording, preparing the container and wick, wax handling, curing and a controlled burn-test procedure.",
+      "limitations": "Supplier guidance; wax temperatures, fragrance limits and wick selection must come from the exact product documentation. Does not itself certify a candle for sale.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "worbla-mask-making-guide",
+      "discipline_scope": [
+        "masks"
+      ],
+      "title": "Masks — Worbla Thermoplastics",
+      "creator": "Worbla",
+      "url": "https://www.worbla.com/?cat=48",
+      "resource_type": "tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer-hosted mask tutorial outlines forming a mask over a mould, smoothing seams, trimming, adding details, fitting straps and finishing.",
+      "limitations": "The tutorial mentions heat guns, craft knives, expanding foam and coatings. Follow each material's SDS and tool instructions; do not treat a maker tutorial as a ventilation or thermal-injury risk assessment.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "worbla-octopus-mask-costume-guide",
+      "discipline_scope": [
+        "masks"
+      ],
+      "title": "The Costume Making Guide — Octopus Mask Project",
+      "creator": "Worbla / Elemental Photography and Design",
+      "url": "https://www.worbla.com/?wps_products=the-costume-making-guide",
+      "resource_type": "project_tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Project walkthrough shows pattern drafting, EVA foam core, thermoplastic sandwiching, heat shaping, trimming and surface finishing.",
+      "limitations": "Project-specific build, not a universal pattern. Hot-air tools and blades require supervision, heat-safe workspace and exact material guidance.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "espazoabalar-epoxy-craft-es",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Artesanía con resina epoxi",
+      "creator": "espazoABALAR — Xunta de Galicia",
+      "url": "https://espazoabalar.edu.xunta.gal/es/agora-dixital/lab/microsecuencias/artesania-con-resina-epoxi",
+      "resource_type": "educational_tutorial",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Galician public educational resource in Spanish, with an interactive materials list and sequence for measuring, mixing two-part epoxy and casting a small craft object.",
+      "limitations": "The page describes ratios as product-dependent and includes heating advice that must not be generalised. Follow exact resin TDS/SDS; uncured epoxy can sensitise skin. Its educational PPE notes are not a complete exposure-control plan.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "quimicas-novelda-epoxy-craft-instructions",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Resina epoxi manualidades — modo de empleo",
+      "creator": "Químicas Novelda",
+      "url": "https://www.quimicasnovelda.com/wp-content/uploads/2020/03/Resina-Epoxi-Manualidades-Modo-de-empleo.pdf",
+      "resource_type": "product_instructions",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish product instruction sheet specifies the named craft resin's A:B mix ratio by weight, pigment guidance, mixing window, cure conditions and storage advice.",
+      "limitations": "The 2:1 ratio and times apply only to the product covered by this document. The document is from 2020; confirm current formulation, SDS, TDS and revision with supplier before use. Its bubble-removal suggestion must not be replicated with heat without checking flammability and manufacturer guidance.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "resinpro-epoxy-additives-guide-es",
+      "discipline_scope": [
+        "resins"
+      ],
+      "title": "Guía de aditivos en proyectos de arte con resina epoxi",
+      "creator": "ResinPro",
+      "url": "https://resinpro.es/ideas-y-consejos/paso-a-paso/aditivos-en-resina-epoxi/",
+      "resource_type": "tutorial",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish supplier guide explains mixing base and hardener, splitting batches for colours and adding liquid pigments, mica powders and decorative inclusions.",
+      "limitations": "Supplier-authored guidance; exact mixing ratio and additive loading are formulation-specific. Powder inhalation, uncured resin exposure and exotherm risks need separate controls.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "intertek-candle-safety-testing-es",
+      "discipline_scope": [
+        "candles"
+      ],
+      "title": "Servicios de ensayos de seguridad en velas",
+      "creator": "Intertek España",
+      "url": "https://www.intertek.es/bienes-de-consumo/ensayos-seguridad-velas/",
+      "resource_type": "testing_and_standards_reference",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish testing-laboratory overview describes European candle safety standards EN 15493, EN 15494 and EN 15426 and examples of fire, product and soot tests.",
+      "limitations": "Service overview, not the standards themselves or legal advice. Verify current standards editions, scope and applicability with a competent conformity specialist.",
+      "curation_status": "candidate_reviewed"
     }
   ]
 }
