@@ -62,3 +62,8 @@ The changes have been committed to the working branch. GitHub Actions must compl
 ## Release status
 
 PR #1 remains open and unmerged. `main` was not modified.
+
+
+## CI result after integration fix
+
+GitHub Actions run #83 on commit `2a53e9e14db12e46d1f783504d682b5f43da765c` completed with **success**. All workflow steps passed: dependency installation, validator unit tests, wirework page build, Atlas record validation (including the three aggregate schemas) and commercial product readiness check. This confirms the aggregate-schema integration fix on that commit. Any later commit requires its own CI result before release claims are updated.
