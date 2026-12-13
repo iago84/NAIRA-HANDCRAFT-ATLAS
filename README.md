@@ -115,3 +115,8 @@ The homepage discipline cards link to generated bilingual pages at `disciplines/
 ## Expanded technique and design libraries
 
 The original design library now contains 144 concept briefs across twelve visual families (12 disciplines × 12 concepts). A new source-backed technique tranche adds one additional bilingual technique record per discipline. These entries remain research-stage and pending review; concepts are not finished patterns, and documentary techniques are not physical tests or commercial approvals.
+
+
+## Editorial product roadmap
+
+The first bilingual product map for NAIRA CONTENT PLATFORM is stored in `data/products/editorial-product-map.json`. It contains one outline per Atlas discipline and is validated by a dedicated schema. All entries are planning-only, blocked pending source, rights, safety and editorial gates; no price or sale-ready status is asserted.
