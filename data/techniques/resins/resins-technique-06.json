@@ -1,0 +1,93 @@
+{
+  "id": "resins-epoxy-system-document-review",
+  "record_type": "technique",
+  "title": {
+    "es": "Revisión documental de un sistema epoxi",
+    "en": "Document review of an epoxy system"
+  },
+  "status": "research",
+  "evidence_level": "researched",
+  "risk_level": "high",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "epoxy-europe-safety-guidance",
+      "title": "Safety — Epoxy Europe",
+      "creator": "Epoxy Europe",
+      "url": "https://www.epoxy-europe.eu/safety/",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Proceso de escritorio para comprobar la documentación y los controles necesarios de un sistema de resina y endurecedor.",
+    "en": "Desk process for checking the documentation and controls required for a resin and hardener system."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar el alcance y las limitaciones de la técnica.",
+      "en": "Identify the technique's scope and limitations."
+    },
+    {
+      "es": "Reconocer qué documentación falta antes de convertirla en una guía publicable.",
+      "en": "Recognise which evidence is missing before turning it into a publishable guide."
+    }
+  ],
+  "content": {
+    "scope": {
+      "es": "No es una técnica de mezcla o vertido. La resina sin curar puede causar sensibilización; la ficha solo organiza la revisión previa.",
+      "en": "This is not a mixing or pouring technique. Uncured resin can cause sensitisation; this record only organises pre-use review."
+    },
+    "prerequisites": {
+      "es": "Revisar la ficha del material y las herramientas exactas antes de redactar instrucciones de ejecución.",
+      "en": "Review the exact material and tool documentation before writing execution instructions."
+    },
+    "application": {
+      "es": "Selección y evaluación documental de sistemas epoxi para proyectos creativos; no valida un producto ni una fórmula.",
+      "en": "Documentary selection and assessment of epoxy systems for creative projects; it does not validate a product or formula."
+    },
+    "steps": [
+      {
+        "es": "Identifica fabricante, producto, componentes A/B y referencia exacta de cada envase.",
+        "en": "Identify the manufacturer, product, A/B components and exact reference for each container."
+      },
+      {
+        "es": "Obtén SDS vigentes de cada componente y la TDS del sistema completo.",
+        "en": "Obtain current SDS for each component and the TDS for the complete system."
+      },
+      {
+        "es": "Compara proporción de mezcla, rango de temperatura, espesor de colada y tiempo de curado indicados por el fabricante.",
+        "en": "Compare mixing ratio, temperature range, casting thickness and cure time stated by the manufacturer."
+      },
+      {
+        "es": "Extrae de las SDS los peligros, controles de exposición, guantes, protección ocular, ventilación y gestión de residuos aplicables.",
+        "en": "Extract applicable hazards, exposure controls, gloves, eye protection, ventilation and waste handling from the SDS."
+      },
+      {
+        "es": "Bloquea cualquier proceso práctico hasta resolver discrepancias documentales y obtener revisión competente.",
+        "en": "Block any practical process until document discrepancies are resolved and competent review is obtained."
+      }
+    ],
+    "safety": {
+      "es": "No abrir, mezclar ni lijar resina sin curar. Las recomendaciones de EPI deben derivarse de las SDS exactas y de la evaluación de tarea.",
+      "en": "Do not open, mix or sand uncured resin. PPE recommendations must come from the exact SDS and task assessment."
+    },
+    "editorial_boundary": {
+      "es": "Contenido investigado y documental. No se afirma prueba física, revisión experta ni autorización comercial.",
+      "en": "Researched documentary content. No physical test, expert review or commercial clearance is claimed."
+    }
+  }
+}
