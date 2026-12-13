@@ -1,0 +1,93 @@
+{
+  "id": "candles-wick-selection-documentation",
+  "record_type": "technique",
+  "title": {
+    "es": "Selección documental de mecha",
+    "en": "Documentary wick selection"
+  },
+  "status": "research",
+  "evidence_level": "researched",
+  "risk_level": "high",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "candlescience-wick-guide-current",
+      "title": "CandleScience wick selection guide and testing information",
+      "creator": "CandleScience",
+      "url": "https://www.candlescience.com/learning/wick-guide/",
+      "resource_type": "manufacturer",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Método de escritorio para comparar variables de cera, recipiente, diámetro y mecha antes de definir un protocolo de ensayo.",
+    "en": "Desk method to compare wax, vessel, diameter and wick variables before defining a test protocol."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar el alcance y las limitaciones de la técnica.",
+      "en": "Identify the technique's scope and limitations."
+    },
+    {
+      "es": "Reconocer qué documentación falta antes de convertirla en una guía publicable.",
+      "en": "Recognise which evidence is missing before turning it into a publishable guide."
+    }
+  ],
+  "content": {
+    "scope": {
+      "es": "No selecciona una mecha final ni sustituye un ensayo de combustión de ciclo completo. No se realizará combustión en esta fase.",
+      "en": "It does not select a final wick or replace a full-life burn test. No combustion will be performed in this phase."
+    },
+    "prerequisites": {
+      "es": "Revisar la ficha del material y las herramientas exactas antes de redactar instrucciones de ejecución.",
+      "en": "Review the exact material and tool documentation before writing execution instructions."
+    },
+    "application": {
+      "es": "Desarrollo documental de sistemas de vela en recipiente; no es una receta ni una certificación.",
+      "en": "Documentary development of container candle systems; not a formula or certification."
+    },
+    "steps": [
+      {
+        "es": "Registra fabricante, referencia y ficha técnica de la cera exacta.",
+        "en": "Record the manufacturer, reference and technical data for the exact wax."
+      },
+      {
+        "es": "Registra material, forma y diámetro interior del recipiente previsto.",
+        "en": "Record the material, shape and internal diameter of the proposed vessel."
+      },
+      {
+        "es": "Documenta fragancia, colorantes y aditivos previstos con sus límites y documentación propia.",
+        "en": "Document intended fragrance, dyes and additives with their limits and supporting documents."
+      },
+      {
+        "es": "Consulta la guía de mechas solo como punto de partida y registra sus condiciones y limitaciones.",
+        "en": "Use the wick guide only as a starting point and record its conditions and limitations."
+      },
+      {
+        "es": "Prepara una matriz de variables y un futuro protocolo de ensayo; bloquea cualquier afirmación de seguridad o venta hasta completar pruebas competentes.",
+        "en": "Prepare a variable matrix and future test protocol; block safety or sales claims until competent testing is complete."
+      }
+    ],
+    "safety": {
+      "es": "La combustión de velas requiere ensayo específico y control de incendio, calor y emisiones. Esta ficha es documental: no encender velas ni recomendar una mecha final.",
+      "en": "Candle combustion requires specific testing and control of fire, heat and emissions. This record is documentary: do not light candles or recommend a final wick."
+    },
+    "editorial_boundary": {
+      "es": "Contenido investigado y documental. No se afirma prueba física, revisión experta ni autorización comercial.",
+      "en": "Researched documentary content. No physical test, expert review or commercial clearance is claimed."
+    }
+  }
+}
