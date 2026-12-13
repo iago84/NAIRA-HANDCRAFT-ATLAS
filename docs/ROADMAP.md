@@ -1,37 +1,45 @@
 # Roadmap
 
 ## Phase 1 — Public Atlas MVP
-- [x] Static responsive web shell.
-- [x] Spanish/English interface.
-- [x] Twelve discipline categories.
-- [x] Search and skill-level filter.
-- [x] Initial technique taxonomy.
-- [x] Pinterest and YouTube discovery links.
-- [x] Editorial, content-model and rights documentation.
-- [ ] Verify image provenance and replace temporary visuals as needed.
-- [ ] Configure and verify GitHub Pages publication.
+- [x] Static responsive web shell and bilingual ES/EN interface.
+- [x] Twelve discipline categories and initial technique taxonomy.
+- [x] Discipline search and skill-level filter.
+- [x] Editorial, content-model, source and rights documentation.
+- [x] PWA foundation and GitHub Pages workflows.
+- [ ] Complete hosted browser/device PWA certification and image provenance review.
 
 ## Phase 2 — Research library
-- [ ] Individual technique pages with unique URLs.
-- [ ] Structured records under data/.
-- [ ] Curated Pinterest references with creator/source attribution.
-- [ ] Curated YouTube/video records and official embeds where permitted.
-- [ ] Materials, tools, cost and project indexes.
-- [ ] Editorial review and update dates.
+- [x] Structured bilingual records under data/ with schemas and validation.
+- [x] Generated pages for twelve discipline libraries.
+- [x] Materials, tools, techniques, designs, projects and source registers.
+- [x] Curated tutorial/reference section with discipline, type and language filters.
+- [ ] Reach five individually inspected qualifying tutorials per discipline (113 shared resource records are not all practical tutorials).
+- [ ] Complete individual technique pages beyond section-anchor deep links.
 
 ## Phase 3 — Practical workshop
-- [ ] Step-by-step guides and original diagrams.
-- [ ] Project difficulty and realistic time estimates.
-- [ ] Safety cards by material and tool.
-- [ ] Tested-project records with conditions and results.
-- [ ] Filters for materials, project type and budget.
+- [x] Original Wirework diagrams and a reusable visual asset policy.
+- [x] Wirework technique progression, tool/material dossiers and beginner manuscript draft.
+- [x] Project proposals and documentary/virtual validation framework.
+- [ ] Add further original process diagrams and accessible visual sequences across disciplines.
+- [ ] Complete human technical, safety and rights reviews.
+- [ ] Record physical prototypes and test evidence when that phase is authorised.
+- [ ] Add advanced filters for material, project type and verified cost.
 
 ## Phase 4 — NAIRA Content Platform bridge
-- [ ] Export approved Atlas entries as editorial briefs.
-- [ ] Generate PDF outlines and project packs.
-- [ ] Track original assets, rights and source licences.
-- [ ] Create premium value through original patterns, templates, photography and tested project collections.
-- [ ] Keep public knowledge distinct from subscriber-only deliverables.
+- [x] Bilingual editorial product outlines and a Wirework product brief.
+- [x] PDF generation pipeline with fail-closed readiness gates.
+- [ ] Complete approved source records, original project assets, rights and safety review.
+- [ ] Generate and proofread ES/EN commercial PDFs only after readiness passes.
+- [ ] Package original patterns, worksheets and companion files.
+
+## Phase 5 — Research operations and external-agent handoff
+- [x] Global static search index across canonical records and aggregate design/project registers.
+- [x] Global search UI and stable discipline record anchors.
+- [x] Public metadata extraction utility for YouTube oEmbed and public HTML pages.
+- [x] Search query pack for Pinterest, YouTube, manufacturers, standards and educational sites.
+- [x] Shared TRAE/KILO operating contract and dedicated prompts.
+- [ ] Run human browser review of source-candidate workflow on representative Pinterest, YouTube and manufacturer pages.
+- [ ] Continue cross-discipline tutorial curation and technical evidence research.
 
 ## Editorial priority
-Begin with wirework, cold porcelain, masks and creative upcycling. They offer varied visual projects and can support themed beginner/intermediate PDF collections. Safety-sensitive topics such as cold-process soap, fragrance, resin and candles require specialist source review before detailed recipes or procedures are published.
+Continue Wirework as the first flagship, then expand source-backed work across cold porcelain, masks and creative upcycling. Safety-sensitive disciplines such as soap, fragrance, resin, candles and incense require exact product documentation and competent review before detailed hazardous instructions or commercial publication.
