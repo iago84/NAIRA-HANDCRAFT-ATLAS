@@ -46,3 +46,22 @@ Never assume fragrance oil is skin-safe or candle-safe from its marketing name. 
 - EUR-Lex, General Product Safety Regulation (EU) 2023/988: https://eur-lex.europa.eu/eli/reg/2023/988/oj — general consumer product safety framework.
 
 These are authoritative or specialist references for hazard/regulatory mapping, not approvals for any Atlas product. Exact SKU documentation, current consolidated legislation/standard editions, competent review and physical validation remain separate gates.
+
+
+## Batch 07 Tranche 03 — current product documents and revision corrections (2026-12-13)
+
+### Soap
+- Stephenson CRYSTAL ST manufacturer SDS v12, 24/07/2025, article WCR0089: https://stephenson.lon1.cdn.digitaloceanspaces.com/CRYSTAL-ST-%28EN%29---SDS-V12.pdf — identifies Personal Care/Cosmetic use and mixture not classified as dangerous under CLP; not hazard-free and does not approve the finished cosmetic. Confirm distributor SKU/market match.
+- Quimipur sodium hydroxide pearls SDS v2, 09/04/2024: https://quimipur.com/wp-content/uploads/2024/10/SODIO-HIDROXIDO-PERLAS-Espanol.pdf — CAS 1310-73-2, H290/H314; exact supplier grade only.
+
+### Perfumery
+- Cosy Owl Lemon & Lavender code TCDL-CFRA-BOWL-NLAL documentation index: https://cosyowl.com/fragrance-and-essential-oil-data-sheets — lists SDS, 5/10/15% CLP, IFRA and allergen declaration; individual SDS/allergen PDFs still need extraction.
+- IFRA 52nd Amendment end-of-consultation update (01/09/2026): https://ifrafragrance.org/latest-updates/ifra-news/ifra-publishes-end-of-consultation-letter-for-the-52nd-amendment-to-the-ifra-standards — final notification expected January 2027; as of 13/12/2026 do not claim 52nd Amendment formally in force.
+- Naturcera product documentation portal: https://naturcera.com/pages/documentacion-tecnica — product-specific fragrance SDS/IFRA/allergen PDFs and wax TDS/SDS are listed; exact SKU and revisions must be retained.
+
+### Candles
+- Kerax KeraSoy Container TDS v5.0, prepared 28/02/2017 and revised 26/08/2020 (reseller-hosted copy): https://kitlumanari.ro/wp-content/uploads/2025/09/KeraSoy4130_TDS.pdf — not the earlier v1.0/2017 reference; request canonical current version from Kerax.
+- CandleScience wick selection and testing: https://www.candlescience.com/learning/wick-guide/ — wick chart is an estimate, finished candles require burn tests.
+- CandleScience full burn-test guide: https://www.candlescience.com/learning/how-to-conduct-a-burn-test/ — evaluates complete candle life; not EN conformity certification.
+
+Document archive status is tracked in `data/evidence-manifest.json`. Original PDF binaries have not yet been archived; SHA-256 values remain null until exact source bytes are obtained.
