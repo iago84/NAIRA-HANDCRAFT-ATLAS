@@ -1135,6 +1135,272 @@
       "relevance": "Guía de iniciación que reúne demostración, FAQ y método de preparación, aplicación y sellado.",
       "limitations": "Fuente editorial de una creadora; las recomendaciones deben contrastarse con ficha técnica del producto y sustrato.",
       "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "squidmar-first-miniature-guide",
+      "discipline_scope": [
+        "miniatures"
+      ],
+      "title": "Ultimate Guide to Painting Your First Miniature",
+      "creator": "Squidmar Miniatures",
+      "url": "https://www.youtube.com/watch?v=S7-At4qVC84",
+      "resource_type": "video_tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Long-form beginner walkthrough covering model selection, assembly, gap filling, brushes, priming, acrylics, washes, contrast paints and simple basing.",
+      "limitations": "Creator-led video with affiliate disclosures; techniques and products are examples, not universal specifications. Knife, glue and paint hazards need separate controls.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "woodland-scenics-diorama-video-series",
+      "discipline_scope": [
+        "miniatures"
+      ],
+      "title": "Scene-A-Rama Diorama Videos",
+      "creator": "Woodland Scenics",
+      "url": "https://woodlandscenics.woodlandscenics.com/show/videos/scenearama",
+      "resource_type": "tutorial_collection",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manufacturer video collection includes start-to-finish dioramas, structures, easy landscape and sculpting tips.",
+      "limitations": "Collection/index rather than a single tutorial; select individual videos and verify materials, availability and safety before counting them as separate resources.",
+      "curation_status": "discovery_only"
+    },
+    {
+      "id": "practical-embroidery-18-stitches-es",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Puntadas de bordado básicas para principiantes",
+      "creator": "Practical Embroidery",
+      "url": "https://practicalembroidery.eu/es/PUNTADAS-DE-BORDADO-BASICAS-PARA-PRINCIPIANTES/",
+      "resource_type": "tutorial",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Spanish-language beginner guide to 18 hand-embroidery stitches, with practice sampler, materials and video support.",
+      "limitations": "The downloadable sampler and instructional content remain third-party copyrighted material; Atlas should link rather than reproduce. Check fabric/needle suitability.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "practical-embroidery-video-lessons",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Video Lessons: Hand Embroidery",
+      "creator": "Practical Embroidery",
+      "url": "https://practicalembroidery.eu/es/lecciones-en-video/",
+      "resource_type": "tutorial_collection",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Video lesson library lists individual hand embroidery and hand-sewing techniques, including backstitch, ladder stitch, darning, catch stitch and slip stitch.",
+      "limitations": "Treat as a discovery index; open and curate each individual lesson before counting it toward discipline targets.",
+      "curation_status": "discovery_only"
+    },
+    {
+      "id": "domestika-raised-embroidery-course",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Introduction to Raised Embroidery",
+      "creator": "Adriana Torres / Domestika",
+      "url": "https://api.domestika.org/en/courses/711-introduction-to-raised-embroidery",
+      "resource_type": "course",
+      "language": "es-en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Beginner course with 25 lessons and 3h37, available Spanish and English audio, covering materials, foundational stitches and raised embroidery project.",
+      "limitations": "Paid-course listing; price/access may change. Do not copy course patterns, lesson assets or teaching text.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "ifixit-hand-sewing-path",
+      "discipline_scope": [
+        "textile"
+      ],
+      "title": "Learn to Hand Sew: A Guided Path",
+      "creator": "iFixit",
+      "url": "https://www.ifixit.com/Wiki/Learn_to_Hand_Sew",
+      "resource_type": "tutorial_collection",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Ordered learning path for hand-sewing tools and stitches, then practical repairs using backstitch, whip stitch and herringbone stitch.",
+      "limitations": "Landing page is a curated path; verify individual linked lessons and adapt repair advice to textile/fiber type.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "scent-institute-perfume-formulation-course",
+      "discipline_scope": [
+        "perfumery"
+      ],
+      "title": "Make Your Own Perfume — Professional Level 2",
+      "creator": "Scent Institute",
+      "url": "https://scentinstitute.com/courses/professional/",
+      "resource_type": "course",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Course page describes modules on raw materials, olfactory descriptors, weighed accords, dilution, maturation, stability testing, IFRA checks, allergen labelling and costing.",
+      "limitations": "Page states free access but verify current enrolment and syllabus. Training is not a qualified cosmetic safety assessment, Product Information File or EU market authorisation.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "lelegard-fragrance-development-training",
+      "discipline_scope": [
+        "perfumery"
+      ],
+      "title": "Perfume Creation Training — Fragrance Development",
+      "creator": "Laboratoires Lelégard",
+      "url": "https://www.laboratoireslelegard.com/en/product/perfume-development-training/",
+      "resource_type": "training",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Professional training outline covers raw-material families, olfactory notes, formulation, EU Cosmetics Regulation 1223/2009, IFRA checks and allergen calculations.",
+      "limitations": "Commercial training by quotation; page outline is not a complete course or a substitute for product-specific safety assessment.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "soapguild-hot-process-beginners",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Hot Process for Beginners",
+      "creator": "Handcrafted Soap and Cosmetic Guild",
+      "url": "https://www.soapguild.org/tools-and-resources/resource-center/71/hot-process-soap-beginners",
+      "resource_type": "tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Step-by-step educational introduction to hot-process soap, equipment, weighing, oil melting and lye-solution workflow.",
+      "limitations": "Uses caustic alkali and heated equipment. Do not reproduce as a ready-to-use formula; exact SDS, competent safety review, validated calculations and local cosmetics obligations are required.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "sare-cold-process-soap-manual",
+      "discipline_scope": [
+        "soap"
+      ],
+      "title": "Soap-making Manual — Cold Process Steps",
+      "creator": "SARE",
+      "url": "https://www.sare.org/wp-content/uploads/Soap-making-Manual-3-22-18-11.pdf",
+      "resource_type": "manual",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Manual contains a cold-process sequence covering PPE, weighing, lye dilution, oil preparation, temperature control and reaching trace.",
+      "limitations": "US educational manual; not an EU cosmetic compliance assessment. Lye handling is high-risk and requires product SDS, suitable facilities and expert review; do not treat its example temperatures as universal.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "icea-natural-incense-standard",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Natural Incense and Home Fragrances Standard DTR 13",
+      "creator": "ICEA",
+      "url": "https://icea.bio/wp-content/uploads/2019/07/Technical-standard-Natural-Inceses-and-home-fragrances.pdf",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Describes production approaches including masala mixing, hand rolling, extrusion and cone/stick formats, with ingredient-function categories.",
+      "limitations": "2017 certification standard, not a validated household recipe or current EU legal opinion; verify current edition and scope before making certification claims.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "naha-incense-making-methods",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Aromatherapy Incense — Making Methods",
+      "creator": "National Association for Holistic Aromatherapy",
+      "url": "https://naha.org/assets/product-downloads/NAHA-Aromatherapy-Winter2021-Final-HQOptEmail-SECURED.pdf",
+      "resource_type": "educational_article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Magazine article section describes vertical and horizontal dipping approaches for incense sticks and drying/handling stages.",
+      "limitations": "Aromatherapy trade publication, not an independent emissions or occupational-safety assessment; essential-oil exposure and combustion risks need separate review.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "incense-small-factory-occupational-study",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "Incense and Joss Stick Making in Small Household Factories, Thailand",
+      "creator": "International Journal of Occupational and Environmental Medicine / PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7767602/",
+      "resource_type": "research_article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Occupational study documents dust, chemical and equipment hazards observed in small incense-making workplaces.",
+      "limitations": "Study context and exposure conditions are specific to surveyed factories; do not generalise numeric exposure or assume every home process has identical risk.",
+      "curation_status": "candidate_reviewed"
+    },
+    {
+      "id": "mingei-incense-cones-howto",
+      "discipline_scope": [
+        "incense"
+      ],
+      "title": "How to Make Incense — Expanded Resources",
+      "creator": "Mingei International Museum",
+      "url": "https://mingei.cdn.rygn.io/media/Incense-Expanded-Resources.pdf?v=1615244573",
+      "resource_type": "tutorial",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      },
+      "relevance": "Museum educational handout outlines a simple cone-making sequence: grind aromatics, combine with makko, add liquid gradually, shape and dry; includes adult-supervision warning for burning.",
+      "limitations": "Educational activity sheet, not a controlled formulation, emissions test or commercial manufacturing specification; review dust exposure, ingredient identity and indoor-air risks.",
+      "curation_status": "candidate_reviewed"
     }
   ]
 }
