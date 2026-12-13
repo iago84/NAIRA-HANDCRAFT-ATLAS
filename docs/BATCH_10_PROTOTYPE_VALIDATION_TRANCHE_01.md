@@ -81,3 +81,8 @@ All 18 protocols are `planned_not_built`. Exact product selection is pending; ac
 ## Next practical action
 
 Build only after selecting the exact materials and reviewing their instructions. Start with one low-risk project, capture the evidence in the register, then decide whether a second unit or repeat sample is justified. The first real build report should update the evidence state rather than rewrite the protocol as if the result were known.
+
+
+## CI verification
+
+GitHub Actions run #84 (run ID `49096667721`) on branch head `285b02e27113eecbb2b51ad8d7deda7de590c7a3` completed successfully. The validator unit tests, wirework page build, Atlas record and aggregate validation (including the new Batch 10 prototype register/schema), and commercial product readiness check all passed. This validates the tested commit; subsequent documentation-only commits still require their own run before their exact head can be called CI-green.
