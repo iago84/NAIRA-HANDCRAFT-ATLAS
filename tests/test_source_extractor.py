@@ -27,6 +27,10 @@ class SourceExtractorTests(unittest.TestCase):
             with self.subTest(url=url), self.assertRaises(ValueError):
                 validate_public_url(url)
 
+    def test_rejects_private_ip_literal(self):
+        with self.assertRaises(ValueError):
+            validate_public_url("https://127.0.0.1/private")
+
     def test_candidate_schema_requires_manual_review_and_link_only_rights(self):
         schema = json.loads((ROOT / "schemas/source-candidate.schema.json").read_text(encoding="utf-8"))
         candidate = {
