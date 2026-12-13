@@ -48,7 +48,7 @@ A beginner who wants to start wirework jewellery at home with a small, clearly e
 
 ## Evidence and production rules
 
-- The first three technique records currently exist as researched drafts. They are not physically tested by NAIRA.
+- Ten core technique records now exist in the Wirework library as researched/draft material. They are not physically tested by NAIRA and still require claim-level source review and independent editorial checks.
 - Tools and materials have preliminary records; manufacturer specifications and product-specific limits remain to be researched.
 - External Beadaholique resources are linked only. No video, photo, pattern or transcript reuse is authorised by this brief.
 - Do not publish fixed wire gauges, alloy claims, tool capacities or cost claims without primary-source evidence.
@@ -76,4 +76,9 @@ Price, page count and launch date remain undecided until scope, production costs
 
 ## First milestone
 
-Complete authoritative wire/material/tool research, expand the technique library from three to ten records, and prototype one original beginner project. Reassess product scope after the first documented build.
+Complete authoritative wire/material/tool research, review the ten-record technique library claim by claim, complete authoritative wire/material/tool research, and prepare one original beginner project for a separately authorised physical-validation phase. Reassess product scope after the first documented build.
+
+
+## Manuscript handoff
+
+The current bilingual editorial manuscript is `products/manuscripts/wirework-beginner-guide-bilingual.md`. It is a draft source document, not a released product. Original diagrams are listed in `docs/ASSET_LIBRARY.md`. The PDF manifest remains blocked until source approval, physical validation, original project photography, rights review and all other release gates pass.
