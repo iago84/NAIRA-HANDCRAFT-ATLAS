@@ -6,6 +6,7 @@ AGGREGATE_SCHEMAS = {
     "data/designs/design-library-v1.json": "schemas/design-library.schema.json",
     "data/designs/visual-system-v1.json": "schemas/visual-system.schema.json",
     "data/evidence-manifest.json": "schemas/evidence-manifest.schema.json",
+    "data/prototype-validation/batch-10-tranche-01.json": "schemas/prototype-validation.schema.json",
 }
 
 def validate_record(record, schema):
