@@ -1,0 +1,24 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"NAIRA Atlas external-source candidate",
+  "type":"object",
+  "required":["candidate_schema_version","candidate_only","review_status","platform","title","creator","canonical_url","language","resource_type","rights","limitations"],
+  "properties":{
+    "candidate_schema_version":{"const":"1.0.0"},
+    "candidate_only":{"const":true},
+    "review_status":{"const":"needs_human_review"},
+    "platform":{"enum":["youtube","pinterest","web"]},
+    "discipline_scope":{"type":"array","items":{"enum":["wirework","cold-porcelain","masks","candles","soap","perfumery","incense","recycling","textile","resins","miniatures","decor"]}},
+    "title":{"type":"string"},
+    "creator":{"type":"string"},
+    "canonical_url":{"type":"string","format":"uri","pattern":"^https://"},
+    "description":{"type":"string"},
+    "language":{"enum":["es","en","multi","unknown"]},
+    "resource_type":{"enum":["article","video","manufacturer","standard","sds","book","other"]},
+    "rights":{"type":"object","required":["reuse","embedding"],"properties":{"reuse":{"const":"link_only"},"embedding":{"const":"not_checked"}}},
+    "extraction_method":{"type":"string"},
+    "extracted_at":{"type":"string"},
+    "limitations":{"type":"string","minLength":20}
+  },
+  "additionalProperties":true
+}
