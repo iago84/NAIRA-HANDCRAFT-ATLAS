@@ -1,0 +1,93 @@
+{
+  "id": "perfumery-blotter-comparative-evaluation",
+  "record_type": "technique",
+  "title": {
+    "es": "Evaluación comparativa en tiras olfativas",
+    "en": "Comparative blotter evaluation"
+  },
+  "status": "research",
+  "evidence_level": "researched",
+  "risk_level": "high",
+  "languages": [
+    "es",
+    "en"
+  ],
+  "author": "NAIRA Studio",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "sources": [
+    {
+      "id": "perfumer-flavorist-blotter-fixation",
+      "title": "Demonstrating perfume fixation",
+      "creator": "Perfumer & Flavorist",
+      "url": "https://www.perfumerflavorist.com/fragrance/fine-fragrance/article/21861645/demonstrating-perfume-fixation",
+      "resource_type": "article",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    }
+  ],
+  "related_records": [],
+  "commercial_eligibility": "pending",
+  "summary": {
+    "es": "Estructura documental para observar y registrar la evolución olfativa en tiras de evaluación, sin aplicación cutánea ni formulación.",
+    "en": "Documentary framework for observing and recording fragrance evolution on evaluation strips, without skin application or formulation."
+  },
+  "learning_outcomes": [
+    {
+      "es": "Identificar el alcance y las limitaciones de la técnica.",
+      "en": "Identify the technique's scope and limitations."
+    },
+    {
+      "es": "Reconocer qué documentación falta antes de convertirla en una guía publicable.",
+      "en": "Recognise which evidence is missing before turning it into a publishable guide."
+    }
+  ],
+  "content": {
+    "scope": {
+      "es": "Referencia técnica sobre observación en blotters y evaporación; no es una guía para mezclar materias primas o evaluar seguridad cutánea.",
+      "en": "Technical reference on blotter observation and evaporation; not a guide to mixing raw materials or assessing skin safety."
+    },
+    "prerequisites": {
+      "es": "Revisar la ficha del material y las herramientas exactas antes de redactar instrucciones de ejecución.",
+      "en": "Review the exact material and tool documentation before writing execution instructions."
+    },
+    "application": {
+      "es": "Comparación descriptiva de materias aromáticas y evolución temporal; no es formulación de perfume comercial.",
+      "en": "Descriptive comparison of aromatic materials and time evolution; not a commercial perfume formulation."
+    },
+    "steps": [
+      {
+        "es": "Identifica cada materia prima y reúne su SDS, certificado IFRA cuando aplique y restricciones de proveedor.",
+        "en": "Identify each raw material and collect its SDS, IFRA certificate where applicable and supplier restrictions."
+      },
+      {
+        "es": "Diseña una hoja de registro con código, lote, fecha y condiciones de observación.",
+        "en": "Design a log sheet with code, batch, date and observation conditions."
+      },
+      {
+        "es": "Define intervalos de observación y una escala descriptiva antes de comparar muestras.",
+        "en": "Define observation intervals and a descriptive scale before comparing samples."
+      },
+      {
+        "es": "Registra únicamente observaciones olfativas documentadas; no conviertas impresiones subjetivas en propiedades terapéuticas o de seguridad.",
+        "en": "Record only documented olfactory observations; do not turn subjective impressions into therapeutic or safety claims."
+      },
+      {
+        "es": "Mantén la ficha como protocolo de evaluación documental hasta contar con revisión competente y controles de exposición.",
+        "en": "Keep the record as a documentary evaluation protocol until competent review and exposure controls are in place."
+      }
+    ],
+    "safety": {
+      "es": "No mezclar, diluir ni aplicar materias primas sobre la piel en esta ficha. Consultar SDS y límites IFRA del producto exacto; evitar exposición no controlada.",
+      "en": "Do not mix, dilute or apply raw materials to skin in this record. Consult the exact product SDS and IFRA limits; avoid uncontrolled exposure."
+    },
+    "editorial_boundary": {
+      "es": "Contenido investigado y documental. No se afirma prueba física, revisión experta ni autorización comercial.",
+      "en": "Researched documentary content. No physical test, expert review or commercial clearance is claimed."
+    }
+  }
+}
