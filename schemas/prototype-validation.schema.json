@@ -1,0 +1,256 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NAIRA Batch 10 Prototype Validation Register",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "updated",
+    "title",
+    "status",
+    "disclaimer",
+    "scope",
+    "project_count",
+    "protocols"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "title": {
+      "type": "string"
+    },
+    "status": {
+      "const": "protocols_prepared_not_built"
+    },
+    "disclaimer": {
+      "type": "string",
+      "minLength": 80
+    },
+    "scope": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "wirework",
+          "cold-porcelain",
+          "masks",
+          "recycling",
+          "textile",
+          "miniatures"
+        ]
+      }
+    },
+    "project_count": {
+      "const": 18
+    },
+    "protocols": {
+      "type": "array",
+      "minItems": 18,
+      "maxItems": 18,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "project_id",
+          "discipline",
+          "title",
+          "protocol_status",
+          "material_selection",
+          "proposed_bill_of_materials",
+          "tools",
+          "target_dimensions",
+          "construction_steps",
+          "photo_checklist",
+          "observation_log_fields",
+          "acceptance_criteria",
+          "quality_checks",
+          "repeatability_plan",
+          "safety_constraints",
+          "evidence_state"
+        ],
+        "properties": {
+          "project_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "discipline": {
+            "enum": [
+              "wirework",
+              "cold-porcelain",
+              "masks",
+              "recycling",
+              "textile",
+              "miniatures"
+            ]
+          },
+          "title": {
+            "type": "object",
+            "required": [
+              "es",
+              "en"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "es": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              }
+            }
+          },
+          "protocol_status": {
+            "const": "planned_not_built"
+          },
+          "material_selection": {
+            "type": "object",
+            "required": [
+              "status",
+              "exact_products",
+              "required_before_build"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "status": {
+                "const": "pending_exact_selection"
+              },
+              "exact_products": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              },
+              "required_before_build": {
+                "type": "array",
+                "minItems": 4,
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "proposed_bill_of_materials": {
+            "type": "string"
+          },
+          "tools": {
+            "type": "string"
+          },
+          "target_dimensions": {
+            "type": "object",
+            "required": [
+              "status",
+              "unit",
+              "proposal",
+              "actual_measurements"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "status": {
+                "const": "proposal_only_not_measured"
+              },
+              "unit": {
+                "const": "mm"
+              },
+              "proposal": {
+                "type": "string"
+              },
+              "actual_measurements": {
+                "type": [
+                  "object",
+                  "null"
+                ]
+              }
+            }
+          },
+          "construction_steps": {
+            "type": "object",
+            "required": [
+              "es",
+              "en"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "es": {
+                "type": "array",
+                "minItems": 5,
+                "maxItems": 5,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "en": {
+                "type": "array",
+                "minItems": 5,
+                "maxItems": 5,
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "photo_checklist": {
+            "type": "array",
+            "minItems": 4,
+            "items": {
+              "type": "string"
+            }
+          },
+          "observation_log_fields": {
+            "type": "array",
+            "minItems": 5,
+            "items": {
+              "type": "string"
+            }
+          },
+          "acceptance_criteria": {
+            "type": "string"
+          },
+          "quality_checks": {
+            "type": "string"
+          },
+          "repeatability_plan": {
+            "type": "string"
+          },
+          "safety_constraints": {
+            "type": "string"
+          },
+          "evidence_state": {
+            "type": "object",
+            "required": [
+              "physical_build",
+              "photos",
+              "measurements",
+              "repeatability",
+              "commercial_clearance"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "physical_build": {
+                "const": "not_started"
+              },
+              "photos": {
+                "const": "not_provided"
+              },
+              "measurements": {
+                "const": "not_taken"
+              },
+              "repeatability": {
+                "const": "not_tested"
+              },
+              "commercial_clearance": {
+                "const": "not_cleared"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
