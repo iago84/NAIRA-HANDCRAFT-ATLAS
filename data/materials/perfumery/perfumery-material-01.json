@@ -80,18 +80,44 @@
         "reuse": "link_only",
         "embedding": "not_checked"
       }
+    },
+    {
+      "id": "ifra-52nd-amendment-status-2026",
+      "title": "IFRA 52nd Amendment status and end-of-consultation update",
+      "creator": "IFRA",
+      "url": "https://ifrafragrance.org/latest-updates/ifra-news/ifra-publishes-end-of-consultation-letter-for-the-52nd-amendment-to-the-ifra-standards",
+      "resource_type": "standard",
+      "language": "en",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
+    },
+    {
+      "id": "naturcera-technical-documentation-portal-2026",
+      "title": "Naturcera technical documentation portal: fragrance SDS, IFRA and allergen declarations",
+      "creator": "Naturcera",
+      "url": "https://naturcera.com/pages/documentacion-tecnica",
+      "resource_type": "manufacturer",
+      "language": "es",
+      "reviewed_at": "2026-12-13",
+      "rights": {
+        "reuse": "link_only",
+        "embedding": "not_checked"
+      }
     }
   ],
   "related_records": [],
   "commercial_eligibility": "pending",
   "summary": {
-    "es": "Fragancia de referencia localizada: Cosy Owl Lemon & Lavender (TCDL-CFRA-BOWL-NLAL), con certificado IFRA de 51.ª enmienda emitido 09/02/2024; SDS y alérgenos figuran en índice pero no se descargaron. Certificado histórico, requiere actualización. SDS VWR etanol 96% Ph.Eur. 20905 (v7.6, 19/12/2023) lo clasifica H225/H319 y limita el uso a reactivo químico, no recomendado como solvente de perfumería de consumo.",
-    "en": "Reference fragrance located: Cosy Owl Lemon & Lavender (TCDL-CFRA-BOWL-NLAL), with a 51st Amendment IFRA certificate issued 09/02/2024; SDS and allergen files are listed in the index but were not downloaded. Historical certificate; update required. VWR ethanol 96% Ph.Eur. 20905 SDS (v7.6, 19/12/2023) classifies it H225/H319 and identifies it as a chemical reagent, not recommended as a consumer perfumery solvent."
+    "es": "Cosy Owl Lemon & Lavender (TCDL-CFRA-BOWL-NLAL): índice del proveedor lista SDS, CLP al 5/10/15%, IFRA y alérgenos para el mismo código; SDS y alérgenos siguen sin poderse extraer. El IFRA localizado, de 09/02/2024, referencia la 51.ª enmienda. A 13/12/2026 la 52.ª aún no ha sido notificada formalmente: IFRA esperaba notificación final en enero de 2027. Solicitar reemisión/confirmación del certificado y revisar tras la publicación. Naturcera dispone de portal oficial de documentación FDS/IFRA/alérgenos por fragancia; falta escoger SKU y descargar archivos.",
+    "en": "Cosy Owl Lemon & Lavender (TCDL-CFRA-BOWL-NLAL): supplier index lists SDS, 5/10/15% CLP, IFRA and allergens for the same code; SDS and allergen files remain unextracted. Located IFRA dated 09/02/2024 references the 51st Amendment. As of 13/12/2026 the 52nd has not been formally notified; IFRA expected final notification in January 2027. Request certificate reissue/validity confirmation and review after publication. Naturcera has an official per-fragrance SDS/IFRA/allergen portal; exact SKU and downloads remain pending."
   },
   "content": {
     "scope": {
-      "es": "Cosy Owl Lemon & Lavender code TCDL-CFRA-BOWL-NLAL has a supplier IFRA certificate dated 09/02/2024 referencing the 51st Amendment; index lists SDS, concentration-specific CLP and allergen declaration, not yet extracted. Perfumedom's library states raw fragrance SDS, IFRA and allergen documentation is supplied by exact product. VWR ethanol 96% vol Ph.Eur. 20905 SDS v7.6 dated 19/12/2023 is a chemical-reagent reference and not intended for consumers.",
-      "en": "Cosy Owl Lemon & Lavender code TCDL-CFRA-BOWL-NLAL has a supplier IFRA certificate dated 09/02/2024 referencing the 51st Amendment; index lists SDS, concentration-specific CLP and allergen declaration, not yet extracted. Perfumedom's library states raw fragrance SDS, IFRA and allergen documentation is supplied by exact product. VWR ethanol 96% vol Ph.Eur. 20905 SDS v7.6 dated 19/12/2023 is a chemical-reagent reference and not intended for consumers."
+      "es": "Cosy Owl index identifica el código TCDL-CFRA-BOWL-NLAL y ofrece SDS, CLP a 5/10/15%, IFRA y alérgenos. El certificado disponible, versión 2 emitida 09/02/2024, cubre hasta la 51.ª enmienda y advierte que no sustituye una evaluación de seguridad integral. IFRA confirma que la consulta de la 52.ª se cerró y que la notificación final se esperaba en enero de 2027; no afirmar que la 52.ª está en vigor a fecha 13/12/2026. Naturcera publica una tabla de documentos por fragancia, incluyendo FDS, IFRA y alérgenos; debe seleccionarse una referencia y archivar los tres PDFs.",
+      "en": "Cosy Owl index identifies code TCDL-CFRA-BOWL-NLAL and lists SDS, 5/10/15% CLP, IFRA and allergens. Available certificate, version 2 issued 09/02/2024, covers up to the 51st Amendment and warns it does not replace a comprehensive safety assessment. IFRA confirms the 52nd consultation closed and final notification was expected in January 2027; do not state that the 52nd is in force as of 13/12/2026. Naturcera lists per-fragrance SDS, IFRA and allergen documents; select an exact item and archive all three PDFs."
     },
     "selection": {
       "es": "Verificar fabricante, referencia/SKU, composición o especificación, ficha técnica y SDS cuando proceda. No asumir equivalencia entre marcas o variantes.",
@@ -102,13 +128,13 @@
       "en": "Application must be documented for the exact variant. This record is not a validated instruction or universal recommendation."
     },
     "safety": {
-      "es": "El certificado IFRA de 2024 no debe tratarse como vigente sin comprobar la enmienda actual y categoría exacta. Obtener SDS y alérgenos del mismo SKU. El etanol VWR 20905 está clasificado H225 y H319 y su SDS indica que no se destina a consumidores; no recomendarlo para una fórmula de perfumería artesanal. Seleccionar alcohol de perfumería/cosmético con documentación apropiada.",
-      "en": "The 2024 IFRA certificate must not be treated as current without checking the latest amendment and exact category. Obtain SDS and allergen data for the same SKU. VWR ethanol 20905 is classified H225 and H319 and its SDS says it is not intended for consumers; do not recommend it for a craft perfume formula. Select perfumery/cosmetic alcohol with appropriate documentation."
+      "es": "No publicar límites de concentración del certificado de 2024 como receta. Confirmar que la fórmula no ha cambiado, pedir certificado reemitido o confirmación de vigencia, obtener SDS y alérgenos del mismo SKU y verificar la 52.ª enmienda tras su notificación formal. El certificado IFRA no sustituye CPSR, responsable, PIF, etiquetado ni CPNP para cosméticos.",
+      "en": "Do not publish 2024 concentration limits as a recipe. Confirm formula unchanged, request reissued certificate or validity confirmation, obtain SDS and allergen statement for same SKU and check the 52nd Amendment after formal notification. IFRA certificate does not replace CPSR, responsible person, PIF, labelling or CPNP for cosmetics."
     },
-    "research_status": "one_exact_fragrance_ifra_historical_document_reviewed_sds_allergens_and_current_amendment_pending; ethanol_hazard_reference_reviewed_not_consumer_use",
+    "research_status": "CosyOwl_exact_fragrance_index_and_IFRA_51st_certificate_reviewed; SDS_allergen_PDFs_pending; IFRA_52nd_formal_notification_expected_Jan_2027; Naturcera_document_portal_located_exact_fragrance_SKU_pending",
     "verification_requirements": {
-      "es": "Descargar SDS, CLP y declaración de alérgenos de Lemon & Lavender; solicitar IFRA vigente para categoría de perfume fino y verificar enmienda actual. Elegir etanol con uso previsto cosmético/perfumería y SDS del proveedor. Evaluación CPSR por profesional cualificado para producto cutáneo.",
-      "en": "Download Lemon & Lavender SDS, CLP and allergen declaration; obtain current IFRA for fine-fragrance category and verify current amendment. Select ethanol intended for cosmetic/perfumery use with supplier SDS. Qualified CPSR assessment required for skin product."
+      "es": "Elegir fragancia concreta; descargar SDS, CLP pertinente, alérgenos e IFRA; solicitar confirmación de fórmula y certificado actual; actualizar con IFRA 52 tras notificación; seleccionar alcohol cosmético/perfumería con SDS y uso previsto documentado; evaluación CPSR de fórmula terminada.",
+      "en": "Select exact fragrance; download SDS, relevant CLP, allergens and IFRA; request formula and certificate validity confirmation; update to IFRA 52 after notification; select cosmetic/perfumery alcohol with SDS and documented intended use; obtain finished-formula CPSR."
     },
     "not_claimed": {
       "es": "No se declara probado, validado físicamente, seguro para cualquier uso ni apto para comercialización.",
