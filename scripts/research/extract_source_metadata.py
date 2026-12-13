@@ -42,6 +42,15 @@ def validate_public_url(value: str) -> str:
                 raise ValueError("Host resolves to a non-public IP address.")
     return urllib.parse.urlunparse(parsed._replace(fragment=""))
 
+class SafeRedirectHandler(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        validate_public_url(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+def safe_open(request: urllib.request.Request, timeout: int = TIMEOUT):
+    opener = urllib.request.build_opener(SafeRedirectHandler())
+    return opener.open(request, timeout=timeout)
+
 class MetadataParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__()
@@ -79,11 +88,11 @@ def parse_html_metadata(document: str, page_url: str) -> dict[str, str]:
 
 def youtube_oembed(url: str) -> dict[str, Any] | None:
     host = urllib.parse.urlparse(url).hostname or ""
-    if not (host == "youtu.be" or host.endswith("youtube.com")):
+    if not (host == "youtu.be" or host == "youtube.com" or host.endswith(".youtube.com")):
         return None
     endpoint = "https://www.youtube.com/oembed?" + urllib.parse.urlencode({"url": url, "format": "json"})
     request = urllib.request.Request(endpoint, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
-    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+    with safe_open(request, timeout=TIMEOUT) as response:
         payload = json.loads(response.read(MAX_BYTES).decode("utf-8"))
     return {"title": payload.get("title", ""), "creator": payload.get("author_name", ""), "thumbnail_url": payload.get("thumbnail_url", ""), "canonical_url": url}
 
@@ -107,7 +116,10 @@ def check_robots(url: str) -> bool:
 def extract_candidate(url: str, discipline: str = "unspecified") -> dict[str, Any]:
     safe_url = validate_public_url(url)
     parsed = urllib.parse.urlparse(safe_url)
-    platform = "youtube" if (parsed.hostname or "").endswith(("youtube.com", "youtu.be")) else "pinterest" if (parsed.hostname or "").endswith("pinterest.com") else "web"
+    host = (parsed.hostname or "").lower()
+    is_youtube = host in {"youtube.com", "youtu.be"} or host.endswith(".youtube.com")
+    is_pinterest = host == "pinterest.com" or host.endswith(".pinterest.com")
+    platform = "youtube" if is_youtube else "pinterest" if is_pinterest else "web"
     if platform == "youtube":
         try:
             metadata = youtube_oembed(safe_url)
