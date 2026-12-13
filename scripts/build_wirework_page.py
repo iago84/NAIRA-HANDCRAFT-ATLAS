@@ -44,7 +44,7 @@ def render_record(record):
         url=safe_url(source.get("url"))
         if url: links.append(f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(source.get("title","Fuente"))} ↗</a>')
     if links: body.append('<div class="sources"><strong>Fuentes / Sources</strong>'+" · ".join(links)+"</div>")
-    return f'<article class="record" data-type="{esc(typ)}"><div class="record-meta"><span>{esc(typ)}</span><span>{status} · {evidence}</span></div>{title}{summary}{"".join(body)}</article>'
+    return f'<article class="record" id="{esc(record.get("id", ""))}" data-type="{esc(typ)}"><div class="record-meta"><span>{esc(typ)}</span><span>{status} · {evidence}</span></div>{title}{summary}{"".join(body)}</article>'
 
 def build_page(root, output=None):
     root=Path(root).resolve()
