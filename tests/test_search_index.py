@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 
 from scripts.build_search_index import build_index
+ROOT = Path(__file__).resolve().parents[1]
 
 class SearchIndexTests(unittest.TestCase):
     def fixture(self, root: Path):
@@ -43,6 +44,12 @@ class SearchIndexTests(unittest.TestCase):
             technique = next(r for r in result["records"] if r["id"] == "wirework-simple-loop")
             self.assertEqual(technique["url"], "disciplines/wirework/#wirework-simple-loop")
             self.assertEqual(technique["title"]["es"], "Lazo simple")
+
+    def test_real_atlas_index_covers_designs_projects_and_shared_resources(self):
+        result = build_index(ROOT)
+        self.assertGreater(result["record_count"], 100)
+        self.assertTrue({"technique", "tool", "material", "project", "design", "resource"}.issubset({r["type"] for r in result["records"]}))
+        self.assertTrue(all(r["url"] for r in result["records"]))
 
     def test_index_order_is_deterministic(self):
         with tempfile.TemporaryDirectory() as tmp:
