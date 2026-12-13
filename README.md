@@ -28,7 +28,8 @@ The Atlas is a public, static reference library for handmade crafts. It organise
 - Search across disciplines and technique names/descriptions.
 - Filter by skill level.
 - Category detail dialogs with a starter technique taxonomy.
-- Global tutorial and reference library loaded from `data/resources/shared-sources.json`, with search and discipline/type/language filters.\n- Pinterest and YouTube discovery links.
+- Global tutorial and reference library loaded from `data/resources/shared-sources.json`, with search and discipline/type/language filters.
+- Pinterest and YouTube discovery links.
 - No backend, account system, tracking or paid content.
 - GitHub Pages deployment workflow.
 - Installable PWA foundation: web app manifest, service worker, offline fallback, app icons and installation guidance. Browser/device certification remains a release check.
