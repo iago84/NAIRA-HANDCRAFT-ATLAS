@@ -123,3 +123,8 @@ GitHub Actions run #76 on the updated branch head completed with failure. Valida
 ## Batch 09 — visual production, Tranche 04 and CI integration fix — 2026-12-13
 
 Added twelve editable project-view SVG plates, one per discipline, and expanded the construction-diagram gallery to 20 diagrams. The new views cover framed pendant, botanical miniature, display-only paper-mâché mask, candle test dossier, soap development dossier, cosmetic perfume brief, incense evaluation protocol, low-voltage upcycled lamp concept, reusable tote, fully cured resin sample display, low-voltage miniature scene and scrapbook notebook. High-risk disciplines remain documentation-only or finished-component display; no hazardous process instructions or product approvals are implied. Also added dedicated aggregate JSON Schemas for the design library, visual system and evidence manifest, updated the validator to apply both record and aggregate schemas, and added positive/negative aggregate tests. CI status must be checked on the new head; see `docs/BATCH_09_VISUAL_PRODUCTION_TRANCHE_04.md`.
+
+
+### CI integration fix verified — 2026-12-13
+
+GitHub Actions run #83 on commit `2a53e9e14db12e46d1f783504d682b5f43da765c` completed successfully. Validator tests, wirework page build, Atlas record validation (including dedicated aggregate schemas) and commercial product readiness all passed. This closes the previously documented aggregate JSON/schema integration failure for the tested commit. The result does not imply physical testing, safety approval, expert review or commercial clearance of craft projects.
