@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NAIRA Atlas — Vincular recursos al registro de curación</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><style>
+:root{--ink:#17251f;--muted:#66736b;--cream:#f4f1e9;--paper:#fbfaf6;--line:#deded3;--orange:#ca6d43;--green:#2e7d32;--red:#c62828;--amber:#b26a00;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 var(--sans)}
+header{border-bottom:1px solid var(--line);background:var(--paper);padding:14px 6%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:20}
+.brand{display:flex;align-items:center;gap:12px;font:600 13px var(--sans);letter-spacing:.13em}
+.brand b{display:block;font-size:9px;letter-spacing:.2em;color:var(--muted);font-weight:500}
+main{padding:24px 6%;max-width:1400px;margin:0 auto}
+.admin-eyebrow{text-transform:uppercase;font-size:9px;letter-spacing:.23em;font-weight:700;color:var(--orange);margin:0 0 8px}
+h1{font:500 30px/1.15 var(--serif);letter-spacing:-.03em;margin:0 0 6px}
+.sub{font-size:13px;color:var(--muted);margin:0 0 24px}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 24px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px}
+.kpi .kpi-label{font:600 9px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.kpi .kpi-value{font:600 24px/1.2 var(--serif);color:var(--ink)}
+.kpi .kpi-value.ok{color:var(--green)}.kpi .kpi-value.bad{color:var(--red)}.kpi .kpi-value.warn{color:var(--amber)}.kpi .kpi-value.pend{color:var(--muted)}
+.discipline-card{border:1px solid var(--line);background:#fff;border-radius:8px;margin:0 0 16px;overflow:hidden;display:flex;flex-direction:column}
+.discipline-header{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--line);background:#f4f1e9}
+.discipline-title{font:600 15px/1.3 var(--serif);margin:0}
+.discipline-meta{display:flex;gap:8px;font-size:10px}
+.status-pill{display:inline-block;font:600 8px var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border-radius:4px}
+.status-open{background:#f7f5ef;color:#66574c}
+.status-blocked{background:#fbeeee;color:var(--red)}
+.status-passed{background:#eef5ee;color:var(--green)}
+.status-pending{background:#fff4e6;color:var(--amber)}
+.discipline-body{padding:12px 18px 16px}
+.resource-list{display:grid;gap:8px}
+.resource-row{display:grid;grid-template-columns:46px 1fr 150px 130px 110px;gap:8px;align-items:center;border:1px solid var(--line);background:#fff;padding:10px 14px;border-radius:6px;font-size:12px}
+.resource-thumb{width:46px;height:46px;border-radius:4px;background:#deded3;display:flex;align-items:center;justify-content:center;font:600 9px var(--sans);color:var(--muted);overflow:hidden}
+.resource-info .resource-title{font:600 12px/1.3 var(--sans);margin:0 0 2px}
+.resource-info .resource-meta{font-size:10px;color:var(--muted)}
+.resource-url{font-size:9px;color:var(--orange);word-break:break-all}
+.resource-actions{display:flex;gap:6px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:#fff;padding:6px 10px;font:600 10px var(--sans);cursor:pointer;border-radius:4px}
+.btn:hover{color:var(--orange);border-color:var(--orange)}
+.btn-ok{color:var(--green);border-color:var(--green)}
+.btn-ok:hover{background:var(--green);color:#fff}
+.btn-select{color:var(--orange);border-color:var(--orange)}
+.btn-select:hover{background:var(--orange);color:#fff}
+.btn-deselect{color:var(--muted);border-color:var(--muted)}
+.btn-deselect:hover{background:#e8e7e0;color:var(--ink)}
+.btn-primary{background:var(--orange);color:#fff;border-color:var(--orange)}
+.btn-primary:hover{opacity:.9}
+.btn-danger{color:var(--red);border-color:var(--red)}
+.btn-danger:hover{background:var(--red);color:#fff}
+.decision-badge{font:600 9px var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border-radius:4px;display:inline-block}
+.dec-ok{background:#eef5ee;color:var(--green)}
+.dec-bad{background:#fbeeee;color:var(--red)}
+.dec-warn{background:#fff4e6;color:var(--amber)}
+.dec-pend{background:#f0efe7;color:var(--muted)}
+.note{font-size:11px;color:var(--muted);font-style:italic}
+.empty-state{text-align:center;padding:40px;color:var(--muted)}
+.export-bar{display:flex;gap:12px;align-items:center;margin:24px 0;padding:16px;background:#f4f1e9;border:1px solid var(--line);border-radius:8px}
+.hidden{display:none}
+.tag{font-size:9px;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.tag-manufacturer{color:#2e7d32}
+.tag-standard{color:#17251f}
+.tag-tutorial{color:#ca6d43}
+.tag-article{color:#66736b}
+.tag-sds{color:#c62828}
+.tag-video{color:#7b5cf0}
+.tag-other{color:#999}
+.filters{display:flex;gap:10px;align-items:flex-end;margin-bottom:16px;flex-wrap:wrap}
+.filters select{padding:6px 10px;border:1px solid var(--line);background:#fff;border-radius:4px;font:12px var(--sans)}
+.filters .btn{padding:6px 12px}
+@media(max-width=900px){.resource-row{grid-template-columns:46px 1fr 120px 100px;gap:6px;font-size:11px;padding:8px 10px}.resource-url{display:none}}
+</style></head><body>
+<header><div class="brand"><span class="brand-mark">N</span><span>NAIRA <b>HANDCRAFT ATLAS</b></span></div><div style="font:11px var(--sans);color:var(--muted)">Vincular recursos reales al registro de curación</div></header>
+<main>
+<p class="admin-eyebrow">Vinculación de fuentes — shared-sources → curation-registry</p>
+<h1>Seleccionar recursos para el registro de curación</h1>
+<p class="sub">Los candidatos actuales en <code>data/curation-registry.json</code> son placeholders sin contenido real. Selecciona recursos de <code>data/resources/shared-sources.json</code> para vincularlos como candidatos reales por disciplina.</p>
+<div class="kpi-row" id="kpiRow"></div>
+<div class="filters">
+<select id="disciplineFilter" aria-label="Filtrar por disciplina"><option value="all">Todas las disciplinas</option></select>
+<select id="typeFilter" aria-label="Filtrar por tipo"><option value="all">Todos los tipos</option></select>
+<button class="btn btn-primary" onclick="exportSelection()">Exportar selección (JSON)</button>
+<button class="btn btn-danger" onclick="resetSelection()">Resetear selección</button>
+</div>
+<div id="disciplinesContainer"></div>
+</main>
+<script>
+const REGISTRY_URL="../data/curation-registry.json";
+const SOURCES_URL="../data/resources/shared-sources.json";
+const SELECTION_KEY="naira-atlas-link-selection";
+const DISCIPLINES=["wirework","cold-porcelain","masks","candles","soap","perfumery","incense","recycling","textile","resins","miniatures","decor"];
+const DISCIPLINE_LABELS={es:{wirework:"Alambrismo", "cold-porcelain":"Porcelana fría",masks:"Máscaras",candles:"Velas",soap:"Jabonería",perfumery:"Perfumería",incense:"Incienso",recycling:"Reciclaje",textile:"Textil",resins:"Resinas",miniatures:"Miniaturas",decor:"Decoración"}};
+const TYPE_LABELS={"manufacturer":"Fabricante","standard":"Estándar","tutorial":"Tutorial","article":"Artículo","sds":"SDS","video":"Vídeo","other":"Otro","training":"Curso","educational_tutorial":"Tutorial educativo","product_instructions":"Instrucciones de producto","tutorial_collection":"Colección de tutoriales","tutorial_guide":"Guía de tutorial","community_project_tutorial":"Proyecto comunitario","manufacturer_tutorial":"Tutorial de fabricante","manufacturer_tutorial_index":"Índice de tutoriales","project_tutorial":"Tutorial de proyecto","research_article":"Artículo de investigación","educational_article":"Artículo educativo","manufacturer_process_overview":"Visión general de proceso de fabricante","testing_and_standards_reference":"Referencia de estándares y pruebas","safety_guide":"Guía de seguridad","manufacturer":"Fabricante"};
+let registry=null, sources=null, selection={};
+const el=id=>document.getElementById(id);
+const esc=s=>{if(s==null)return"";return String(s).replace(/[&<>"']/g,c=>({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));};
+async function load(){
+ try{
+  const reg=await fetch(REGISTRY_URL).then(r=>r.json());registry=reg;
+  const src=await fetch(SOURCES_URL).then(r=>r.json());sources=src.records||[];
+  const saved=localStorage.getItem(SELECTION_KEY);
+  if(saved){try{selection=JSON.parse(saved);}catch(e){selection={};}}
+  renderKpis();renderFilters();render();
+ }catch(e){document.body.innerHTML=`<div style="padding:40px;color:var(--red);font-family:sans-serif">Error cargando datos: ${e.message}</div>`;}
+}
+function renderKpis(){
+ let totalSources=sources.length;
+ let linked=0;
+ for(const d of registry.disciplines){ for(const t of d.tutorials){ if(t.resource_id in bySourceId()) linked++; } }
+ let selected=Object.keys(selection).length;
+ const kpis=[{label:"Recursos disponibles",value:totalSources},{label:"Ya vinculados",value:linked},{label:"Seleccionados",value:selected,cls:"warn"}];
+ el("kpiRow").innerHTML=kpis.map(k=>`<div class="kpi"><span class="kpi-label">${k.label}</span><span class="kpi-value ${k.cls||''}">${k.value}</span></div>`).join("");
+}
+function bySourceId(){const m={};sources.forEach(s=>m[s.id]=s);return m;}
+function renderFilters(){
+ const discSel=el("disciplineFilter"); discSel.innerHTML='<option value="all">Todas las disciplinas</option>';
+ DISCIPLINES.forEach(d=>{ discSel.innerHTML+=`<option value="${d}">${DISCIPLINE_LABELS.es[d]}</option>`; });
+ const typeSel=el("typeFilter"); typeSel.innerHTML='<option value="all">Todos los tipos</option>';
+ const types=[...new Set(sources.map(s=>s.resource_type))].sort();
+ types.forEach(t=>{ typeSel.innerHTML+=`<option value="${t}">${TYPE_LABELS[t]||t}</option>`; });
+ el("disciplineFilter").addEventListener("change",render);
+ el("typeFilter").addEventListener("change",render);
+}
+function render(){
+ const container=el("disciplinesContainer");container.innerHTML="";
+ const discFilter=el("disciplineFilter").value;
+ const typeFilter=el("typeFilter").value;
+ const filtered=sources.filter(s=>{
+  if(discFilter!=="all"&&!s.discipline_scope.includes(discFilter))return false;
+  if(typeFilter!=="all"&&s.resource_type!=typeFilter)return false;
+  return true;
+ });
+ const byDisc={};
+ filtered.forEach(s=>{ s.discipline_scope.forEach(d=>{ if(!byDisc[d])byDisc[d]=[]; byDisc[d].push(s); }); });
+ DISCIPLINES.forEach(disc=>{
+  const items=byDisc[disc]||[];
+  if(items.length===0)return;
+  const card=document.createElement("article");card.className="discipline-card";
+  const label=DISCIPLINE_LABELS.es[disc]||disc;
+  const linkedCount=items.filter(s=>s.id in selection).length;
+  card.innerHTML=`
+   <div class="discipline-header"><div><div class="discipline-title">${label}</div><div class="discipline-meta">${items.length} recursos · ${linkedCount} seleccionados</div></div></div>
+   <div class="discipline-body"><div class="resource-list">${items.map(s=>renderResourceRow(disc,s)).join("")}</div></div>
+  `;
+  container.appendChild(card);
+ });
+ if(filtered.length===0){ container.innerHTML=`<div class="empty-state">No hay recursos con los filtros seleccionados.</div>`; }
+}
+function renderResourceRow(disc,s){
+ const selected=s.id in selection;
+ const tagCls={"manufacturer":"tag-manufacturer","standard":"tag-standard","tutorial":"tag-tutorial","article":"tag-article","sds":"tag-sds","video":"tag-video","other":"tag-other","training":"tag-tutorial","educational_tutorial":"tag-tutorial","product_instructions":"tag-standard","tutorial_collection":"tag-tutorial","tutorial_guide":"tag-tutorial","community_project_tutorial":"tag-tutorial","manufacturer_tutorial":"tag-tutorial","manufacturer_tutorial_index":"tag-tutorial","project_tutorial":"tag-tutorial","research_article":"tag-article","testing_and_standards_reference":"tag-standard","safety_guide":"tag-standard","manufacturer":"tag-manufacturer"}[s.resource_type]||"tag-other";
+ return `<div class="resource-row">
+  <div class="resource-thumb">${s.resource_type[0].toUpperCase()}</div>
+  <div class="resource-info"><div class="resource-title" title="${esc(s.title)}">${esc(s.title)}</div><div class="resource-meta"><span class="tag ${tagCls}">${s.resource_type}</span> · ${esc(s.language)}</div></div>
+  <div class="resource-url">${esc(s.creator)}</div>
+  <div><span class="decision-badge dec-pend">${selected?"Seleccionado":"Pendiente"}</span></div>
+  <div class="resource-actions">
+   <button class="btn ${selected?"btn-deselect":"btn-select"}" onclick="toggleSelection('${s.id}','${disc}')">${selected?"Quitar":"Vincular"}</button>
+   <button class="btn btn-ghost" onclick="togglePreview('preview-${s.id}')">Ver detalles</button>
+  </div>
+ </div>
+ <div id="preview-${s.id}" class="hidden" style="margin-top:8px;padding:10px;background:#f7f5ef;border:1px solid var(--line);border-radius:6px;font-size:12px">
+  <div><b>URL:</b> <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a></div>
+  <div><b>Relevancia:</b> ${esc(s.relevance)}</div>
+  <div><b>Limitaciones:</b> ${esc(s.limitations)}</div>
+  <div><b>Derechos:</b> reuse=${esc(s.rights.reuse)}, embedding=${esc(s.rights.embedding)}</div>
+  <div><b>Revisado:</b> ${esc(s.reviewed_at)}</div>
+ </div>
+ `;
+}
+function toggleSelection(id,disc){
+ if(selection[id]){ delete selection[id]; } else { selection[id]={discipline:disc,added_at:new Date().toISOString().slice(0,10)}; }
+ localStorage.setItem(SELECTION_KEY,JSON.stringify(selection));
+ renderKpis();render();
+}
+function togglePreview(id){const p=el(id);p.classList.toggle("hidden");}
+function exportSelection(){
+ const out={generated_at:new Date().toISOString().slice(0,10),selection:selection};
+ const blob=new Blob([JSON.stringify(out,null,2)],{type:"application/json"});
+ const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="curation-link-selection.json";a.click();URL.revokeObjectURL(url);
+}
+function resetSelection(){if(!confirm("¿Resetear toda la selección?"))return;selection={};localStorage.removeItem(SELECTION_KEY);renderKpis();render();}
+load();
+</script></body></html>

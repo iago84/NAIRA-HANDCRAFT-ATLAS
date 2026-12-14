@@ -71,13 +71,20 @@ Fuentes consultadas: `AGENTS.md`, `README.md`, `docs/ROADMAP.md`, `docs/CRAFT_BA
 ## 4. Validación obligatoria antes de cualquier PR/merge (`AGENTS.md`)
 
 - [x] `python -m pip install -r requirements-dev.txt`
-- [x] `python -m unittest discover -s tests -v` (31 tests aprobados)
+- [x] `python -m unittest discover -s tests -v` (37 tests aprobados)
 - [x] `python scripts/validate_content.py` (234 documentos validados)
 - [x] `python scripts/build_search_index.py` (data/search-index.json generado)
 - [x] `python scripts/build_wirework_page.py` (página generada correctamente)
 - [x] `python scripts/build_discipline_pages.py` (12 páginas generadas correctamente)
 - [x] `python scripts/build_product_pdf.py --check-readiness` (bloqueado correctamente — esperado hasta que pasen los gates editoriales)
+- [x] `python scripts/build_technique_pages.py` (77 páginas de técnica generadas)
 - [x] `python scripts/validate_content.py` incluye `data/curation-registry.json` (243 documentos validados en total)
+
+## 8.5. Sistema de vinculación de fuentes (link-sources)
+
+- [x] `admin/link-sources.html` creado — visor estático que muestra todos los recursos de `data/resources/shared-sources.json` filtrados por disciplina y tipo, permite seleccionar cuáles vincular como candidatos reales de curación, y exporta `curation-link-selection.json`
+- [x] `scripts/link_sources_to_registry.py` creado — aplica la selección exportada al registro: reemplaza placeholders (`resource-beadaholique-simple-loop`, etc.) por IDs reales de `shared-sources.json`, rellena título/URL/derechos/notas del curador, y recalcula `tutorials_curated` y `gate_status` por disciplina
+- [x] Flujo completo: `admin/link-sources.html` → exportar JSON → `python scripts/link_sources_to_registry.py <seleccion.json>` → revisar con `admin/review-local.html` → aplicar decisiones con `python scripts/apply_curation_decisions.py <decisiones.json>`
 
 ## 6. Investigación completada (candidatos, sin aprobación humana)
 
@@ -93,11 +100,20 @@ Fuentes consultadas: `AGENTS.md`, `README.md`, `docs/ROADMAP.md`, `docs/CRAFT_BA
 - [x] `schemas/curation-registry.schema.json` creado
 - [x] `admin/curation.html` + `assets/js/curation-admin.js` creados (interfaz de curador)
 
-## 7. Pendiente exclusivamente humano (no se puede fabricar evidencia)
+## 8. Sistema de revisión local de curado (estático, para revisión humana en local)
+
+- [x] `admin/review-local.html` creado — visor estático que lee `data/curation-registry.json` y permite aceptar/rechazar/marcar como fallo cada uno de los 60 candidatos (5 por disciplina), con notas por decisión y exportación a JSON (`curation-decisions.json`)
+- [x] `scripts/apply_curation_decisions.py` creado — aplica las decisiones exportadas al registro: actualiza `review_status`, `meets_curation_standard`, `rights_verified`, `curator_name`, `curated_at`, `reviewer_note`; recalcula `tutorials_curated` y `gate_status` por disciplina
+- [x] `docs/CURACION_REVISION_LOCAL.md` creado — documento del proceso paso a paso (abrir visor → decidir por candidato → exportar JSON → aplicar script → validar → commit)
+- [x] Decisiones se guardan en `localStorage` del navegador (persisten al recargar) hasta exportar
+
+## 9. Pendiente exclusivamente humano (no se puede fabricar evidencia)
 
 - Asignar curador real en `data/curation-registry.json` (campo `curator`)
-- Revisar y aprobar/rechazar los 60 candidatos de tutoriales en `admin/curation.html`
-- Completar gates SDS/TDS, experto, derechos y accesibilidad con nombres/fechas reales
+- Abrir `admin/review-local.html` en local y revisar los 60 candidatos de tutoriales
+- Marcar Aceptado / Rechazado / Fallo con nota por cada candidato
+- Exportar `curation-decisions.json` y aplicar con `python scripts/apply_curation_decisions.py curation-decisions.json`
+- Completar gates SDS/TDS, experto, derechos y accesibilidad con nombres/fechas reales en `admin/dashboard.html`
 - Cuando los 5 gates de una disciplina pasen, `gate_status` pasa a `passed`
 - Solo entonces reevaluar PDF comercial de Wirework y productos NAIRA CONTENT PLATFORM
 

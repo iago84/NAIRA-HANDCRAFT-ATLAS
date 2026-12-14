@@ -9,14 +9,14 @@
       "tutorials_curated": 0,
       "tutorials": [
         {
-          "resource_id": "resource-beadaholique-simple-loop",
+          "resource_id": "beadaholique-simple-loop-tutorial",
           "curator_name": null,
-          "curated_at": null,
+          "curated_at": "2026-12-14",
           "review_status": "pending",
           "meets_curation_standard": false,
           "rights_verified": false,
           "embedding_permission": "not_checked",
-          "reviewer_note": "Candidato existente en data/resources/wirework. Pendiente de revisión humana para confirmar estándar de 5 criterios y derechos."
+          "reviewer_note": "Vinculado desde shared-sources: How to Create a Simple Wire Loop (Beadaholique). Step-by-step written and video-supported simple loop tutorial with photographs and tool sequence.. Limitaciones: Specific to basic beading wire-loop work; does not establish suitability of every wire alloy, gauge or temper.."
         },
         {
           "resource_id": "resource-beadaholique-wrapped-loop",
@@ -97,14 +97,14 @@
       "tutorials_curated": 0,
       "tutorials": [
         {
-          "resource_id": "cold-porcelain-staedtler-fimoair-tutorial",
+          "resource_id": "staedtler-fimoair",
           "curator_name": null,
-          "curated_at": null,
+          "curated_at": "2026-12-14",
           "review_status": "pending",
           "meets_curation_standard": false,
           "rights_verified": false,
           "embedding_permission": "not_checked",
-          "reviewer_note": "Candidato: STAEDTLER FIMOair tutorial español (staedtler.com/es/es/productos/.../fimoair/). Pendiente de inspección humana y verificación de derechos."
+          "reviewer_note": "Vinculado desde shared-sources: FIMOair air-drying modelling clay product information (STAEDTLER). Manufacturer data for a named air-drying clay product and its declared properties.. Limitaciones: Applies only to the named product family; not homemade cold porcelain.."
         },
         {
           "resource_id": "cold-porcelain-das-clay-tutorial",

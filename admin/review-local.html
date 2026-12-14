@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NAIRA Atlas — Revisión local de curado</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><style>
+:root{--ink:#17251f;--muted:#66736b;--cream:#f4f1e9;--paper:#fbfaf6;--line:#deded3;--orange:#ca6d43;--green:#2e7d32;--red:#c62828;--amber:#b26a00;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 var(--sans)}
+header{border-bottom:1px solid var(--line);background:var(--paper);padding:14px 6%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:20}
+.brand{display:flex;align-items:center;gap:12px;font:600 13px var(--sans);letter-spacing:.13em}
+.brand b{display:block;font-size:9px;letter-spacing:.2em;color:var(--muted);font-weight:500}
+main{padding:24px 6%;max-width:1400px;margin:0 auto}
+.admin-eyebrow{text-transform:uppercase;font-size:9px;letter-spacing:.23em;font-weight:700;color:var(--orange);margin:0 0 8px}
+h1{font:500 30px/1.15 var(--serif);letter-spacing:-.03em;margin:0 0 6px}
+.sub{font-size:13px;color:var(--muted);margin:0 0 24px}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 24px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px}
+.kpi .kpi-label{font:600 9px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+.kpi .kpi-value{font:600 24px/1.2 var(--serif);color:var(--ink)}
+.kpi .kpi-value.ok{color:var(--green)}.kpi .kpi-value.bad{color:var(--red)}.kpi .kpi-value.warn{color:var(--amber)}.kpi .kpi-value.pend{color:var(--muted)}
+.discipline-card{border:1px solid var(--line);background:#fff;border-radius:8px;margin:0 0 16px;overflow:hidden;display:flex;flex-direction:column}
+.discipline-header{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--line);background:#f4f1e9}
+.discipline-title{font:600 15px/1.3 var(--serif);margin:0}
+.discipline-meta{display:flex;gap:8px;font-size:10px}
+.status-pill{display:inline-block;font:600 8px var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border-radius:4px}
+.status-open{background:#f7f5ef;color:#66574c}
+.status-blocked{background:#fbeeee;color:var(--red)}
+.status-passed{background:#eef5ee;color:var(--green)}
+.status-pending{background:#fff4e6;color:var(--amber)}
+.discipline-body{padding:12px 18px 16px}
+.tutorial-list{display:grid;gap:8px}
+.tutorial-row{display:grid;grid-template-columns:46px 1fr 150px 130px 110px;gap:8px;align-items:center;border:1px solid var(--line);background:#fff;padding:10px 14px;border-radius:6px;font-size:12px}
+.tutorial-thumb{width:46px;height:46px;border-radius:4px;background:#deded3;display:flex;align-items:center;justify-content:center;font:600 9px var(--sans);color:var(--muted);overflow:hidden}
+.tutorial-info .tutorial-title{font:600 12px/1.3 var(--sans);margin:0 0 2px}
+.tutorial-info .tutorial-meta{font-size:10px;color:var(--muted)}
+.tutorial-url{font-size:9px;color:var(--orange);word-break:break-all}
+.tutorial-actions{display:flex;gap:6px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:#fff;padding:6px 10px;font:600 10px var(--sans);cursor:pointer;border-radius:4px}
+.btn:hover{color:var(--orange);border-color:var(--orange)}
+.btn-ok{color:var(--green);border-color:var(--green)}
+.btn-ok:hover{background:var(--green);color:#fff}
+.btn-bad{color:var(--red);border-color:var(--red)}
+.btn-bad:hover{background:var(--red);color:#fff}
+.btn-warn{color:var(--amber);border-color:var(--amber)}
+.btn-warn:hover{background:var(--amber);color:#fff}
+.btn-ghost{color:var(--mixed);border-color:var(--line)}
+.decision-badge{font:600 9px var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border-radius:4px;display:inline-block}
+.dec-ok{background:#eef5ee;color:var(--green)}
+.dec-bad{background:#fbeeee;color:var(--red)}
+.dec-warn{background:#fff4e6;color:var(--amber)}
+.dec-pend{background:#f0efe7;color:var(--muted)}
+.decision-panel{border:1px solid var(--line);background:#fff;border-radius:8px;padding:12px 14px;margin-top:10px;display:none}
+.decision-panel.open{display:block}
+.decision-panel label{font:600 9px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin:6px 0 4px}
+.decision-panel textarea{width:100%;padding:8px 10px;border:1px solid var(--line);background:#fff;border-radius:4px;font:12px var(--sans);min-height:60px;resize:vertical}
+.decision-panel input[type=text]{width:100%;padding:8px 10px;border:1px solid var(--line);background:#fff;border-radius:4px;font:12px var(--sans)}
+.note{font-size:11px;color:var(--muted);font-style:italic}
+.empty-state{text-align:center;padding:40px;color:var(--muted)}
+.export-bar{display:flex;gap:12px;align-items:center;margin:24px 0;padding:16px;background:#f4f1e9;border:1px solid var(--line);border-radius:8px}
+.hidden{display:none}
+@media(max-width=900px){.tutorial-row{grid-template-columns:46px 1fr 120px 100px;gap:6px;font-size:11px;padding:8px 10px}.tutorial-url{display:none}}
+</style></head><body>
+<header><div class="brand"><span class="brand-mark">N</span><span>NAIRA <b>HANDCRAFT ATLAS</b></span></div><div style="font:11px var(--sans);color:var(--muted)">Revisión local — <code>data/curation-registry.json</code></div></header>
+
+<!-- Fallback para abrir como archivo local (file://) donde fetch() está bloqueado -->
+<div id="localFallback" style="padding:24px 6%;background:#fff4e6;border:1px solid var(--amber);border-radius:8px;margin-bottom:24px;display:none">
+  <div style="font:600 11px var(--sans);text-transform:uppercase;letter-spacing:.1em;color:var(--amber);margin-bottom:8px">Modo archivo local</div>
+  <p style="font-size:12px;color:var(--muted);margin:0 0 10px">El navegador bloquea <code>fetch()</code> al abrir como archivo local. Copia el contenido de <code>data/curation-registry.json</code> y pégalo abajo:</p>
+  <textarea id="localJson" style="width:100%;padding:10px;border:1px solid var(--line);background:#fff;border-radius:4px;font:12px var(--sans);min-height:150px;margin-bottom:10px"></textarea>
+  <button class="btn btn-ok" onclick="loadLocalJson()">Cargar JSON pegado</button>
+  <span class="note" style="margin-left:8px">O sirve los archivos con <code>python -m http.server</code> y abre <code>http://localhost:8000/admin/review-local.html</code></span>
+</div>
+<main>
+<p class="admin-eyebrow">Revisar candidatos de tutoriales (local)</p>
+<h1>Curación pendiente — decidir por candidato</h1>
+<p class="sub">Marca cada candidato como Aceptado, Rechazado o Fallo (con motivo). Las decisiones se guardan en este navegador y puedes exportarlas a JSON para aplicarlas después en el registro.</p>
+<div class="kpi-row" id="kpiRow"></div>
+<div class="export-bar"><span class="note" id="exportNote"></span><button class="btn btn-ok" onclick="exportDecisions()">Exportar decisiones (JSON)</button><button class="btn btn-bad" onclick="resetDecisions()">Resetear decisiones</button></div>
+<div id="disciplinesContainer"></div>
+</main>
+<script>
+const REGISTRY_URL="../data/curation-registry.json";
+const DECISIONS_KEY="naira-atlas-curation-decisions";
+const DISCIPLINES=["wirework","cold-porcelain","masks","candles","soap","perfumery","incense","recycling","textile","resins","miniatures","decor"];
+const DISCIPLINE_LABELS={es:{wirework:"Alambrismo", "cold-porcelain":"Porcelana fría",masks:"Máscaras",candles:"Velas",soap:"Jabonería",perfumery:"Perfumería",incense:"Incienso",recycling:"Reciclaje",textile:"Textil",resins:"Resinas",miniatures:"Miniaturas",decor:"Decoración"}};
+let registry=null, decisions={};
+const el=id=>document.getElementById(id);
+const esc=s=>{if(s==null)return"";return String(s).replace(/[&<>"']/g,c=>({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));};
+async function load(){
+  const isLocal = location.protocol === "file:";
+  if(isLocal){
+    el("localFallback").style.display = "block";
+    const saved=localStorage.getItem(DECISIONS_KEY);
+    if(saved){try{decisions=JSON.parse(saved);}catch(e){decisions={};}}
+    renderKpis();render();
+    return;
+  }
+  try{
+    const reg=await fetch(REGISTRY_URL).then(r=>r.json());registry=reg;
+    const saved=localStorage.getItem(DECISIONS_KEY);
+    if(saved){try{decisions=JSON.parse(saved);}catch(e){decisions={};}}
+    renderKpis();render();
+  }catch(e){document.body.innerHTML=`<div style="padding:40px;color:var(--red);font-family:sans-serif">Error cargando registro: ${e.message}</div>`;}
+}
+
+function loadLocalJson(){
+  const txt=el("localJson").value.trim();
+  if(!txt){alert("Pega el contenido de data/curation-registry.json");return;}
+  try{
+    registry=JSON.parse(txt);
+    el("localFallback").style.display="none";
+    const saved=localStorage.getItem(DECISIONS_KEY);
+    if(saved){try{decisions=JSON.parse(saved);}catch(e){decisions={};}}
+    renderKpis();render();
+  }catch(e){alert("JSON inválido: "+e.message);}
+}
+function renderKpis(){
+ let total=0,ok=0,bad=0,warn=0,pend=0;
+ for(const d of registry.disciplines){
+  for(const t of d.tutorials){total++;const dec=decisions[t.resource_id];if(dec==="ok")ok++;else if(dec==="bad")bad++;else if(dec==="warn")warn++;else pend++;}
+ }
+ const kpis=[{label:"Candidatos",value:total},{label:"Aceptados",value:ok,cls:"ok"},{label:"Rechazados",value:bad,cls:"bad"},{label:"Fallos",value:warn,cls:"warn"},{label:"Pendientes",value:pend,cls:"pend"}];
+ el("kpiRow").innerHTML=kpis.map(k=>`<div class="kpi"><span class="kpi-label">${k.label}</span><span class="kpi-value ${k.cls}">${k.value}</span></div>`).join("");
+ el("exportNote").textContent=`${ok+bad+warn}/${total} decididos · ${pend} pendientes`;
+}
+function statusPill(status){const map={open:{label:"Abierto",cls:"status-open"},blocked:{label:"Bloqueado",cls:"status-blocked"},passed:{label:"Aprobado",cls:"status-passed"}};const m=map[status]||map.open;return `<span class="status-pill ${m.cls}">${m.label}</span>`;}
+function decisionPill(dec){const m={ok:{label:"Aceptado",cls:"dec-ok"},bad:{label:"Rechazado",cls:"dec-bad"},warn:{label:"Fallo",cls:"dec-warn"},pend:{label:"Pendiente",cls:"dec-pend"}};const x=m[dec]||m.pend;return `<span class="decision-badge ${x.cls}">${x.label}</span>`;}
+function render(){
+ const container=el("disciplinesContainer");container.innerHTML="";
+ for(const d of registry.disciplines){
+  const label=DISCIPLINE_LABELS.es[d.discipline]||d.discipline;
+  const card=document.createElement("article");card.className="discipline-card";
+  let rowsHtml="";
+  if(d.tutorials.length){
+   rowsHtml=d.tutorials.map(t=>renderTutorialRow(d.discipline,t)).join("");
+  }else{
+   rowsHtml=`<div class="empty-state" style="padding:16px">Sin candidatos aún.</div>`;
+  }
+  card.innerHTML=`
+   <div class="discipline-header"><div><div class="discipline-title">${label}</div><div class="discipline-meta">${statusPill(d.gate_status)} · ${d.tutorials.length} candidatos</div></div></div>
+   <div class="discipline-body">${rowsHtml}</div>
+   <div style="padding:10px 18px 14px;font-size:11px;color:var(--muted);border-top:1px solid var(--line)">${d.notes||"Sin notas"}</div>
+  `;
+  container.appendChild(card);
+ }
+}
+function renderTutorialRow(discipline,t){
+ const dec=decisions[t.resource_id]||"pend";
+ const decHtml=decisionPill(dec);
+ const panelId="panel-"+t.resource_id;
+ return `<div class="tutorial-row">
+  <div class="tutorial-thumb">${t.resource_id[0].toUpperCase()}</div>
+  <div class="tutorial-info"><div class="tutorial-title" title="${esc(t.reviewer_note||"")}">${esc(t.resource_id)}</div><div class="tutorial-meta">${esc(t.curated_at||"—")} · ${esc(t.review_status||"pending")}</div></div>
+  <div class="tutorial-url">${esc(t.reviewer_note||"Sin nota").slice(0,60)}${t.reviewer_note&&t.reviewer_note.length>60?"…":""}</div>
+  <div>${decHtml}</div>
+  <div class="tutorial-actions">
+   <button class="btn btn-ok" onclick="setDecision('${t.resource_id}','ok','${panelId}')">Aceptar</button>
+   <button class="btn btn-bad" onclick="setDecision('${t.resource_id}','bad','${panelId}')">Rechazar</button>
+   <button class="btn btn-warn" onclick="setDecision('${t.resource_id}','warn','${panelId}')">Fallo</button>
+   <button class="btn btn-ghost" onclick="togglePanel('${panelId}')">Notas</button>
+  </div>
+ </div>
+ <div id="${panelId}" class="decision-panel">
+  <label>Motivo / nota de revisión</label>
+  <textarea id="note-${t.resource_id}" placeholder="Escribe por qué aceptas/rechazas/marcas como fallo…">${decisions[t.resource_id+"_note"]||""}</textarea>
+  <div style="margin-top:8px"><span class="note">Decisión actual: ${decisionPill(dec).outerHTML?decisionPill(dec):dec}</span></div>
+ </div>`;
+}
+function togglePanel(id){const p=el(id);p.classList.toggle("open");}
+function setDecision(resourceId,decision,panelId){
+ decisions[resourceId]=decision;
+ const noteEl=el("note-"+resourceId);if(noteEl)decisions[resourceId+"_note"]=noteEl.value;
+ localStorage.setItem(DECISIONS_KEY,JSON.stringify(decisions));
+ renderKpis();render();
+ const p=el(panelId);if(p)p.classList.remove("open");
+ el("exportNote").textContent=Object.values(decisions).filter(v=>v==="ok"||v==="bad"||v==="warn").length+"/"+Object.keys(decisions).length+" decididos";
+}
+function exportDecisions(){
+ const out={generated_at:new Date().toISOString().slice(0,10),decisions:decisions};
+ const blob=new Blob([JSON.stringify(out,null,2)],{type:"application/json"});
+ const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="curation-decisions.json";a.click();URL.revokeObjectURL(url);
+}
+function resetDecisions(){if(!confirm("¿Resetear todas las decisiones?"))return;decisions={};localStorage.removeItem(DECISIONS_KEY);renderKpis();render();}
+load();
+</script></body></html>
